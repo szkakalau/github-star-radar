@@ -1,0 +1,588 @@
+{
+  "meta": {
+    "generated_at": "2026-11-30 21:09 UTC",
+    "generated_at_iso": "2026-11-30T21:09:55.059441+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-11-20",
+    "window_end": "2026-11-30",
+    "candidates": 150,
+    "valid": 56,
+    "flagged": 15,
+    "flagged_detail": [
+      {
+        "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+        "flag": "shape_cluster(12)",
+        "stars": 2049
+      },
+      {
+        "full_name": "quartzdev666/windows-pdf-editor",
+        "flag": "shape_cluster(12)",
+        "stars": 2019
+      },
+      {
+        "full_name": "hollow-445/windows-keyboard-manager",
+        "flag": "shape_cluster(12)",
+        "stars": 1923
+      },
+      {
+        "full_name": "Quill400/windows-image-viewer",
+        "flag": "shape_cluster(12)",
+        "stars": 1910
+      },
+      {
+        "full_name": "riveran0226/windows-explorer-blur-mica",
+        "flag": "shape_cluster(12)",
+        "stars": 1845
+      },
+      {
+        "full_name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+        "flag": "shape_cluster(12)",
+        "stars": 1843
+      },
+      {
+        "full_name": "flint63-code/gitdesk-windows",
+        "flag": "shape_cluster(12)",
+        "stars": 1742
+      },
+      {
+        "full_name": "nocta1554/windows-video-downloader-gui",
+        "flag": "shape_cluster(12)",
+        "stars": 1641
+      },
+      {
+        "full_name": "Loris-593/notebook-fan-control-windows",
+        "flag": "shape_cluster(12)",
+        "stars": 1629
+      },
+      {
+        "full_name": "Ash793318/windows-hardware-monitor",
+        "flag": "shape_cluster(12)",
+        "stars": 1522
+      },
+      {
+        "full_name": "leaf7684/windows-modern-media-player",
+        "flag": "shape_cluster(12)",
+        "stars": 1545
+      },
+      {
+        "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
+        "flag": "shape_cluster(12)",
+        "stars": 1520
+      },
+      {
+        "full_name": "stellarr-studio/kelvaroq",
+        "flag": "shape_cluster(3)",
+        "stars": 684
+      },
+      {
+        "full_name": "HSgod/ps5-fpsunlocker-gta6",
+        "flag": "shape_cluster(3)",
+        "stars": 605
+      },
+      {
+        "full_name": "sunbird-tools/sunbird",
+        "flag": "shape_cluster(3)",
+        "stars": 641
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+      "created_at": "2026-11-25T23:35:29Z",
+      "age_days": 4,
+      "stars_now": 10763,
+      "cumulative": 10763,
+      "daily_latest": 2391,
+      "daily_today_partial": 896,
+      "daily_avg": 2690.75,
+      "slope_recent": 2746.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "created_at": "2026-11-25T17:29:48Z",
+      "age_days": 5,
+      "stars_now": 3996,
+      "cumulative": 3996,
+      "daily_latest": 825,
+      "daily_today_partial": 317,
+      "daily_avg": 799.2,
+      "slope_recent": 883.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "created_at": "2026-11-26T17:53:07Z",
+      "age_days": 4,
+      "stars_now": 3248,
+      "cumulative": 3249,
+      "daily_latest": 984,
+      "daily_today_partial": 781,
+      "daily_avg": 812.25,
+      "slope_recent": 775.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "created_at": "2026-11-25T07:28:51Z",
+      "age_days": 5,
+      "stars_now": 4143,
+      "cumulative": 4143,
+      "daily_latest": 627,
+      "daily_today_partial": 296,
+      "daily_avg": 828.6,
+      "slope_recent": 735.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "created_at": "2026-11-23T11:06:07Z",
+      "age_days": 7,
+      "stars_now": 2833,
+      "cumulative": 2833,
+      "daily_latest": 602,
+      "daily_today_partial": 331,
+      "daily_avg": 404.7142857142857,
+      "slope_recent": 686.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 18.30666666666667
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "created_at": "2026-11-25T10:35:45Z",
+      "age_days": 5,
+      "stars_now": 4086,
+      "cumulative": 4086,
+      "daily_latest": 734,
+      "daily_today_partial": 237,
+      "daily_avg": 817.2,
+      "slope_recent": 678.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "created_at": "2026-11-26T17:28:47Z",
+      "age_days": 4,
+      "stars_now": 1513,
+      "cumulative": 1513,
+      "daily_latest": 494,
+      "daily_today_partial": 149,
+      "daily_avg": 378.25,
+      "slope_recent": 670.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "created_at": "2026-11-28T10:38:22Z",
+      "age_days": 2,
+      "stars_now": 1009,
+      "cumulative": 1009,
+      "daily_latest": 666,
+      "daily_today_partial": 324,
+      "daily_avg": 504.5,
+      "slope_recent": 666.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "created_at": "2026-11-22T16:08:49Z",
+      "age_days": 8,
+      "stars_now": 1706,
+      "cumulative": 1706,
+      "daily_latest": 902,
+      "daily_today_partial": 180,
+      "daily_avg": 213.25,
+      "slope_recent": 627.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "created_at": "2026-11-26T17:00:03Z",
+      "age_days": 4,
+      "stars_now": 1227,
+      "cumulative": 1227,
+      "daily_latest": 319,
+      "daily_today_partial": 164,
+      "daily_avg": 306.75,
+      "slope_recent": 531.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "created_at": "2026-11-21T23:16:41Z",
+      "age_days": 8,
+      "stars_now": 7907,
+      "cumulative": 7907,
+      "daily_latest": 385,
+      "daily_today_partial": 160,
+      "daily_avg": 988.375,
+      "slope_recent": 443.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.29825151311365167
+    },
+    {
+      "full_name": "xikhar/papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "created_at": "2026-11-21T00:29:56Z",
+      "age_days": 9,
+      "stars_now": 2107,
+      "cumulative": 2079,
+      "daily_latest": 384,
+      "daily_today_partial": 219,
+      "daily_avg": 231.0,
+      "slope_recent": 420.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 3.911627906976744
+    },
+    {
+      "full_name": "Marvisak/VIctory",
+      "url": "https://github.com/Marvisak/VIctory",
+      "description": "An attempt at running GTA VI on PC",
+      "created_at": "2026-11-23T21:47:25Z",
+      "age_days": 6,
+      "stars_now": 14590,
+      "cumulative": 14590,
+      "daily_latest": 306,
+      "daily_today_partial": 148,
+      "daily_avg": 2431.6666666666665,
+      "slope_recent": 338.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.3599574014909478
+    },
+    {
+      "full_name": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "created_at": "2026-11-27T09:15:43Z",
+      "age_days": 3,
+      "stars_now": 922,
+      "cumulative": 922,
+      "daily_latest": 436,
+      "daily_today_partial": 254,
+      "daily_avg": 307.3333333333333,
+      "slope_recent": 334.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "created_at": "2026-11-23T23:54:39Z",
+      "age_days": 6,
+      "stars_now": 3743,
+      "cumulative": 3743,
+      "daily_latest": 257,
+      "daily_today_partial": 144,
+      "daily_avg": 623.8333333333334,
+      "slope_recent": 308.5,
+      "slope_window": 3,
+      "trend": "平稳",
+      "trend_ratio": 1.1404805914972274
+    },
+    {
+      "full_name": "ZiZc3/VI-Patch",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "description": "VI patches for PS5",
+      "created_at": "2026-11-27T02:41:47Z",
+      "age_days": 3,
+      "stars_now": 968,
+      "cumulative": 953,
+      "daily_latest": 175,
+      "daily_today_partial": 54,
+      "daily_avg": 317.6666666666667,
+      "slope_recent": 242.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "zortos293/XSEmu",
+      "url": "https://github.com/zortos293/XSEmu",
+      "description": "Experimental Xbox Series X/S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+      "created_at": "2026-11-23T12:57:17Z",
+      "age_days": 7,
+      "stars_now": 1481,
+      "cumulative": 1481,
+      "daily_latest": 206,
+      "daily_today_partial": 70,
+      "daily_avg": 211.57142857142858,
+      "slope_recent": 240.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.6349206349206349
+    },
+    {
+      "full_name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "created_at": "2026-11-21T14:40:27Z",
+      "age_days": 9,
+      "stars_now": 5097,
+      "cumulative": 5097,
+      "daily_latest": 232,
+      "daily_today_partial": 107,
+      "daily_avg": 566.3333333333334,
+      "slope_recent": 228.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.76
+    },
+    {
+      "full_name": "dazacode/vilauncher",
+      "url": "https://github.com/dazacode/vilauncher",
+      "description": "VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.",
+      "created_at": "2026-11-27T01:11:31Z",
+      "age_days": 3,
+      "stars_now": 870,
+      "cumulative": 849,
+      "daily_latest": 98,
+      "daily_today_partial": 42,
+      "daily_avg": 283.0,
+      "slope_recent": 202.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "agentnativeinc/v2",
+      "url": "https://github.com/agentnativeinc/v2",
+      "description": "Version control for video projects made with coding agents",
+      "created_at": "2026-11-23T20:15:22Z",
+      "age_days": 7,
+      "stars_now": 585,
+      "cumulative": 585,
+      "daily_latest": 140,
+      "daily_today_partial": 50,
+      "daily_avg": 83.57142857142857,
+      "slope_recent": 192.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "trustno1-coder/VIctory-NVIDIA": {
+      "2026-11-29": 2391,
+      "2026-11-30": 896,
+      "2026-11-25": 49,
+      "2026-11-26": 155,
+      "2026-11-27": 4170,
+      "2026-11-28": 3102
+    },
+    "Reukix/Reloc": {
+      "2026-11-29": 825,
+      "2026-11-30": 317,
+      "2026-11-25": 149,
+      "2026-11-26": 925,
+      "2026-11-27": 838,
+      "2026-11-28": 942
+    },
+    "gary23w/f-ck_data_brokers": {
+      "2026-11-29": 984,
+      "2026-11-30": 781,
+      "2026-11-26": 467,
+      "2026-11-27": 450,
+      "2026-11-28": 567
+    },
+    "alesha-pro/llm.asm": {
+      "2026-11-29": 627,
+      "2026-11-30": 296,
+      "2026-11-25": 699,
+      "2026-11-26": 1036,
+      "2026-11-27": 642,
+      "2026-11-28": 843
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "2026-11-29": 602,
+      "2026-11-30": 331,
+      "2026-11-23": 17,
+      "2026-11-24": 3,
+      "2026-11-25": 38,
+      "2026-11-26": 37,
+      "2026-11-27": 1034,
+      "2026-11-28": 771
+    },
+    "nexu-io/opengame": {
+      "2026-11-29": 734,
+      "2026-11-30": 237,
+      "2026-11-25": 5,
+      "2026-11-26": 1503,
+      "2026-11-27": 985,
+      "2026-11-28": 622
+    },
+    "sol1560/Captae": {
+      "2026-11-29": 494,
+      "2026-11-30": 149,
+      "2026-11-26": 0,
+      "2026-11-27": 24,
+      "2026-11-28": 846
+    },
+    "Nwflower/Reims-Go": {
+      "2026-11-29": 666,
+      "2026-11-30": 324,
+      "2026-11-28": 19
+    },
+    "clipy-recorder/clipy": {
+      "2026-11-29": 902,
+      "2026-11-30": 180,
+      "2026-11-22": 0,
+      "2026-11-23": 1,
+      "2026-11-24": 3,
+      "2026-11-25": 17,
+      "2026-11-26": 22,
+      "2026-11-27": 229,
+      "2026-11-28": 352
+    },
+    "beautifulrem/tdl-next": {
+      "2026-11-29": 319,
+      "2026-11-30": 164,
+      "2026-11-26": 0,
+      "2026-11-27": 1,
+      "2026-11-28": 743
+    },
+    "4lwayz/portwatch-vi": {
+      "2026-11-29": 385,
+      "2026-11-30": 160,
+      "2026-11-22": 78,
+      "2026-11-23": 1164,
+      "2026-11-24": 1837,
+      "2026-11-25": 1441,
+      "2026-11-26": 1533,
+      "2026-11-27": 806,
+      "2026-11-28": 502,
+      "2026-11-21": 1
+    },
+    "xikhar/papercraft": {
+      "2026-11-29": 384,
+      "2026-11-30": 219,
+      "2026-11-22": 171,
+      "2026-11-23": 219,
+      "2026-11-24": 137,
+      "2026-11-25": 93,
+      "2026-11-26": 122,
+      "2026-11-27": 193,
+      "2026-11-28": 457,
+      "2026-11-21": 84
+    },
+    "Marvisak/VIctory": {
+      "2026-11-29": 306,
+      "2026-11-30": 148,
+      "2026-11-23": 5836,
+      "2026-11-24": 5608,
+      "2026-11-25": 1100,
+      "2026-11-26": 778,
+      "2026-11-27": 444,
+      "2026-11-28": 370
+    },
+    "gokayfem/glsl-studies": {
+      "2026-11-29": 436,
+      "2026-11-30": 254,
+      "2026-11-27": 0,
+      "2026-11-28": 232
+    },
+    "ProjectLeonida/mandy": {
+      "2026-11-29": 257,
+      "2026-11-30": 144,
+      "2026-11-23": 670,
+      "2026-11-24": 1304,
+      "2026-11-25": 362,
+      "2026-11-26": 179,
+      "2026-11-27": 467,
+      "2026-11-28": 360
+    },
+    "ZiZc3/VI-Patch": {
+      "2026-11-29": 175,
+      "2026-11-30": 54,
+      "2026-11-27": 415,
+      "2026-11-28": 309
+    },
+    "zortos293/XSEmu": {
+      "2026-11-29": 206,
+      "2026-11-30": 70,
+      "2026-11-23": 0,
+      "2026-11-24": 0,
+      "2026-11-25": 0,
+      "2026-11-26": 756,
+      "2026-11-27": 175,
+      "2026-11-28": 274
+    },
+    "EL4CTEO/fast-anything": {
+      "2026-11-29": 232,
+      "2026-11-30": 107,
+      "2026-11-22": 1986,
+      "2026-11-23": 959,
+      "2026-11-24": 412,
+      "2026-11-25": 329,
+      "2026-11-26": 271,
+      "2026-11-27": 215,
+      "2026-11-28": 224,
+      "2026-11-21": 362
+    },
+    "dazacode/vilauncher": {
+      "2026-11-29": 98,
+      "2026-11-30": 42,
+      "2026-11-27": 402,
+      "2026-11-28": 307
+    },
+    "agentnativeinc/v2": {
+      "2026-11-29": 140,
+      "2026-11-30": 50,
+      "2026-11-23": 0,
+      "2026-11-24": 0,
+      "2026-11-25": 0,
+      "2026-11-26": 0,
+      "2026-11-27": 151,
+      "2026-11-28": 244
+    }
+  }
+}
