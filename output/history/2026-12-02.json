@@ -1,0 +1,712 @@
+{
+  "meta": {
+    "generated_at": "2026-12-02 05:39 UTC",
+    "generated_at_iso": "2026-12-02T05:39:37.325405+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-11-22",
+    "window_end": "2026-12-02",
+    "candidates": 150,
+    "valid": 108,
+    "flagged": 40,
+    "flagged_detail": [
+      {
+        "full_name": "relithlab/appkin",
+        "flag": "shape_cluster(3)",
+        "stars": 529
+      },
+      {
+        "full_name": "rokartur/vsrustium",
+        "flag": "shape_cluster(3)",
+        "stars": 428
+      },
+      {
+        "full_name": "Chingyim/Clack-Clack",
+        "flag": "shape_cluster(5)",
+        "stars": 720
+      },
+      {
+        "full_name": "RParagon/Launcher-do-rafa",
+        "flag": "shape_cluster(6)",
+        "stars": 387
+      },
+      {
+        "full_name": "Root0ne/gguf-radar",
+        "flag": "shape_cluster(6)",
+        "stars": 597
+      },
+      {
+        "full_name": "xuliang2024/video-watermark-remover",
+        "flag": "shape_cluster(5)",
+        "stars": 586
+      },
+      {
+        "full_name": "EricTechPro/jarvis",
+        "flag": "shape_cluster(3)",
+        "stars": 325
+      },
+      {
+        "full_name": "liu-qingyuan/together-cinema",
+        "flag": "shape_cluster(5)",
+        "stars": 573
+      },
+      {
+        "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+        "flag": "shape_cluster(6)",
+        "stars": 425
+      },
+      {
+        "full_name": "Fanch-hui/agy-lab",
+        "flag": "shape_cluster(6)",
+        "stars": 572
+      },
+      {
+        "full_name": "agentnativeinc/v2",
+        "flag": "shape_cluster(6)",
+        "stars": 622
+      },
+      {
+        "full_name": "kevintngo/cinderwatch",
+        "flag": "shape_cluster(6)",
+        "stars": 453
+      },
+      {
+        "full_name": "guanmo-ai/ui-moments",
+        "flag": "shape_cluster(6)",
+        "stars": 385
+      },
+      {
+        "full_name": "erkamyaman/rea-games",
+        "flag": "shape_cluster(5)",
+        "stars": 637
+      },
+      {
+        "full_name": "open-embodied/deephand",
+        "flag": "shape_cluster(5)",
+        "stars": 458
+      },
+      {
+        "full_name": "isaac-btw/AmericasLauncher",
+        "flag": "shape_cluster(5)",
+        "stars": 441
+      },
+      {
+        "full_name": "ankurmans/caldrin-search-oss",
+        "flag": "shape_cluster(3)",
+        "stars": 318
+      },
+      {
+        "full_name": "ChatAndBuild/conjectures",
+        "flag": "shape_cluster(3)",
+        "stars": 471
+      },
+      {
+        "full_name": "pragyaangaur/VIctory-macOS",
+        "flag": "shape_cluster(5)",
+        "stars": 454
+      },
+      {
+        "full_name": "fzakaria/tabernetes",
+        "flag": "shape_cluster(3)",
+        "stars": 339
+      },
+      {
+        "full_name": "kido-sh/kido",
+        "flag": "shape_cluster(6)",
+        "stars": 504
+      },
+      {
+        "full_name": "fzakaria/tabc",
+        "flag": "shape_cluster(3)",
+        "stars": 378
+      },
+      {
+        "full_name": "ElloboDK/KeyCat",
+        "flag": "shape_cluster(3)",
+        "stars": 356
+      },
+      {
+        "full_name": "mattpocock/cookout",
+        "flag": "shape_cluster(6)",
+        "stars": 407
+      },
+      {
+        "full_name": "EL4CTEO/shrink-anything",
+        "flag": "shape_cluster(5)",
+        "stars": 484
+      },
+      {
+        "full_name": "SulphurS16/Regaliant",
+        "flag": "shape_cluster(5)",
+        "stars": 569
+      },
+      {
+        "full_name": "Keel62155/VIctoryUnified",
+        "flag": "shape_cluster(6)",
+        "stars": 498
+      },
+      {
+        "full_name": "R44VC0RP/dashsplat",
+        "flag": "shape_cluster(6)",
+        "stars": 407
+      },
+      {
+        "full_name": "eelbaz/Recursive-Self-Improving-Loopers",
+        "flag": "shape_cluster(6)",
+        "stars": 641
+      },
+      {
+        "full_name": "antonpictures/youtube-punisher",
+        "flag": "shape_cluster(3)",
+        "stars": 348
+      },
+      {
+        "full_name": "bikini/minecraft2shell",
+        "flag": "shape_cluster(5)",
+        "stars": 494
+      },
+      {
+        "full_name": "oatraven/pro-tools-audio-x64",
+        "flag": "shape_cluster(5)",
+        "stars": 663
+      },
+      {
+        "full_name": "AttilaHuff/roblox-executor-x64",
+        "flag": "shape_cluster(5)",
+        "stars": 628
+      },
+      {
+        "full_name": "tantivyassembly/american-truck-simulator-companion-x64",
+        "flag": "shape_cluster(5)",
+        "stars": 574
+      },
+      {
+        "full_name": "statorwander4815/reaper-daw",
+        "flag": "shape_cluster(5)",
+        "stars": 534
+      },
+      {
+        "full_name": "mays69426/oobabooga-webui",
+        "flag": "shape_cluster(5)",
+        "stars": 488
+      },
+      {
+        "full_name": "plug650/geoserver-pro-x64",
+        "flag": "shape_cluster(4)",
+        "stars": 412
+      },
+      {
+        "full_name": "quiccheese/code-blocks-session-manager",
+        "flag": "shape_cluster(4)",
+        "stars": 406
+      },
+      {
+        "full_name": "phillip3275/parallels-desktop-setup",
+        "flag": "shape_cluster(4)",
+        "stars": 388
+      },
+      {
+        "full_name": "Kristoferh37374/capture-one-pro-windows-x64",
+        "flag": "shape_cluster(4)",
+        "stars": 345
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "description": "",
+      "created_at": "2026-11-27T20:42:34Z",
+      "age_days": 4,
+      "stars_now": 4468,
+      "cumulative": 4467,
+      "daily_latest": 2096,
+      "daily_today_partial": 0,
+      "daily_avg": 1116.75,
+      "slope_recent": 2073.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "created_at": "2026-11-26T21:26:45Z",
+      "age_days": 5,
+      "stars_now": 2899,
+      "cumulative": 2899,
+      "daily_latest": 874,
+      "daily_today_partial": 0,
+      "daily_avg": 579.8,
+      "slope_recent": 1251.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 13.597826086956522
+    },
+    {
+      "full_name": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "created_at": "2026-11-25T03:33:15Z",
+      "age_days": 7,
+      "stars_now": 1529,
+      "cumulative": 1529,
+      "daily_latest": 1141,
+      "daily_today_partial": 0,
+      "daily_avg": 218.42857142857142,
+      "slope_recent": 764.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "created_at": "2026-11-26T17:53:07Z",
+      "age_days": 5,
+      "stars_now": 3782,
+      "cumulative": 3782,
+      "daily_latest": 391,
+      "daily_today_partial": 0,
+      "daily_avg": 756.4,
+      "slope_recent": 658.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.296259842519685
+    },
+    {
+      "full_name": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "created_at": "2026-11-23T23:54:39Z",
+      "age_days": 8,
+      "stars_now": 4613,
+      "cumulative": 4612,
+      "daily_latest": 701,
+      "daily_today_partial": 0,
+      "daily_avg": 576.5,
+      "slope_recent": 514.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.256723716381418
+    },
+    {
+      "full_name": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "description": "",
+      "created_at": "2026-11-28T02:16:43Z",
+      "age_days": 4,
+      "stars_now": 1046,
+      "cumulative": 1044,
+      "daily_latest": 766,
+      "daily_today_partial": 0,
+      "daily_avg": 261.0,
+      "slope_recent": 466.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "created_at": "2026-11-28T10:38:22Z",
+      "age_days": 3,
+      "stars_now": 1565,
+      "cumulative": 1565,
+      "daily_latest": 366,
+      "daily_today_partial": 0,
+      "daily_avg": 521.6666666666666,
+      "slope_recent": 440.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "created_at": "2026-11-25T17:29:48Z",
+      "age_days": 6,
+      "stars_now": 4531,
+      "cumulative": 4531,
+      "daily_latest": 225,
+      "daily_today_partial": 0,
+      "daily_avg": 755.1666666666666,
+      "slope_recent": 430.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.484251968503937
+    },
+    {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "created_at": "2026-11-23T11:06:07Z",
+      "age_days": 8,
+      "stars_now": 3348,
+      "cumulative": 3348,
+      "daily_latest": 346,
+      "daily_today_partial": 0,
+      "daily_avg": 418.5,
+      "slope_recent": 425.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.47117516629711753
+    },
+    {
+      "full_name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "created_at": "2026-11-30T07:59:14Z",
+      "age_days": 1,
+      "stars_now": 632,
+      "cumulative": 632,
+      "daily_latest": 424,
+      "daily_today_partial": 0,
+      "daily_avg": 632.0,
+      "slope_recent": 424.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "created_at": "2026-11-25T10:35:45Z",
+      "age_days": 6,
+      "stars_now": 4661,
+      "cumulative": 4661,
+      "daily_latest": 379,
+      "daily_today_partial": 0,
+      "daily_avg": 776.8333333333334,
+      "slope_recent": 408.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.5087173100871731
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "created_at": "2026-11-25T07:28:51Z",
+      "age_days": 6,
+      "stars_now": 4628,
+      "cumulative": 4628,
+      "daily_latest": 277,
+      "daily_today_partial": 0,
+      "daily_avg": 771.3333333333334,
+      "slope_recent": 392.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.5293324342548887
+    },
+    {
+      "full_name": "eikkapine/jaxe",
+      "url": "https://github.com/eikkapine/jaxe",
+      "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "created_at": "2026-11-27T13:53:26Z",
+      "age_days": 4,
+      "stars_now": 919,
+      "cumulative": 919,
+      "daily_latest": 233,
+      "daily_today_partial": 0,
+      "daily_avg": 229.75,
+      "slope_recent": 374.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "description": "",
+      "created_at": "2026-11-29T19:24:32Z",
+      "age_days": 2,
+      "stars_now": 661,
+      "cumulative": 661,
+      "daily_latest": 314,
+      "daily_today_partial": 0,
+      "daily_avg": 330.5,
+      "slope_recent": 330.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "created_at": "2026-11-26T23:46:06Z",
+      "age_days": 5,
+      "stars_now": 605,
+      "cumulative": 605,
+      "daily_latest": 395,
+      "daily_today_partial": 0,
+      "daily_avg": 121.0,
+      "slope_recent": 302.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "created_at": "2026-11-26T17:00:03Z",
+      "age_days": 5,
+      "stars_now": 1557,
+      "cumulative": 1557,
+      "daily_latest": 232,
+      "daily_today_partial": 0,
+      "daily_avg": 311.4,
+      "slope_recent": 249.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.6702557200538358
+    },
+    {
+      "full_name": "firecrawl/yoji",
+      "url": "https://github.com/firecrawl/yoji",
+      "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "created_at": "2026-11-27T22:17:06Z",
+      "age_days": 4,
+      "stars_now": 459,
+      "cumulative": 459,
+      "daily_latest": 172,
+      "daily_today_partial": 0,
+      "daily_avg": 114.75,
+      "slope_recent": 229.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "created_at": "2026-11-30T16:12:36Z",
+      "age_days": 1,
+      "stars_now": 1160,
+      "cumulative": 1160,
+      "daily_latest": 221,
+      "daily_today_partial": 0,
+      "daily_avg": 1160.0,
+      "slope_recent": 221.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "ferloom/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+      "description": "BatteryHub - Rewritten in Rust",
+      "created_at": "2026-11-22T16:20:58Z",
+      "age_days": 9,
+      "stars_now": 939,
+      "cumulative": 939,
+      "daily_latest": 341,
+      "daily_today_partial": 0,
+      "daily_avg": 104.33333333333333,
+      "slope_recent": 220.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 2.4775280898876404
+    },
+    {
+      "full_name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
+      "created_at": "2026-11-30T23:33:35Z",
+      "age_days": 1,
+      "stars_now": 330,
+      "cumulative": 330,
+      "daily_latest": 206,
+      "daily_today_partial": 0,
+      "daily_avg": 330.0,
+      "slope_recent": 206.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "QuixiAI/nvdriver": {
+      "2026-11-29": 201,
+      "2026-11-30": 2051,
+      "2026-12-01": 2096,
+      "2026-12-02": 0,
+      "2026-11-27": 7,
+      "2026-11-28": 112
+    },
+    "readmet3xt-lab/foxhound": {
+      "2026-11-29": 213,
+      "2026-11-30": 1628,
+      "2026-12-01": 874,
+      "2026-12-02": 0,
+      "2026-11-26": 0,
+      "2026-11-27": 108,
+      "2026-11-28": 76
+    },
+    "baidu/Unlimited-SVG": {
+      "2026-11-29": 0,
+      "2026-11-30": 388,
+      "2026-12-01": 1141,
+      "2026-12-02": 0,
+      "2026-11-25": 0,
+      "2026-11-26": 0,
+      "2026-11-27": 0,
+      "2026-11-28": 0
+    },
+    "gary23w/f-ck_data_brokers": {
+      "2026-11-29": 982,
+      "2026-11-30": 926,
+      "2026-12-01": 391,
+      "2026-12-02": 0,
+      "2026-11-26": 467,
+      "2026-11-27": 450,
+      "2026-11-28": 566
+    },
+    "ProjectLeonida/mandy": {
+      "2026-11-29": 255,
+      "2026-11-30": 327,
+      "2026-12-01": 701,
+      "2026-12-02": 0,
+      "2026-11-23": 669,
+      "2026-11-24": 1301,
+      "2026-11-25": 362,
+      "2026-11-26": 179,
+      "2026-11-27": 463,
+      "2026-11-28": 355
+    },
+    "lobomfz/VIctory-xmem": {
+      "2026-11-29": 100,
+      "2026-11-30": 167,
+      "2026-12-01": 766,
+      "2026-12-02": 0,
+      "2026-11-28": 11
+    },
+    "Nwflower/Reims-Go": {
+      "2026-11-29": 666,
+      "2026-11-30": 514,
+      "2026-12-01": 366,
+      "2026-12-02": 0,
+      "2026-11-28": 19
+    },
+    "Reukix/Reloc": {
+      "2026-11-29": 823,
+      "2026-11-30": 636,
+      "2026-12-01": 225,
+      "2026-12-02": 0,
+      "2026-11-25": 147,
+      "2026-11-26": 922,
+      "2026-11-27": 837,
+      "2026-11-28": 941
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "2026-11-29": 600,
+      "2026-11-30": 504,
+      "2026-12-01": 346,
+      "2026-12-02": 0,
+      "2026-11-23": 17,
+      "2026-11-24": 2,
+      "2026-11-25": 38,
+      "2026-11-26": 37,
+      "2026-11-27": 1033,
+      "2026-11-28": 771
+    },
+    "antfu/img-auto-parallax": {
+      "2026-11-30": 208,
+      "2026-12-01": 424,
+      "2026-12-02": 0
+    },
+    "nexu-io/opengame": {
+      "2026-11-29": 733,
+      "2026-11-30": 438,
+      "2026-12-01": 379,
+      "2026-12-02": 0,
+      "2026-11-25": 5,
+      "2026-11-26": 1500,
+      "2026-11-27": 984,
+      "2026-11-28": 622
+    },
+    "alesha-pro/llm.asm": {
+      "2026-11-29": 626,
+      "2026-11-30": 508,
+      "2026-12-01": 277,
+      "2026-12-02": 0,
+      "2026-11-25": 699,
+      "2026-11-26": 1035,
+      "2026-11-27": 642,
+      "2026-11-28": 841
+    },
+    "eikkapine/jaxe": {
+      "2026-11-29": 128,
+      "2026-11-30": 516,
+      "2026-12-01": 233,
+      "2026-12-02": 0,
+      "2026-11-27": 23,
+      "2026-11-28": 19
+    },
+    "wespreadjam/openaeo": {
+      "2026-11-29": 0,
+      "2026-11-30": 347,
+      "2026-12-01": 314,
+      "2026-12-02": 0
+    },
+    "sherwinvishesh/clara": {
+      "2026-11-29": 0,
+      "2026-11-30": 210,
+      "2026-12-01": 395,
+      "2026-12-02": 0,
+      "2026-11-26": 0,
+      "2026-11-27": 0,
+      "2026-11-28": 0
+    },
+    "beautifulrem/tdl-next": {
+      "2026-11-29": 316,
+      "2026-11-30": 266,
+      "2026-12-01": 232,
+      "2026-12-02": 0,
+      "2026-11-26": 0,
+      "2026-11-27": 1,
+      "2026-11-28": 742
+    },
+    "firecrawl/yoji": {
+      "2026-11-29": 0,
+      "2026-11-30": 287,
+      "2026-12-01": 172,
+      "2026-12-02": 0,
+      "2026-11-27": 0,
+      "2026-11-28": 0
+    },
+    "Wangdev0/ebti": {
+      "2026-11-30": 939,
+      "2026-12-01": 221,
+      "2026-12-02": 0
+    },
+    "ferloom/Wireless-Device-Battery-Monitor": {
+      "2026-11-29": 83,
+      "2026-11-30": 100,
+      "2026-12-01": 341,
+      "2026-12-02": 0,
+      "2026-11-22": 26,
+      "2026-11-23": 51,
+      "2026-11-24": 50,
+      "2026-11-25": 55,
+      "2026-11-26": 55,
+      "2026-11-27": 102,
+      "2026-11-28": 76
+    },
+    "NebuSec/ArtexPot": {
+      "2026-11-30": 124,
+      "2026-12-01": 206,
+      "2026-12-02": 0
+    }
+  }
+}
