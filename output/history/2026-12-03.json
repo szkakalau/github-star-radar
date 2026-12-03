@@ -1,0 +1,838 @@
+{
+  "meta": {
+    "generated_at": "2026-12-03 10:05 UTC",
+    "generated_at_iso": "2026-12-03T10:05:28.575975+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-11-23",
+    "window_end": "2026-12-03",
+    "candidates": 150,
+    "valid": 80,
+    "flagged": 62,
+    "flagged_detail": [
+      {
+        "full_name": "ShortWolfEast/maxon-redshift-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "walkerel1f/everything-1-5",
+        "flag": "shape_cluster(53)",
+        "stars": 334
+      },
+      {
+        "full_name": "Proxylab2001/reclass-net",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "rashid-alvarez-79/solidedge-2026-foundation",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "rogersgalih80/plugin-boutique-carbon-electra",
+        "flag": "shape_cluster(53)",
+        "stars": 336
+      },
+      {
+        "full_name": "hubscripttrue7044/newfangled-equivocate",
+        "flag": "shape_cluster(53)",
+        "stars": 334
+      },
+      {
+        "full_name": "reynoldsluis/plugin-alliance-shadow-hills",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "walkerjoko/lovo-ai-pro-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "quietbig/image-line-sytrus",
+        "flag": "shape_cluster(53)",
+        "stars": 330
+      },
+      {
+        "full_name": "nileshgroup1991/izotope-nectar-4",
+        "flag": "shape_cluster(53)",
+        "stars": 334
+      },
+      {
+        "full_name": "RizkiM4rtins66/mcdsp-e670-v7",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "weirussell/readcube-papers",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "rochatushar/goodhertz-tupe",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "ydang186/newfangled-saturate",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "Wijay2174/ptc-creo-sketch-3",
+        "flag": "shape_cluster(53)",
+        "stars": 330
+      },
+      {
+        "full_name": "sandersxiang/vectorworks-landmark-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 334
+      },
+      {
+        "full_name": "Sah1nmichael05/sandra-platinum-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 332
+      },
+      {
+        "full_name": "watsonswati500/fig-terminal-pro",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "tree-kernel-west-02/v-ray-7",
+        "flag": "shape_cluster(53)",
+        "stars": 330
+      },
+      {
+        "full_name": "theresamorozov/pro-writing-aid-premium",
+        "flag": "shape_cluster(53)",
+        "stars": 330
+      },
+      {
+        "full_name": "Sanchezcatherine/hola-vpn-plus",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "Vi5antoso86/splice-studio",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "tobennapavlov73/character-animator-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "webstudiocode9/pika-art-pro",
+        "flag": "shape_cluster(53)",
+        "stars": 332
+      },
+      {
+        "full_name": "PoojaCruz/topaz-studio",
+        "flag": "shape_cluster(53)",
+        "stars": 332
+      },
+      {
+        "full_name": "robertomoore/drake-tax-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "Sazheng70/izotope-tonal-balance",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "Prasetyo-santos1996/u-he-repro-1",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "susanwojcik2004/dreamweaver-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "rahbar7/bbedit-15",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "yuri-sethi698/lacerte-tax-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 332
+      },
+      {
+        "full_name": "correiaok4n4/arturia-minilab-3",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "raymondsantoso77/atlas-vpn-premium",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "vargaszachary/reason-13-suite",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "RizkiM4rtins66/mcdsp-fb-6500-v7",
+        "flag": "shape_cluster(53)",
+        "stars": 336
+      },
+      {
+        "full_name": "script-lab-true-35/bruno-desktop-pro",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "SotoAmira/docker-desktop-business",
+        "flag": "shape_cluster(53)",
+        "stars": 332
+      },
+      {
+        "full_name": "queryteamloop1985/adwcleaner-pro",
+        "flag": "shape_cluster(53)",
+        "stars": 330
+      },
+      {
+        "full_name": "syncproxybyte/crystaldiskinfo-pro",
+        "flag": "shape_cluster(53)",
+        "stars": 337
+      },
+      {
+        "full_name": "skypro87/transmit-5",
+        "flag": "shape_cluster(53)",
+        "stars": 334
+      },
+      {
+        "full_name": "ZainabBozkurt/autocad-lt-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 334
+      },
+      {
+        "full_name": "olgadesign04/mathworks-simscape",
+        "flag": "shape_cluster(53)",
+        "stars": 334
+      },
+      {
+        "full_name": "greenteamsky/mem-labs-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "thakurjames/parallels-desktop-19-pro",
+        "flag": "shape_cluster(53)",
+        "stars": 333
+      },
+      {
+        "full_name": "simsek-linda/powermill-autodesk",
+        "flag": "shape_cluster(53)",
+        "stars": 332
+      },
+      {
+        "full_name": "S3gomez/steelseries-engine-3",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "sofiamukherjee/antares-auto-tune-pro-x",
+        "flag": "shape_cluster(53)",
+        "stars": 330
+      },
+      {
+        "full_name": "Saurabh-digital/cmder",
+        "flag": "shape_cluster(53)",
+        "stars": 332
+      },
+      {
+        "full_name": "shashanks44/play-ht-pro-2026",
+        "flag": "shape_cluster(53)",
+        "stars": 332
+      },
+      {
+        "full_name": "rain-loud-1985/izotope-iris-2",
+        "flag": "shape_cluster(53)",
+        "stars": 331
+      },
+      {
+        "full_name": "rock-snow-repo/solidworks-cam",
+        "flag": "shape_cluster(53)",
+        "stars": 330
+      },
+      {
+        "full_name": "itsthecsguy/ratchet",
+        "flag": "shape_cluster(3)",
+        "stars": 375
+      },
+      {
+        "full_name": "starx237/readable-ai-writing",
+        "flag": "shape_cluster(3)",
+        "stars": 358
+      },
+      {
+        "full_name": "nolan2628/ZVE10-Plugin",
+        "flag": "shape_cluster(53)",
+        "stars": 350
+      },
+      {
+        "full_name": "Root0ne/gguf-radar",
+        "flag": "shape_cluster(3)",
+        "stars": 635
+      },
+      {
+        "full_name": "xuliang2024/video-watermark-remover",
+        "flag": "shape_cluster(3)",
+        "stars": 619
+      },
+      {
+        "full_name": "Nyxera0x/blueprint",
+        "flag": "shape_cluster(53)",
+        "stars": 371
+      },
+      {
+        "full_name": "mocasus/unprompted",
+        "flag": "shape_cluster(3)",
+        "stars": 538
+      },
+      {
+        "full_name": "erkamyaman/rea-games",
+        "flag": "shape_cluster(3)",
+        "stars": 655
+      },
+      {
+        "full_name": "fzakaria/tabernetes",
+        "flag": "shape_cluster(3)",
+        "stars": 348
+      },
+      {
+        "full_name": "nullmoth/daisy",
+        "flag": "shape_cluster(3)",
+        "stars": 496
+      },
+      {
+        "full_name": "Keel62155/VIctoryUnified",
+        "flag": "shape_cluster(3)",
+        "stars": 503
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "description": "",
+      "created_at": "2026-11-27T20:42:34Z",
+      "age_days": 5,
+      "stars_now": 5946,
+      "cumulative": 5946,
+      "daily_latest": 1259,
+      "daily_today_partial": 77,
+      "daily_avg": 1189.2,
+      "slope_recent": 1749.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 11.178913738019169
+    },
+    {
+      "full_name": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "created_at": "2026-11-25T03:33:15Z",
+      "age_days": 8,
+      "stars_now": 2307,
+      "cumulative": 2307,
+      "daily_latest": 617,
+      "daily_today_partial": 53,
+      "daily_avg": 288.375,
+      "slope_recent": 933.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "description": "A port interface for running Xbox games on PC",
+      "created_at": "2026-11-23T23:54:39Z",
+      "age_days": 9,
+      "stars_now": 5278,
+      "cumulative": 5276,
+      "daily_latest": 573,
+      "daily_today_partial": 27,
+      "daily_avg": 586.2222222222222,
+      "slope_recent": 673.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 2.2191103789126854
+    },
+    {
+      "full_name": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "description": "",
+      "created_at": "2026-11-28T02:16:43Z",
+      "age_days": 5,
+      "stars_now": 1650,
+      "cumulative": 1648,
+      "daily_latest": 521,
+      "daily_today_partial": 29,
+      "daily_avg": 329.6,
+      "slope_recent": 671.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "created_at": "2026-11-26T21:26:45Z",
+      "age_days": 6,
+      "stars_now": 3331,
+      "cumulative": 3329,
+      "daily_latest": 381,
+      "daily_today_partial": 20,
+      "daily_avg": 554.8333333333334,
+      "slope_recent": 646.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 4.501742160278746
+    },
+    {
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "created_at": "2026-12-01T11:45:03Z",
+      "age_days": 1,
+      "stars_now": 1017,
+      "cumulative": 1017,
+      "daily_latest": 541,
+      "daily_today_partial": 33,
+      "daily_avg": 1017.0,
+      "slope_recent": 541.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "created_at": "2026-11-25T07:28:51Z",
+      "age_days": 8,
+      "stars_now": 5300,
+      "cumulative": 5300,
+      "daily_latest": 585,
+      "daily_today_partial": 75,
+      "daily_avg": 662.5,
+      "slope_recent": 440.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.6013651877133106
+    },
+    {
+      "full_name": "rokartur/vsrustium",
+      "url": "https://github.com/rokartur/vsrustium",
+      "description": "VS Code, rebuilt in Rust",
+      "created_at": "2026-11-25T10:08:13Z",
+      "age_days": 7,
+      "stars_now": 829,
+      "cumulative": 829,
+      "daily_latest": 354,
+      "daily_today_partial": 14,
+      "daily_avg": 118.42857142857143,
+      "slope_recent": 406.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "created_at": "2026-11-26T17:53:07Z",
+      "age_days": 6,
+      "stars_now": 4215,
+      "cumulative": 4215,
+      "daily_latest": 374,
+      "daily_today_partial": 24,
+      "daily_avg": 702.5,
+      "slope_recent": 401.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.5184227537168714
+    },
+    {
+      "full_name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "created_at": "2026-11-25T10:35:45Z",
+      "age_days": 7,
+      "stars_now": 5113,
+      "cumulative": 5113,
+      "daily_latest": 342,
+      "daily_today_partial": 53,
+      "daily_avg": 730.4285714285714,
+      "slope_recent": 390.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.5760709010339734
+    },
+    {
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "created_at": "2026-11-23T11:06:07Z",
+      "age_days": 9,
+      "stars_now": 3782,
+      "cumulative": 3782,
+      "daily_latest": 376,
+      "daily_today_partial": 24,
+      "daily_avg": 420.22222222222223,
+      "slope_recent": 380.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.5558802045288532
+    },
+    {
+      "full_name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "created_at": "2026-11-28T10:38:22Z",
+      "age_days": 4,
+      "stars_now": 1914,
+      "cumulative": 1914,
+      "daily_latest": 258,
+      "daily_today_partial": 36,
+      "daily_avg": 478.5,
+      "slope_recent": 340.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "created_at": "2026-11-30T11:52:19Z",
+      "age_days": 2,
+      "stars_now": 627,
+      "cumulative": 627,
+      "daily_latest": 516,
+      "daily_today_partial": 39,
+      "daily_avg": 313.5,
+      "slope_recent": 293.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "created_at": "2026-11-30T07:59:14Z",
+      "age_days": 3,
+      "stars_now": 798,
+      "cumulative": 798,
+      "daily_latest": 135,
+      "daily_today_partial": 6,
+      "daily_avg": 266.0,
+      "slope_recent": 292.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "created_at": "2026-11-26T23:46:06Z",
+      "age_days": 6,
+      "stars_now": 786,
+      "cumulative": 786,
+      "daily_latest": 148,
+      "daily_today_partial": 4,
+      "daily_avg": 131.0,
+      "slope_recent": 286.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "created_at": "2026-11-26T17:00:03Z",
+      "age_days": 6,
+      "stars_now": 1846,
+      "cumulative": 1846,
+      "daily_latest": 260,
+      "daily_today_partial": 3,
+      "daily_avg": 307.6666666666667,
+      "slope_recent": 260.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.4938388625592417
+    },
+    {
+      "full_name": "relithlab/appkin",
+      "url": "https://github.com/relithlab/appkin",
+      "description": "Appkin, a self-hosted Android app builder",
+      "created_at": "2026-11-24T20:38:28Z",
+      "age_days": 8,
+      "stars_now": 531,
+      "cumulative": 531,
+      "daily_latest": 2,
+      "daily_today_partial": 0,
+      "daily_avg": 66.375,
+      "slope_recent": 252.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X/S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "created_at": "2026-11-25T11:02:41Z",
+      "age_days": 7,
+      "stars_now": 931,
+      "cumulative": 931,
+      "daily_latest": 434,
+      "daily_today_partial": 54,
+      "daily_avg": 133.0,
+      "slope_recent": 234.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 3.6850393700787403
+    },
+    {
+      "full_name": "LumineResearch/Lumine2",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "description": "",
+      "created_at": "2026-11-30T13:16:58Z",
+      "age_days": 2,
+      "stars_now": 451,
+      "cumulative": 451,
+      "daily_latest": 328,
+      "daily_today_partial": 23,
+      "daily_avg": 225.5,
+      "slope_recent": 214.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "description": "",
+      "created_at": "2026-11-29T19:24:32Z",
+      "age_days": 3,
+      "stars_now": 770,
+      "cumulative": 770,
+      "daily_latest": 86,
+      "daily_today_partial": 1,
+      "daily_avg": 256.6666666666667,
+      "slope_recent": 211.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "QuixiAI/nvdriver": {
+      "2026-11-29": 201,
+      "2026-11-30": 2050,
+      "2026-12-01": 2240,
+      "2026-12-02": 1259,
+      "2026-12-03": 77,
+      "2026-11-27": 7,
+      "2026-11-28": 112
+    },
+    "baidu/Unlimited-SVG": {
+      "2026-11-29": 0,
+      "2026-11-30": 387,
+      "2026-12-01": 1250,
+      "2026-12-02": 617,
+      "2026-12-03": 53,
+      "2026-11-25": 0,
+      "2026-11-26": 0,
+      "2026-11-27": 0,
+      "2026-11-28": 0
+    },
+    "ProjectLeonida/mandy": {
+      "2026-11-29": 255,
+      "2026-11-30": 327,
+      "2026-12-01": 774,
+      "2026-12-02": 573,
+      "2026-12-03": 27,
+      "2026-11-23": 667,
+      "2026-11-24": 1297,
+      "2026-11-25": 362,
+      "2026-11-26": 179,
+      "2026-11-27": 463,
+      "2026-11-28": 352
+    },
+    "lobomfz/VIctory-xmem": {
+      "2026-11-29": 99,
+      "2026-11-30": 166,
+      "2026-12-01": 822,
+      "2026-12-02": 521,
+      "2026-12-03": 29,
+      "2026-11-28": 11
+    },
+    "readmet3xt-lab/foxhound": {
+      "2026-11-29": 213,
+      "2026-11-30": 1622,
+      "2026-12-01": 911,
+      "2026-12-02": 381,
+      "2026-12-03": 20,
+      "2026-11-26": 0,
+      "2026-11-27": 108,
+      "2026-11-28": 74
+    },
+    "paipiange/uncensored-nsfw-ai-zh": {
+      "2026-12-01": 443,
+      "2026-12-02": 541,
+      "2026-12-03": 33
+    },
+    "alesha-pro/llm.asm": {
+      "2026-11-29": 626,
+      "2026-11-30": 505,
+      "2026-12-01": 296,
+      "2026-12-02": 585,
+      "2026-12-03": 75,
+      "2026-11-25": 699,
+      "2026-11-26": 1034,
+      "2026-11-27": 641,
+      "2026-11-28": 839
+    },
+    "rokartur/vsrustium": {
+      "2026-11-29": 0,
+      "2026-11-30": 0,
+      "2026-12-01": 459,
+      "2026-12-02": 354,
+      "2026-12-03": 14,
+      "2026-11-25": 0,
+      "2026-11-26": 0,
+      "2026-11-27": 2,
+      "2026-11-28": 0
+    },
+    "gary23w/f-ck_data_brokers": {
+      "2026-11-29": 982,
+      "2026-11-30": 925,
+      "2026-12-01": 428,
+      "2026-12-02": 374,
+      "2026-12-03": 24,
+      "2026-11-26": 467,
+      "2026-11-27": 450,
+      "2026-11-28": 565
+    },
+    "nexu-io/opengame": {
+      "2026-11-29": 733,
+      "2026-11-30": 438,
+      "2026-12-01": 438,
+      "2026-12-02": 342,
+      "2026-12-03": 53,
+      "2026-11-25": 5,
+      "2026-11-26": 1499,
+      "2026-11-27": 984,
+      "2026-11-28": 621
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "2026-11-29": 599,
+      "2026-11-30": 504,
+      "2026-12-01": 385,
+      "2026-12-02": 376,
+      "2026-12-03": 24,
+      "2026-11-23": 17,
+      "2026-11-24": 2,
+      "2026-11-25": 38,
+      "2026-11-26": 37,
+      "2026-11-27": 1030,
+      "2026-11-28": 770
+    },
+    "Nwflower/Reims-Go": {
+      "2026-11-29": 666,
+      "2026-11-30": 512,
+      "2026-12-01": 423,
+      "2026-12-02": 258,
+      "2026-12-03": 36,
+      "2026-11-28": 19
+    },
+    "Futureppo/fuck_baidunetdisk": {
+      "2026-11-30": 2,
+      "2026-12-01": 70,
+      "2026-12-02": 516,
+      "2026-12-03": 39
+    },
+    "antfu/img-auto-parallax": {
+      "2026-11-30": 208,
+      "2026-12-01": 449,
+      "2026-12-02": 135,
+      "2026-12-03": 6
+    },
+    "sherwinvishesh/clara": {
+      "2026-11-29": 0,
+      "2026-11-30": 209,
+      "2026-12-01": 425,
+      "2026-12-02": 148,
+      "2026-12-03": 4,
+      "2026-11-26": 0,
+      "2026-11-27": 0,
+      "2026-11-28": 0
+    },
+    "beautifulrem/tdl-next": {
+      "2026-11-29": 315,
+      "2026-11-30": 266,
+      "2026-12-01": 261,
+      "2026-12-02": 260,
+      "2026-12-03": 3,
+      "2026-11-26": 0,
+      "2026-11-27": 1,
+      "2026-11-28": 740
+    },
+    "relithlab/appkin": {
+      "2026-11-29": 0,
+      "2026-11-30": 27,
+      "2026-12-01": 502,
+      "2026-12-02": 2,
+      "2026-12-03": 0,
+      "2026-11-24": 0,
+      "2026-11-25": 0,
+      "2026-11-26": 0,
+      "2026-11-27": 0,
+      "2026-11-28": 0
+    },
+    "isaac-btw/AmericasLauncher": {
+      "2026-11-29": 62,
+      "2026-11-30": 46,
+      "2026-12-01": 34,
+      "2026-12-02": 434,
+      "2026-12-03": 54,
+      "2026-11-25": 28,
+      "2026-11-26": 114,
+      "2026-11-27": 94,
+      "2026-11-28": 65
+    },
+    "LumineResearch/Lumine2": {
+      "2026-11-30": 0,
+      "2026-12-01": 100,
+      "2026-12-02": 328,
+      "2026-12-03": 23
+    },
+    "wespreadjam/openaeo": {
+      "2026-11-29": 0,
+      "2026-11-30": 347,
+      "2026-12-01": 336,
+      "2026-12-02": 86,
+      "2026-12-03": 1
+    }
+  }
+}
