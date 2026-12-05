@@ -1,18 +1,18 @@
-## 涨星榜 2026-12-04
+## 涨星榜 2026-12-05
 
-扫描 150 个新仓 → 74 个有效 → 过滤 65 个刷量；Top 10：
+扫描 150 个新仓 → 72 个有效 → 过滤 55 个刷量；Top 10：
 
 | # | 项目 | 一句话介绍 | 当前 Star | 近3日斜率 | 趋势 |
 |---:|---|---|---:|---:|---|
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender… | 7,156 | 4012/天 | 样本不足 |
-| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run macOS applications on your Windows desktop… | 2,997 | 1227/天 | 样本不足 |
-| 3 | [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | — | 6,572 | 912/天 | 平稳 0.81x |
-| 4 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | A 326M-parameter decoder-only Transformer… | 1,246 | 843/天 | 样本不足 |
-| 5 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Unlimited SVG Works: Trace On — Projection of… | 2,781 | 520/天 | 加速 2.69x |
-| 6 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Qwen3-0.6B inference (12 KB), bare-metal… | 5,746 | 499/天 | 平稳 0.88x |
-| 7 | [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) | A modern Windows launcher that automatically… | 1,518 | 457/天 | 加速 8.46x |
-| 8 | [Kenzamn/lily](https://github.com/Kenzamn/lily) | — | 451 | 420/天 | 样本不足 |
-| 9 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | — | 2,025 | 418/天 | 加速 3.18x |
-| 10 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | 去你妈的限速，百度网盘不限速下载！ | 928 | 401/天 | 样本不足 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender… | 9,170 | 3072/天 | 样本不足 |
+| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run macOS applications on your Windows desktop… | 3,601 | 1052/天 | 样本不足 |
+| 3 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | Dictator for Windows: an AI agent for your PC… | 757 | 753/天 | 样本不足 |
+| 4 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | A 326M-parameter decoder-only Transformer… | 1,614 | 720/天 | 样本不足 |
+| 5 | [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) | — | 6,893 | 431/天 | 减速 0.20x |
+| 6 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | A free, open-source virtual AI Key and AI Port… | 977 | 406/天 | 样本不足 |
+| 7 | [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) | — | 1,008 | 293/天 | 样本不足 |
+| 8 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Native desktop apps in Rust, rendered on the… | 1,209 | 290/天 | 加速 1.62x |
+| 9 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | — | 2,193 | 267/天 | 减速 0.54x |
+| 10 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Portable GPU-accelerated macOS VM launcher for… | 2,505 | 262/天 | 减速 0.56x |
 
 完整榜单（含统计口径）：https://github.com/szkakalau/github-star-radar/blob/main/output/README.md
