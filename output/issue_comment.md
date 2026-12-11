@@ -1,18 +1,18 @@
-## 涨星榜 2026-12-09
+## 涨星榜 2026-12-11
 
-扫描 150 个新仓 → 114 个有效 → 过滤 6 个刷量；Top 10：
+扫描 150 个新仓 → 73 个有效 → 过滤 58 个刷量；Top 10：
 
 | # | 项目 | 一句话介绍 | 当前 Star | 近3日斜率 | 趋势 |
 |---:|---|---|---:|---:|---|
-| 1 | [larpcity/larp](https://github.com/larpcity/larp) | larp (CNF Build) - GPL-3.0-or-later Xbox Series… | 14,038 | 2934/天 | 样本不足 |
-| 2 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure-Rust 3D modeling engine for AI… | 15,832 | 1327/天 | 减速 0.62x |
-| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | 4,635 | 1274/天 | 样本不足 |
-| 4 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | — | 2,643 | 945/天 | 样本不足 |
-| 5 | [sai2fast/zword](https://github.com/sai2fast/zword) | The reverse engineering engine built for AI… | 1,806 | 897/天 | 样本不足 |
-| 6 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Run macOS applications on your Windows desktop… | 6,513 | 714/天 | 平稳 1.03x |
-| 7 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | — | 2,390 | 626/天 | 样本不足 |
-| 8 | [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | The open-source repository for Vidu S3… | 1,108 | 516/天 | 样本不足 |
-| 9 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | An Agent Skill for making pixel art games and… | 2,252 | 481/天 | 样本不足 |
-| 10 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Fast native Windows 10/11 command runner, smart… | 1,562 | 475/天 | 样本不足 |
+| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You're in iOS. | 4,937 | 2316/天 | 样本不足 |
+| 2 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | The math behind quant trading bots: 10 levels… | 3,041 | 1808/天 | 样本不足 |
+| 3 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure-Rust 3D modeling engine for AI… | 17,489 | 1556/天 | 平稳 1.09x |
+| 4 | [larpcity/larp](https://github.com/larpcity/larp) | LarpCity main repository. Read-only mirror… | 15,622 | 1468/天 | 减速 0.43x |
+| 5 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Curated list of awesome Claude trading… | 4,201 | 1200/天 | 样本不足 |
+| 6 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | 5,818 | 1026/天 | 样本不足 |
+| 7 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | Zero-SDK WebGL2 Live2D Studio for LangCore… | 1,707 | 842/天 | 样本不足 |
+| 8 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Performance-engineered production LLM inference… | 2,921 | 836/天 | 新爆发 |
+| 9 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | — | 1,470 | 736/天 | 样本不足 |
+| 10 | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | VODKA — high-performance Windows D3D12 Xbox… | 1,253 | 582/天 | 样本不足 |
 
 完整榜单（含统计口径）：https://github.com/szkakalau/github-star-radar/blob/main/output/README.md
