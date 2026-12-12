@@ -1,31 +1,31 @@
 # GitHub 新项目涨星榜
 
-**统计时间**：2026-12-12 01:22 UTC　|　**更新频率**：每日一次　|　**窗口**：创建 ≤ 10 天
+**统计时间**：2026-12-12 23:56 UTC　|　**更新频率**：每日一次　|　**窗口**：创建 ≤ 10 天
 
-> 共扫描 150 个候选项目，有效 84 个，另过滤 63 个疑似推广矩阵／刷量仓库，下列为前 20 名。
+> 共扫描 150 个候选项目，有效 83 个，另过滤 41 个疑似推广矩阵／刷量仓库，下列为前 20 名。
 
 | # | 项目 | 一句话介绍 | 创建时间 | 当前 Star | 累计增长 | 最新完整日新增 | 今日(未完) | 日均新增 | 近3日斜率 | 趋势 |
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You're in iOS. | 2026-12-09 | 8,130 | 8,130 | 2,217 | 0 | 4065.0 | 2755.5 | 样本不足 |
-| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks… | 2026-12-10 | 5,006 | 5,006 | 2,462 | 0 | 5006.0 | 2462.0 | 样本不足 |
-| 3 | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop… | 2026-12-06 | 3,538 | 3,539 | 1,684 | 0 | 707.8 | 1500.5 | 新爆发 |
-| 4 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Curated factory of every free AI API : 89 verified providers, 458 free models & upto… | 2026-12-10 | 1,972 | 1,972 | 1,424 | 0 | 1972.0 | 1424.0 | 样本不足 |
-| 5 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | — | 2026-12-08 | 2,621 | 2,622 | 619 | 0 | 874.0 | 1310.5 | 样本不足 |
-| 6 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions… | 2026-12-09 | 3,446 | 3,446 | 348 | 0 | 1723.0 | 1106.5 | 样本不足 |
-| 7 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to… | 2026-12-02 | 18,501 | 18,501 | 717 | 0 | 2055.7 | 1072.5 | 平稳 (0.81x) |
-| 8 | [anshpay/simbox](https://github.com/anshpay/simbox) | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2… | 2026-12-08 | 2,013 | 2,013 | 1,038 | 0 | 671.0 | 1006.5 | 样本不足 |
-| 9 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local… | 2026-12-09 | 2,638 | 2,638 | 511 | 0 | 1319.0 | 887.5 | 样本不足 |
-| 10 | [larpcity/larp](https://github.com/larpcity/larp) | LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp | 2026-12-05 | 16,106 | 16,106 | 365 | 0 | 2684.3 | 706.0 | 减速 (0.24x) |
-| 11 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | 2026-12-06 | 6,223 | 6,221 | 249 | 0 | 1244.2 | 467.5 | 减速 (0.37x) |
-| 12 | [anomalyco/tear](https://github.com/anomalyco/tear) | Deterministic simulation and model-based testing. Verify your code. | 2026-12-10 | 1,516 | 1,516 | 431 | 0 | 1516.0 | 431.0 | 样本不足 |
-| 13 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Performance-engineered production LLM inference engine and NKI kernel stack for AWS… | 2026-12-05 | 3,373 | 3,373 | 375 | 0 | 562.2 | 420.5 | 减速 (0.67x) |
-| 14 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer… | 2026-12-09 | 898 | 898 | 232 | 0 | 449.0 | 359.0 | 样本不足 |
-| 15 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | Open Factory Spec is an open, declarative specification for building software factories. | 2026-12-09 | 697 | 697 | 392 | 0 | 348.5 | 348.5 | 样本不足 |
-| 16 | [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS | 2026-12-09 | 1,376 | 1,376 | 184 | 0 | 688.0 | 330.5 | 样本不足 |
-| 17 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI… | 2026-12-02 | 1,856 | 1,856 | 619 | 0 | 206.2 | 328.0 | 加速 (2.05x) |
-| 18 | [copymuse/iReloc](https://github.com/copymuse/iReloc) | iOS accessory-level location simulator(Virtual Accessory GPS) | 2026-12-02 | 599 | 599 | 385 | 0 | 66.6 | 299.5 | 新爆发 |
-| 19 | [papapitufo/atlas](https://github.com/papapitufo/atlas) | Claude Code plugin: see a codebase as nested boxes, and what changed | 2026-12-07 | 585 | 585 | 323 | 0 | 146.2 | 292.5 | 样本不足 |
-| 20 | [sai2fast/zword](https://github.com/sai2fast/zword) | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds… | 2026-12-07 | 2,517 | 2,514 | 213 | 0 | 628.5 | 289.5 | 样本不足 |
+| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You're in iOS. | 2026-12-09 | 10,036 | 10,036 | 2,850 | 1,285 | 3345.3 | 3067.5 | 样本不足 |
+| 2 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks… | 2026-12-10 | 5,769 | 5,769 | 2,765 | 465 | 2884.5 | 2765.0 | 样本不足 |
+| 3 | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop… | 2026-12-06 | 5,795 | 5,796 | 2,184 | 1,765 | 966.0 | 1748.0 | 新爆发 |
+| 4 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Curated factory of every free AI API : 89 verified providers, 458 free models & upto… | 2026-12-10 | 2,545 | 2,545 | 1,674 | 323 | 1272.5 | 1674.0 | 样本不足 |
+| 5 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | — | 2026-12-08 | 2,925 | 2,926 | 720 | 205 | 731.5 | 1360.0 | 样本不足 |
+| 6 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions… | 2026-12-09 | 3,663 | 3,663 | 442 | 125 | 1221.0 | 1152.5 | 样本不足 |
+| 7 | [anshpay/simbox](https://github.com/anshpay/simbox) | Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2… | 2026-12-08 | 2,856 | 2,856 | 1,317 | 565 | 714.0 | 1145.5 | 样本不足 |
+| 8 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local… | 2026-12-09 | 2,898 | 2,898 | 611 | 161 | 966.0 | 937.5 | 样本不足 |
+| 9 | [larpcity/larp](https://github.com/larpcity/larp) | LarpCity main repository. | 2026-12-05 | 16,481 | 16,481 | 496 | 282 | 2354.4 | 769.5 | 减速 (0.26x) |
+| 10 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | 2026-12-06 | 6,495 | 6,494 | 330 | 195 | 1082.3 | 507.0 | 减速 (0.40x) |
+| 11 | [anomalyco/tear](https://github.com/anomalyco/tear) | Deterministic simulation and model-based testing. Verify your code. | 2026-12-10 | 1,662 | 1,662 | 481 | 97 | 831.0 | 481.0 | 样本不足 |
+| 12 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Performance-engineered production LLM inference engine and NKI kernel stack for AWS… | 2026-12-05 | 3,476 | 3,476 | 455 | 25 | 496.6 | 460.5 | 减速 (0.74x) |
+| 13 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | Open Factory Spec is an open, declarative specification for building software factories. | 2026-12-09 | 1,065 | 1,065 | 497 | 263 | 355.0 | 401.0 | 样本不足 |
+| 14 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer… | 2026-12-09 | 1,011 | 1,011 | 288 | 57 | 337.0 | 387.0 | 样本不足 |
+| 15 | [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS | 2026-12-09 | 1,479 | 1,479 | 215 | 74 | 493.0 | 345.5 | 样本不足 |
+| 16 | [sai2fast/zword](https://github.com/sai2fast/zword) | The reverse engineering engine built for AI agents. Decompile whole binaries in seconds… | 2026-12-07 | 2,667 | 2,664 | 257 | 106 | 532.8 | 311.5 | 样本不足 |
+| 17 | [papapitufo/atlas](https://github.com/papapitufo/atlas) | Claude Code plugin: see a codebase as nested boxes, and what changed | 2026-12-07 | 690 | 690 | 351 | 77 | 138.0 | 306.5 | 样本不足 |
+| 18 | [openface-ai/openface](https://github.com/openface-ai/openface) | — | 2026-12-10 | 339 | 340 | 241 | 81 | 170.0 | 241.0 | 样本不足 |
+| 19 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar… | 2026-12-07 | 587 | 586 | 157 | 97 | 117.2 | 229.0 | 样本不足 |
+| 20 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp… | 2026-12-09 | 639 | 639 | 191 | 164 | 213.0 | 219.5 | 样本不足 |
 
 ## 统计口径
 
