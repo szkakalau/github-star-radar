@@ -1,0 +1,813 @@
+{
+  "meta": {
+    "generated_at": "2026-12-12 01:22 UTC",
+    "generated_at_iso": "2026-12-12T01:22:40.123806+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-02",
+    "window_end": "2026-12-12",
+    "candidates": 150,
+    "valid": 84,
+    "flagged": 63,
+    "flagged_detail": [
+      {
+        "full_name": "xikhar/playbanana3",
+        "flag": "shape_cluster(8)",
+        "stars": 380
+      },
+      {
+        "full_name": "renzyxreal/WacOS",
+        "flag": "shape_cluster(8)",
+        "stars": 430
+      },
+      {
+        "full_name": "10291124jcjc-dotcom/guiji-wedding-mv",
+        "flag": "shape_cluster(24)",
+        "stars": 474
+      },
+      {
+        "full_name": "facebookresearch/loopmap",
+        "flag": "shape_cluster(24)",
+        "stars": 585
+      },
+      {
+        "full_name": "ACDevkit/Kerosene",
+        "flag": "shape_cluster(8)",
+        "stars": 400
+      },
+      {
+        "full_name": "mingzi206-gh/GemBridge",
+        "flag": "shape_cluster(8)",
+        "stars": 388
+      },
+      {
+        "full_name": "zhiran233/bitcoin-quantum-resilience",
+        "flag": "shape_cluster(24)",
+        "stars": 573
+      },
+      {
+        "full_name": "Ryze-AI-Adgent/meta-ads-skills",
+        "flag": "shape_cluster(3)",
+        "stars": 261
+      },
+      {
+        "full_name": "Ryze-AI-Adgent/seo-skills",
+        "flag": "shape_cluster(3)",
+        "stars": 267
+      },
+      {
+        "full_name": "Ryze-AI-Adgent/google-ads-skills",
+        "flag": "shape_cluster(3)",
+        "stars": 257
+      },
+      {
+        "full_name": "roboterax/Fast-RUA",
+        "flag": "shape_cluster(24)",
+        "stars": 560
+      },
+      {
+        "full_name": "wiseaser/qwen4-35b-on-8gb-vram-80toks",
+        "flag": "shape_cluster(24)",
+        "stars": 402
+      },
+      {
+        "full_name": "traumzip/Ounce2NX",
+        "flag": "shape_cluster(24)",
+        "stars": 528
+      },
+      {
+        "full_name": "wrong-nebula/tinyNeDO",
+        "flag": "shape_cluster(24)",
+        "stars": 377
+      },
+      {
+        "full_name": "stubbi/qed",
+        "flag": "shape_cluster(24)",
+        "stars": 419
+      },
+      {
+        "full_name": "lexifina/lean-us-law",
+        "flag": "shape_cluster(24)",
+        "stars": 358
+      },
+      {
+        "full_name": "motease/tibridge-ce",
+        "flag": "shape_cluster(8)",
+        "stars": 347
+      },
+      {
+        "full_name": "zahT3/china",
+        "flag": "shape_cluster(8)",
+        "stars": 372
+      },
+      {
+        "full_name": "huami1314/WCLab",
+        "flag": "shape_cluster(24)",
+        "stars": 526
+      },
+      {
+        "full_name": "panxxpan/Tela-H3-Studio",
+        "flag": "shape_cluster(8)",
+        "stars": 306
+      },
+      {
+        "full_name": "richardsondx/lean-canadian-law",
+        "flag": "shape_cluster(7)",
+        "stars": 274
+      },
+      {
+        "full_name": "sakuraoxo-clio/weiyu-vibevideo-skills",
+        "flag": "shape_cluster(24)",
+        "stars": 503
+      },
+      {
+        "full_name": "boracomet/go-anything",
+        "flag": "shape_cluster(24)",
+        "stars": 417
+      },
+      {
+        "full_name": "sui1559/Copycopy",
+        "flag": "shape_cluster(8)",
+        "stars": 438
+      },
+      {
+        "full_name": "bruceblay/materia-ui",
+        "flag": "shape_cluster(5)",
+        "stars": 693
+      },
+      {
+        "full_name": "michaelheina/threejs-cinematic-skill-for-agents",
+        "flag": "shape_cluster(7)",
+        "stars": 267
+      },
+      {
+        "full_name": "shuo4476-ship-it/muse-active-learning",
+        "flag": "shape_cluster(24)",
+        "stars": 341
+      },
+      {
+        "full_name": "LAP87/OpenDJI",
+        "flag": "shape_cluster(7)",
+        "stars": 291
+      },
+      {
+        "full_name": "taiparcufel1972/dota-2-wardcall-overlay",
+        "flag": "shape_cluster(6)",
+        "stars": 287
+      },
+      {
+        "full_name": "igorsyrbu/openboard",
+        "flag": "shape_cluster(24)",
+        "stars": 480
+      },
+      {
+        "full_name": "jizizr/uulan",
+        "flag": "shape_cluster(24)",
+        "stars": 327
+      },
+      {
+        "full_name": "glycanprenac1987/dota-2-lanecall-overlay",
+        "flag": "shape_cluster(6)",
+        "stars": 289
+      },
+      {
+        "full_name": "italreustan1980/escape-from-tarkov-quietfuse-tracker",
+        "flag": "shape_cluster(6)",
+        "stars": 285
+      },
+      {
+        "full_name": "synvia-corp/Open-Higgsfield",
+        "flag": "shape_cluster(7)",
+        "stars": 275
+      },
+      {
+        "full_name": "preswithddragom1987/league-of-legends-queuehawk-tracker",
+        "flag": "shape_cluster(6)",
+        "stars": 288
+      },
+      {
+        "full_name": "quirucanne1971/dota-2-hourwarden-timer",
+        "flag": "shape_cluster(6)",
+        "stars": 287
+      },
+      {
+        "full_name": "rodelsverse1973/path-of-exile-2-shardlens-overlay",
+        "flag": "shape_cluster(6)",
+        "stars": 282
+      },
+      {
+        "full_name": "ethanplusai/designtaste",
+        "flag": "shape_cluster(24)",
+        "stars": 337
+      },
+      {
+        "full_name": "matheusmongarde/zapflow",
+        "flag": "shape_cluster(24)",
+        "stars": 526
+      },
+      {
+        "full_name": "myominnoo/pelican-down",
+        "flag": "shape_cluster(24)",
+        "stars": 367
+      },
+      {
+        "full_name": "matheusmongarde/pulse",
+        "flag": "shape_cluster(7)",
+        "stars": 288
+      },
+      {
+        "full_name": "murasamelabo/how-ad-works",
+        "flag": "shape_cluster(24)",
+        "stars": 408
+      },
+      {
+        "full_name": "DelusionalWizard/Delusion",
+        "flag": "shape_cluster(24)",
+        "stars": 356
+      },
+      {
+        "full_name": "DrCintas/quantum-safe",
+        "flag": "shape_cluster(24)",
+        "stars": 318
+      },
+      {
+        "full_name": "d3xvn/pawn",
+        "flag": "shape_cluster(24)",
+        "stars": 363
+      },
+      {
+        "full_name": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+        "flag": "shape_cluster(24)",
+        "stars": 287
+      },
+      {
+        "full_name": "lucasapolinarioo/instafast-plus",
+        "flag": "shape_cluster(7)",
+        "stars": 302
+      },
+      {
+        "full_name": "pgarba/kraftwerk",
+        "flag": "shape_cluster(7)",
+        "stars": 263
+      },
+      {
+        "full_name": "bunnymarcus/nano-banana-3-api",
+        "flag": "shape_cluster(5)",
+        "stars": 804
+      },
+      {
+        "full_name": "limin112/paperX",
+        "flag": "shape_cluster(24)",
+        "stars": 397
+      },
+      {
+        "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+        "flag": "shape_cluster(5)",
+        "stars": 715
+      },
+      {
+        "full_name": "righrasliastif1987/quadsmith",
+        "flag": "shape_cluster(5)",
+        "stars": 696
+      },
+      {
+        "full_name": "bigedpauprof1983/commonvault",
+        "flag": "shape_cluster(5)",
+        "stars": 679
+      },
+      {
+        "full_name": "ampdonortrolley/antimicrox-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 477
+      },
+      {
+        "full_name": "Archmorattle/ExplorerPatcher-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 476
+      },
+      {
+        "full_name": "ActivistHide/BorderlessGaming-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 475
+      },
+      {
+        "full_name": "AmberVendorRuminate/btcrecover-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 474
+      },
+      {
+        "full_name": "Archivelyafill/ludusavi-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 472
+      },
+      {
+        "full_name": "AdmiralForum50/QuickLook-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 471
+      },
+      {
+        "full_name": "agentassistantrouter/r2modman-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 470
+      },
+      {
+        "full_name": "AreaScreenSteal/Optimizer-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 468
+      },
+      {
+        "full_name": "AlchemistModify/Sparrow-Wallet-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 466
+      },
+      {
+        "full_name": "AssassinMedicStage/vanitygen-plusplus-Enhanced",
+        "flag": "shape_cluster(10)",
+        "stars": 465
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "created_at": "2026-12-09T12:52:57Z",
+      "age_days": 2,
+      "stars_now": 8130,
+      "cumulative": 8130,
+      "daily_latest": 2217,
+      "daily_today_partial": 0,
+      "daily_avg": 4065.0,
+      "slope_recent": 2755.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "created_at": "2026-12-10T16:25:28Z",
+      "age_days": 1,
+      "stars_now": 5006,
+      "cumulative": 5006,
+      "daily_latest": 2462,
+      "daily_today_partial": 0,
+      "daily_avg": 5006.0,
+      "slope_recent": 2462.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "created_at": "2026-12-06T21:12:44Z",
+      "age_days": 5,
+      "stars_now": 3538,
+      "cumulative": 3539,
+      "daily_latest": 1684,
+      "daily_today_partial": 0,
+      "daily_avg": 707.8,
+      "slope_recent": 1500.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "created_at": "2026-12-10T15:21:20Z",
+      "age_days": 1,
+      "stars_now": 1972,
+      "cumulative": 1972,
+      "daily_latest": 1424,
+      "daily_today_partial": 0,
+      "daily_avg": 1972.0,
+      "slope_recent": 1424.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": "",
+      "created_at": "2026-12-08T14:10:15Z",
+      "age_days": 3,
+      "stars_now": 2621,
+      "cumulative": 2622,
+      "daily_latest": 619,
+      "daily_today_partial": 0,
+      "daily_avg": 874.0,
+      "slope_recent": 1310.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "created_at": "2026-12-09T22:03:13Z",
+      "age_days": 2,
+      "stars_now": 3446,
+      "cumulative": 3446,
+      "daily_latest": 348,
+      "daily_today_partial": 0,
+      "daily_avg": 1723.0,
+      "slope_recent": 1106.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "created_at": "2026-12-02T18:09:07Z",
+      "age_days": 9,
+      "stars_now": 18501,
+      "cumulative": 18501,
+      "daily_latest": 717,
+      "daily_today_partial": 0,
+      "daily_avg": 2055.6666666666665,
+      "slope_recent": 1072.5,
+      "slope_window": 3,
+      "trend": "平稳",
+      "trend_ratio": 0.8097395243488109
+    },
+    {
+      "full_name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "created_at": "2026-12-08T11:49:20Z",
+      "age_days": 3,
+      "stars_now": 2013,
+      "cumulative": 2013,
+      "daily_latest": 1038,
+      "daily_today_partial": 0,
+      "daily_avg": 671.0,
+      "slope_recent": 1006.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "created_at": "2026-12-09T12:17:22Z",
+      "age_days": 2,
+      "stars_now": 2638,
+      "cumulative": 2638,
+      "daily_latest": 511,
+      "daily_today_partial": 0,
+      "daily_avg": 1319.0,
+      "slope_recent": 887.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "created_at": "2026-12-05T11:09:19Z",
+      "age_days": 6,
+      "stars_now": 16106,
+      "cumulative": 16106,
+      "daily_latest": 365,
+      "daily_today_partial": 0,
+      "daily_avg": 2684.3333333333335,
+      "slope_recent": 706.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.24178082191780823
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "created_at": "2026-12-06T05:12:35Z",
+      "age_days": 5,
+      "stars_now": 6223,
+      "cumulative": 6221,
+      "daily_latest": 249,
+      "daily_today_partial": 0,
+      "daily_avg": 1244.2,
+      "slope_recent": 467.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.3675314465408805
+    },
+    {
+      "full_name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "created_at": "2026-12-10T17:27:35Z",
+      "age_days": 1,
+      "stars_now": 1516,
+      "cumulative": 1516,
+      "daily_latest": 431,
+      "daily_today_partial": 0,
+      "daily_avg": 1516.0,
+      "slope_recent": 431.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "created_at": "2026-12-05T14:06:06Z",
+      "age_days": 6,
+      "stars_now": 3373,
+      "cumulative": 3373,
+      "daily_latest": 375,
+      "daily_today_partial": 0,
+      "daily_avg": 562.1666666666666,
+      "slope_recent": 420.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.6738782051282052
+    },
+    {
+      "full_name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "created_at": "2026-12-09T16:31:18Z",
+      "age_days": 2,
+      "stars_now": 898,
+      "cumulative": 898,
+      "daily_latest": 232,
+      "daily_today_partial": 0,
+      "daily_avg": 449.0,
+      "slope_recent": 359.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "created_at": "2026-12-09T22:12:08Z",
+      "age_days": 2,
+      "stars_now": 697,
+      "cumulative": 697,
+      "daily_latest": 392,
+      "daily_today_partial": 0,
+      "daily_avg": 348.5,
+      "slope_recent": 348.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "facebookresearch/universal-brain",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "created_at": "2026-12-09T09:17:43Z",
+      "age_days": 2,
+      "stars_now": 1376,
+      "cumulative": 1376,
+      "daily_latest": 184,
+      "daily_today_partial": 0,
+      "daily_avg": 688.0,
+      "slope_recent": 330.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "created_at": "2026-12-02T12:46:30Z",
+      "age_days": 9,
+      "stars_now": 1856,
+      "cumulative": 1856,
+      "daily_latest": 619,
+      "daily_today_partial": 0,
+      "daily_avg": 206.22222222222223,
+      "slope_recent": 328.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 2.05
+    },
+    {
+      "full_name": "copymuse/iReloc",
+      "url": "https://github.com/copymuse/iReloc",
+      "description": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+      "created_at": "2026-12-02T15:02:45Z",
+      "age_days": 9,
+      "stars_now": 599,
+      "cumulative": 599,
+      "daily_latest": 385,
+      "daily_today_partial": 0,
+      "daily_avg": 66.55555555555556,
+      "slope_recent": 299.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "papapitufo/atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+      "created_at": "2026-12-07T16:42:54Z",
+      "age_days": 4,
+      "stars_now": 585,
+      "cumulative": 585,
+      "daily_latest": 323,
+      "daily_today_partial": 0,
+      "daily_avg": 146.25,
+      "slope_recent": 292.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "created_at": "2026-12-07T06:58:03Z",
+      "age_days": 4,
+      "stars_now": 2517,
+      "cumulative": 2514,
+      "daily_latest": 213,
+      "daily_today_partial": 0,
+      "daily_avg": 628.5,
+      "slope_recent": 289.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "tiann/iDroid": {
+      "2026-12-09": 2619,
+      "2026-12-10": 3294,
+      "2026-12-11": 2217,
+      "2026-12-12": 0
+    },
+    "51bodila/all-uncensored-ai": {
+      "2026-12-10": 2544,
+      "2026-12-11": 2462,
+      "2026-12-12": 0
+    },
+    "skuza-oss/vodka": {
+      "2026-12-06": 0,
+      "2026-12-07": 2,
+      "2026-12-08": 88,
+      "2026-12-09": 448,
+      "2026-12-10": 1317,
+      "2026-12-11": 1684,
+      "2026-12-12": 0
+    },
+    "RitOnchain/awesome-free-ai-apis": {
+      "2026-12-10": 548,
+      "2026-12-11": 1424,
+      "2026-12-12": 0
+    },
+    "QwenLM/Qwen-SVG": {
+      "2026-12-08": 0,
+      "2026-12-09": 1,
+      "2026-12-10": 2002,
+      "2026-12-11": 619,
+      "2026-12-12": 0
+    },
+    "51bodila/quant-trading-math": {
+      "2026-12-09": 1233,
+      "2026-12-10": 1865,
+      "2026-12-11": 348,
+      "2026-12-12": 0
+    },
+    "wrong-nebula/sculta": {
+      "2026-12-06": 1426,
+      "2026-12-07": 1417,
+      "2026-12-08": 1232,
+      "2026-12-09": 1987,
+      "2026-12-10": 1428,
+      "2026-12-11": 717,
+      "2026-12-12": 0,
+      "2026-12-02": 2060,
+      "2026-12-03": 3990,
+      "2026-12-04": 2119,
+      "2026-12-05": 2125
+    },
+    "anshpay/simbox": {
+      "2026-12-08": 0,
+      "2026-12-09": 0,
+      "2026-12-10": 975,
+      "2026-12-11": 1038,
+      "2026-12-12": 0
+    },
+    "Misakago/langcore-live2d-studio": {
+      "2026-12-09": 863,
+      "2026-12-10": 1264,
+      "2026-12-11": 511,
+      "2026-12-12": 0
+    },
+    "larpcity/larp": {
+      "2026-12-06": 3709,
+      "2026-12-07": 3143,
+      "2026-12-08": 2697,
+      "2026-12-09": 2029,
+      "2026-12-10": 1047,
+      "2026-12-11": 365,
+      "2026-12-12": 0,
+      "2026-12-05": 3116
+    },
+    "HKUDS/Game-Anything": {
+      "2026-12-06": 1217,
+      "2026-12-07": 1733,
+      "2026-12-08": 811,
+      "2026-12-09": 1525,
+      "2026-12-10": 686,
+      "2026-12-11": 249,
+      "2026-12-12": 0
+    },
+    "anomalyco/tear": {
+      "2026-12-10": 1085,
+      "2026-12-11": 431,
+      "2026-12-12": 0
+    },
+    "Covex-Code/covex-neuron": {
+      "2026-12-06": 0,
+      "2026-12-07": 0,
+      "2026-12-08": 1248,
+      "2026-12-09": 1284,
+      "2026-12-10": 466,
+      "2026-12-11": 375,
+      "2026-12-12": 0,
+      "2026-12-05": 0
+    },
+    "maobao-ai/banana3-25d-parallax": {
+      "2026-12-09": 180,
+      "2026-12-10": 486,
+      "2026-12-11": 232,
+      "2026-12-12": 0
+    },
+    "warpdotdev/open-factory-spec": {
+      "2026-12-09": 0,
+      "2026-12-10": 305,
+      "2026-12-11": 392,
+      "2026-12-12": 0
+    },
+    "facebookresearch/universal-brain": {
+      "2026-12-09": 715,
+      "2026-12-10": 477,
+      "2026-12-11": 184,
+      "2026-12-12": 0
+    },
+    "mrnote-ai/MRNote": {
+      "2026-12-06": 215,
+      "2026-12-07": 108,
+      "2026-12-08": 212,
+      "2026-12-09": 661,
+      "2026-12-10": 37,
+      "2026-12-11": 619,
+      "2026-12-12": 0,
+      "2026-12-02": 0,
+      "2026-12-03": 1,
+      "2026-12-04": 1,
+      "2026-12-05": 2
+    },
+    "copymuse/iReloc": {
+      "2026-12-06": 0,
+      "2026-12-07": 0,
+      "2026-12-08": 0,
+      "2026-12-09": 0,
+      "2026-12-10": 214,
+      "2026-12-11": 385,
+      "2026-12-12": 0,
+      "2026-12-02": 0,
+      "2026-12-03": 0,
+      "2026-12-04": 0,
+      "2026-12-05": 0
+    },
+    "papapitufo/atlas": {
+      "2026-12-07": 0,
+      "2026-12-08": 0,
+      "2026-12-09": 0,
+      "2026-12-10": 262,
+      "2026-12-11": 323,
+      "2026-12-12": 0
+    },
+    "sai2fast/zword": {
+      "2026-12-07": 635,
+      "2026-12-08": 893,
+      "2026-12-09": 407,
+      "2026-12-10": 366,
+      "2026-12-11": 213,
+      "2026-12-12": 0
+    }
+  }
+}
