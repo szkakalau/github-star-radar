@@ -1,0 +1,642 @@
+{
+  "meta": {
+    "generated_at": "2026-12-15 04:54 UTC",
+    "generated_at_iso": "2026-12-15T04:54:09.919840+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-05",
+    "window_end": "2026-12-15",
+    "candidates": 150,
+    "valid": 117,
+    "flagged": 27,
+    "flagged_detail": [
+      {
+        "full_name": "anshpay/simbox",
+        "flag": "shape_cluster(3)",
+        "stars": 3366
+      },
+      {
+        "full_name": "clipy-recorder/claude-code-screen-recorder",
+        "flag": "shape_cluster(5)",
+        "stars": 460
+      },
+      {
+        "full_name": "Misakago/langcore-live2d-studio",
+        "flag": "shape_cluster(3)",
+        "stars": 3335
+      },
+      {
+        "full_name": "clipy-recorder/video-to-markdown",
+        "flag": "shape_cluster(5)",
+        "stars": 430
+      },
+      {
+        "full_name": "future-agi/omega",
+        "flag": "shape_cluster(5)",
+        "stars": 399
+      },
+      {
+        "full_name": "clipy-recorder/codex-screen-recorder",
+        "flag": "shape_cluster(5)",
+        "stars": 418
+      },
+      {
+        "full_name": "clipy-recorder/claude-watch-video",
+        "flag": "shape_cluster(5)",
+        "stars": 414
+      },
+      {
+        "full_name": "QwenLM/Qwen-SVG",
+        "flag": "shape_cluster(3)",
+        "stars": 3277
+      },
+      {
+        "full_name": "lostfnm/hotd0g",
+        "flag": "shape_cluster(3)",
+        "stars": 704
+      },
+      {
+        "full_name": "gogoymh/ontology-anything",
+        "flag": "shape_cluster(3)",
+        "stars": 649
+      },
+      {
+        "full_name": "HamRadioDude/NanoVNA-DipStick",
+        "flag": "shape_cluster(3)",
+        "stars": 707
+      },
+      {
+        "full_name": "renzyxreal/WacOS",
+        "flag": "shape_cluster(3)",
+        "stars": 710
+      },
+      {
+        "full_name": "openface-ai/openface",
+        "flag": "shape_cluster(6)",
+        "stars": 464
+      },
+      {
+        "full_name": "ThinkOffApp/tensorfold-iphone",
+        "flag": "shape_cluster(6)",
+        "stars": 408
+      },
+      {
+        "full_name": "Jonnyhlkw/muse-xkit",
+        "flag": "shape_cluster(4)",
+        "stars": 375
+      },
+      {
+        "full_name": "weightspacelabs/theta",
+        "flag": "shape_cluster(3)",
+        "stars": 763
+      },
+      {
+        "full_name": "AdityaKodez/winkfold",
+        "flag": "shape_cluster(4)",
+        "stars": 354
+      },
+      {
+        "full_name": "byJoey/cfnew-node",
+        "flag": "shape_cluster(6)",
+        "stars": 437
+      },
+      {
+        "full_name": "xikhar/playbanana3",
+        "flag": "shape_cluster(6)",
+        "stars": 437
+      },
+      {
+        "full_name": "suyash-singh101/fast-dpdfnet",
+        "flag": "shape_cluster(3)",
+        "stars": 737
+      },
+      {
+        "full_name": "antfu/sketch-svg-match",
+        "flag": "shape_cluster(4)",
+        "stars": 381
+      },
+      {
+        "full_name": "haskaomni/koma-rig",
+        "flag": "shape_cluster(4)",
+        "stars": 382
+      },
+      {
+        "full_name": "vipeak/vipeak-ai-intro",
+        "flag": "shape_cluster(3)",
+        "stars": 301
+      },
+      {
+        "full_name": "LoreanXavier/WinCompositorGuard",
+        "flag": "shape_cluster(6)",
+        "stars": 436
+      },
+      {
+        "full_name": "limin112/paperX",
+        "flag": "shape_cluster(6)",
+        "stars": 404
+      },
+      {
+        "full_name": "sarwarner/dark-social-attribution",
+        "flag": "shape_cluster(3)",
+        "stars": 281
+      },
+      {
+        "full_name": "glycanprenac1987/dota-2-lanecall-overlay",
+        "flag": "shape_cluster(3)",
+        "stars": 289
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "created_at": "2026-12-06T21:12:44Z",
+      "age_days": 8,
+      "stars_now": 10203,
+      "cumulative": 10203,
+      "daily_latest": 1487,
+      "daily_today_partial": 0,
+      "daily_avg": 1275.375,
+      "slope_recent": 1872.0,
+      "slope_window": 3,
+      "trend": "平稳",
+      "trend_ratio": 1.0755530020109163
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "created_at": "2026-12-09T12:52:57Z",
+      "age_days": 5,
+      "stars_now": 13208,
+      "cumulative": 13208,
+      "daily_latest": 1156,
+      "daily_today_partial": 0,
+      "daily_avg": 2641.6,
+      "slope_recent": 1323.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.432375040836328
+    },
+    {
+      "full_name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "created_at": "2026-12-11T16:31:45Z",
+      "age_days": 3,
+      "stars_now": 1744,
+      "cumulative": 1744,
+      "daily_latest": 331,
+      "daily_today_partial": 0,
+      "daily_avg": 581.3333333333334,
+      "slope_recent": 505.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "created_at": "2026-12-11T04:21:45Z",
+      "age_days": 4,
+      "stars_now": 2474,
+      "cumulative": 2474,
+      "daily_latest": 331,
+      "daily_today_partial": 0,
+      "daily_avg": 618.5,
+      "slope_recent": 495.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "created_at": "2026-12-08T08:20:41Z",
+      "age_days": 6,
+      "stars_now": 1109,
+      "cumulative": 1109,
+      "daily_latest": 222,
+      "daily_today_partial": 0,
+      "daily_avg": 184.83333333333334,
+      "slope_recent": 492.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 12.792207792207792
+    },
+    {
+      "full_name": "bharinosha/portfolio-analysis",
+      "url": "https://github.com/bharinosha/portfolio-analysis",
+      "description": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
+      "created_at": "2026-12-13T23:27:31Z",
+      "age_days": 1,
+      "stars_now": 482,
+      "cumulative": 482,
+      "daily_latest": 482,
+      "daily_today_partial": 0,
+      "daily_avg": 482.0,
+      "slope_recent": 482.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "created_at": "2026-12-06T05:12:35Z",
+      "age_days": 8,
+      "stars_now": 7449,
+      "cumulative": 7447,
+      "daily_latest": 286,
+      "daily_today_partial": 0,
+      "daily_avg": 930.875,
+      "slope_recent": 393.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.7774480712166172
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "created_at": "2026-12-10T16:25:28Z",
+      "age_days": 4,
+      "stars_now": 6709,
+      "cumulative": 6709,
+      "daily_latest": 311,
+      "daily_today_partial": 0,
+      "daily_avg": 1677.25,
+      "slope_recent": 378.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "markmini1234/ARTEX-Ultra",
+      "url": "https://github.com/markmini1234/ARTEX-Ultra",
+      "description": "",
+      "created_at": "2026-12-06T05:32:21Z",
+      "age_days": 8,
+      "stars_now": 718,
+      "cumulative": 718,
+      "daily_latest": 300,
+      "daily_today_partial": 0,
+      "daily_avg": 89.75,
+      "slope_recent": 358.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "created_at": "2026-12-10T21:52:25Z",
+      "age_days": 4,
+      "stars_now": 692,
+      "cumulative": 692,
+      "daily_latest": 134,
+      "daily_today_partial": 0,
+      "daily_avg": 173.0,
+      "slope_recent": 345.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "created_at": "2026-12-12T01:26:58Z",
+      "age_days": 3,
+      "stars_now": 1897,
+      "cumulative": 1884,
+      "daily_latest": 250,
+      "daily_today_partial": 0,
+      "daily_avg": 628.0,
+      "slope_recent": 328.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "created_at": "2026-12-12T08:03:30Z",
+      "age_days": 2,
+      "stars_now": 809,
+      "cumulative": 809,
+      "daily_latest": 272,
+      "daily_today_partial": 0,
+      "daily_avg": 404.5,
+      "slope_recent": 290.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "created_at": "2026-12-13T03:00:55Z",
+      "age_days": 2,
+      "stars_now": 683,
+      "cumulative": 667,
+      "daily_latest": 287,
+      "daily_today_partial": 0,
+      "daily_avg": 333.5,
+      "slope_recent": 287.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "created_at": "2026-12-06T11:32:02Z",
+      "age_days": 8,
+      "stars_now": 880,
+      "cumulative": 880,
+      "daily_latest": 392,
+      "daily_today_partial": 0,
+      "daily_avg": 110.0,
+      "slope_recent": 275.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 8.348484848484848
+    },
+    {
+      "full_name": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "created_at": "2026-12-12T12:06:44Z",
+      "age_days": 2,
+      "stars_now": 599,
+      "cumulative": 599,
+      "daily_latest": 98,
+      "daily_today_partial": 0,
+      "daily_avg": 299.5,
+      "slope_recent": 263.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "description": "LarpCity main repository.",
+      "created_at": "2026-12-05T11:09:19Z",
+      "age_days": 9,
+      "stars_now": 17017,
+      "cumulative": 17017,
+      "daily_latest": 221,
+      "daily_today_partial": 0,
+      "daily_avg": 1890.7777777777778,
+      "slope_recent": 258.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.33702737940026073
+    },
+    {
+      "full_name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "created_at": "2026-12-08T11:07:44Z",
+      "age_days": 6,
+      "stars_now": 1598,
+      "cumulative": 1598,
+      "daily_latest": 322,
+      "daily_today_partial": 0,
+      "daily_avg": 266.3333333333333,
+      "slope_recent": 245.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.3058510638297873
+    },
+    {
+      "full_name": "huami1314/Facet",
+      "url": "https://github.com/huami1314/Facet",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "created_at": "2026-12-12T11:38:12Z",
+      "age_days": 2,
+      "stars_now": 916,
+      "cumulative": 916,
+      "daily_latest": 129,
+      "daily_today_partial": 0,
+      "daily_avg": 458.0,
+      "slope_recent": 225.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "created_at": "2026-12-11T22:53:47Z",
+      "age_days": 3,
+      "stars_now": 924,
+      "cumulative": 924,
+      "daily_latest": 75,
+      "daily_today_partial": 0,
+      "daily_avg": 308.0,
+      "slope_recent": 213.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "created_at": "2026-12-12T17:49:42Z",
+      "age_days": 2,
+      "stars_now": 689,
+      "cumulative": 689,
+      "daily_latest": 104,
+      "daily_today_partial": 0,
+      "daily_avg": 344.5,
+      "slope_recent": 212.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "skuza-oss/vodka": {
+      "2026-12-13": 2257,
+      "2026-12-14": 1487,
+      "2026-12-15": 0,
+      "2026-12-06": 0,
+      "2026-12-07": 2,
+      "2026-12-08": 86,
+      "2026-12-09": 445,
+      "2026-12-10": 1305,
+      "2026-12-11": 2176,
+      "2026-12-12": 2445
+    },
+    "tiann/iDroid": {
+      "2026-12-13": 1491,
+      "2026-12-14": 1156,
+      "2026-12-15": 0,
+      "2026-12-09": 2605,
+      "2026-12-10": 3280,
+      "2026-12-11": 2842,
+      "2026-12-12": 1834
+    },
+    "petergpt/cpp-3d-styles": {
+      "2026-12-13": 679,
+      "2026-12-14": 331,
+      "2026-12-15": 0,
+      "2026-12-11": 281,
+      "2026-12-12": 453
+    },
+    "ACE-Music/ACE-Music-V1-Flash": {
+      "2026-12-13": 659,
+      "2026-12-14": 331,
+      "2026-12-15": 0,
+      "2026-12-11": 563,
+      "2026-12-12": 921
+    },
+    "mikutyan4/P-Accept": {
+      "2026-12-13": 763,
+      "2026-12-14": 222,
+      "2026-12-15": 0,
+      "2026-12-08": 7,
+      "2026-12-09": 9,
+      "2026-12-10": 25,
+      "2026-12-11": 52,
+      "2026-12-12": 31
+    },
+    "bharinosha/portfolio-analysis": {
+      "2026-12-13": 0,
+      "2026-12-14": 482,
+      "2026-12-15": 0
+    },
+    "HKUDS/Game-Anything": {
+      "2026-12-13": 500,
+      "2026-12-14": 286,
+      "2026-12-15": 0,
+      "2026-12-06": 1217,
+      "2026-12-07": 1732,
+      "2026-12-08": 811,
+      "2026-12-09": 1523,
+      "2026-12-10": 682,
+      "2026-12-11": 329,
+      "2026-12-12": 367
+    },
+    "51bodila/all-uncensored-ai": {
+      "2026-12-13": 446,
+      "2026-12-14": 311,
+      "2026-12-15": 0,
+      "2026-12-10": 2536,
+      "2026-12-11": 2760,
+      "2026-12-12": 656
+    },
+    "markmini1234/ARTEX-Ultra": {
+      "2026-12-13": 417,
+      "2026-12-14": 300,
+      "2026-12-15": 0,
+      "2026-12-06": 0,
+      "2026-12-07": 0,
+      "2026-12-08": 0,
+      "2026-12-09": 0,
+      "2026-12-10": 0,
+      "2026-12-11": 0,
+      "2026-12-12": 1
+    },
+    "O2eg/prompt-and-agent-engineering": {
+      "2026-12-13": 557,
+      "2026-12-14": 134,
+      "2026-12-15": 0,
+      "2026-12-10": 0,
+      "2026-12-11": 0,
+      "2026-12-12": 1
+    },
+    "anomalyco/blood": {
+      "2026-12-13": 407,
+      "2026-12-14": 250,
+      "2026-12-15": 0,
+      "2026-12-12": 1227
+    },
+    "zhenbai123/GPT-code-video-skills": {
+      "2026-12-13": 309,
+      "2026-12-14": 272,
+      "2026-12-15": 0,
+      "2026-12-12": 228
+    },
+    "cayden970207/nb3-pixel-character-craft": {
+      "2026-12-13": 380,
+      "2026-12-14": 287,
+      "2026-12-15": 0
+    },
+    "doorlessai/explainer-video": {
+      "2026-12-13": 159,
+      "2026-12-14": 392,
+      "2026-12-15": 0,
+      "2026-12-06": 2,
+      "2026-12-07": 76,
+      "2026-12-08": 64,
+      "2026-12-09": 49,
+      "2026-12-10": 40,
+      "2026-12-11": 26,
+      "2026-12-12": 72
+    },
+    "Exploit-Garbage/Plumb": {
+      "2026-12-13": 428,
+      "2026-12-14": 98,
+      "2026-12-15": 0,
+      "2026-12-12": 73
+    },
+    "larpcity/larp": {
+      "2026-12-13": 296,
+      "2026-12-14": 221,
+      "2026-12-15": 0,
+      "2026-12-06": 3686,
+      "2026-12-07": 3125,
+      "2026-12-08": 2681,
+      "2026-12-09": 2014,
+      "2026-12-10": 1039,
+      "2026-12-11": 495,
+      "2026-12-12": 367,
+      "2026-12-05": 3093
+    },
+    "erkamyaman/sleepytoken": {
+      "2026-12-13": 169,
+      "2026-12-14": 322,
+      "2026-12-15": 0,
+      "2026-12-08": 317,
+      "2026-12-09": 281,
+      "2026-12-10": 165,
+      "2026-12-11": 211,
+      "2026-12-12": 133
+    },
+    "huami1314/Facet": {
+      "2026-12-13": 321,
+      "2026-12-14": 129,
+      "2026-12-15": 0,
+      "2026-12-12": 466
+    },
+    "ShintoKosei/Opusetta": {
+      "2026-12-13": 352,
+      "2026-12-14": 75,
+      "2026-12-15": 0,
+      "2026-12-11": 3,
+      "2026-12-12": 494
+    },
+    "lovisdotio/cloud-lab": {
+      "2026-12-13": 321,
+      "2026-12-14": 104,
+      "2026-12-15": 0,
+      "2026-12-12": 264
+    }
+  }
+}
