@@ -1,31 +1,31 @@
 # GitHub 新项目涨星榜
 
-**统计时间**：2026-12-16 03:38 UTC　|　**更新频率**：每日一次　|　**窗口**：创建 ≤ 10 天
+**统计时间**：2026-12-16 18:48 UTC　|　**更新频率**：每日一次　|　**窗口**：创建 ≤ 10 天
 
-> 共扫描 150 个候选项目，有效 113 个，另过滤 29 个疑似推广矩阵／刷量仓库，下列为前 20 名。
+> 共扫描 150 个候选项目，有效 115 个，另过滤 3 个疑似推广矩阵／刷量仓库，下列为前 20 名。
 
 | # | 项目 | 一句话介绍 | 创建时间 | 当前 Star | 累计增长 | 最新完整日新增 | 今日(未完) | 日均新增 | 近3日斜率 | 趋势 |
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop… | 2026-12-06 | 11,567 | 11,567 | 1,186 | 0 | 1285.2 | 1435.5 | 减速 (0.62x) |
-| 2 | [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You're in iOS. | 2026-12-09 | 14,091 | 14,091 | 715 | 0 | 2348.5 | 1024.0 | 减速 (0.44x) |
-| 3 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control… | 2026-12-14 | 1,025 | 1,025 | 821 | 0 | 1025.0 | 821.0 | 样本不足 |
-| 4 | [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox… | 2026-12-06 | 1,920 | 1,920 | 885 | 0 | 213.3 | 717.0 | 加速 (14.63x) |
-| 5 | [future-agi/omega](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self-improving autonomous AI… | 2026-12-10 | 915 | 903 | 460 | 0 | 180.6 | 379.0 | 新爆发 |
-| 6 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | — | 2026-12-11 | 1,313 | 1,314 | 594 | 0 | 328.5 | 366.5 | 样本不足 |
-| 7 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Game-Anything: Play Games. Learn Anything | 2026-12-06 | 7,833 | 7,831 | 298 | 0 | 870.1 | 336.5 | 平稳 (0.97x) |
-| 8 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks… | 2026-12-10 | 7,023 | 7,023 | 257 | 0 | 1404.6 | 313.5 | 减速 (0.18x) |
-| 9 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they… | 2026-12-11 | 2,736 | 2,736 | 225 | 0 | 684.0 | 296.5 | 样本不足 |
-| 10 | [JJordan0C/owlr-ai](https://github.com/JJordan0C/owlr-ai) | Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one… | 2026-12-07 | 594 | 594 | 187 | 0 | 74.2 | 296.5 | 新爆发 |
-| 11 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into… | 2026-12-08 | 1,859 | 1,859 | 246 | 0 | 265.6 | 292.5 | 加速 (1.71x) |
-| 12 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the… | 2026-12-11 | 1,984 | 1,984 | 185 | 0 | 496.0 | 286.0 | 样本不足 |
-| 13 | [markmini1234/ARTEX-Ultra](https://github.com/markmini1234/ARTEX-Ultra) | — | 2026-12-06 | 982 | 982 | 220 | 0 | 109.1 | 282.0 | 新爆发 |
-| 14 | [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) | Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor… | 2026-12-14 | 528 | 527 | 270 | 0 | 527.0 | 270.0 | 样本不足 |
-| 15 | [bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis) | Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max… | 2026-12-13 | 483 | 483 | 1 | 0 | 241.5 | 241.5 | 样本不足 |
-| 16 | [anomalyco/blood](https://github.com/anomalyco/blood) | A safe systems programming language with zero unsafe, typed effects, value semantics, and… | 2026-12-12 | 2,106 | 2,093 | 176 | 0 | 523.2 | 230.0 | 样本不足 |
-| 17 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio… | 2026-12-13 | 845 | 829 | 140 | 0 | 276.3 | 225.5 | 样本不足 |
-| 18 | [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video… | 2026-12-12 | 954 | 954 | 115 | 0 | 318.0 | 209.5 | 样本不足 |
-| 19 | [Setups-Works/getfoss](https://github.com/Setups-Works/getfoss) | GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS… | 2026-12-07 | 449 | 449 | 134 | 0 | 56.1 | 194.5 | 新爆发 |
-| 20 | [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | — | 2026-12-11 | 766 | 767 | 122 | 0 | 191.8 | 178.5 | 样本不足 |
+| 1 | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop… | 2026-12-06 | 12,256 | 12,257 | 1,364 | 520 | 1361.9 | 1522.5 | 减速 (0.66x) |
+| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control… | 2026-12-14 | 2,326 | 2,326 | 1,166 | 956 | 2326.0 | 1166.0 | 样本不足 |
+| 3 | [tiann/iDroid](https://github.com/tiann/iDroid) | Open an app. You're in iOS. | 2026-12-09 | 14,659 | 14,659 | 877 | 409 | 2094.1 | 1104.5 | 减速 (0.47x) |
+| 4 | [future-agi/omega](https://github.com/future-agi/omega) | Next-generation open-source framework for long-running, self-improving autonomous AI… | 2026-12-10 | 1,391 | 1,380 | 570 | 368 | 230.0 | 433.5 | 新爆发 |
+| 5 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | — | 2026-12-11 | 1,838 | 1,838 | 723 | 395 | 459.5 | 431.0 | 样本不足 |
+| 6 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Your own uncensored AI on your computer or phone. One command checks your device, picks… | 2026-12-10 | 7,135 | 7,135 | 287 | 84 | 1189.2 | 328.5 | 减速 (0.19x) |
+| 7 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they… | 2026-12-11 | 2,890 | 2,890 | 275 | 104 | 578.0 | 321.5 | 样本不足 |
+| 8 | [JJordan0C/owlr-ai](https://github.com/JJordan0C/owlr-ai) | Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one… | 2026-12-07 | 703 | 703 | 216 | 82 | 78.1 | 310.0 | 新爆发 |
+| 9 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the… | 2026-12-11 | 2,084 | 2,084 | 226 | 59 | 416.8 | 306.5 | 样本不足 |
+| 10 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Spends your leftover AI tokens while you sleep, turning the ideas in your notes into… | 2026-12-08 | 1,992 | 1,992 | 274 | 105 | 249.0 | 306.5 | 加速 (1.79x) |
+| 11 | [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) | Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor… | 2026-12-14 | 600 | 599 | 289 | 53 | 299.5 | 289.0 | 样本不足 |
+| 12 | [anomalyco/blood](https://github.com/anomalyco/blood) | A safe systems programming language with zero unsafe, typed effects, value semantics, and… | 2026-12-12 | 2,225 | 2,212 | 208 | 88 | 553.0 | 246.0 | 样本不足 |
+| 13 | [bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis) | Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max… | 2026-12-13 | 485 | 485 | 2 | 2 | 242.5 | 241.5 | 样本不足 |
+| 14 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio… | 2026-12-13 | 925 | 909 | 161 | 59 | 303.0 | 236.0 | 样本不足 |
+| 15 | [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video… | 2026-12-12 | 1,006 | 1,006 | 142 | 26 | 251.5 | 223.0 | 样本不足 |
+| 16 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar… | 2026-12-07 | 1,354 | 1,354 | 251 | 73 | 150.4 | 205.0 | 加速 (1.38x) |
+| 17 | [Setups-Works/getfoss](https://github.com/Setups-Works/getfoss) | GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS… | 2026-12-07 | 483 | 483 | 141 | 28 | 53.7 | 197.5 | 新爆发 |
+| 18 | [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | — | 2026-12-11 | 824 | 824 | 140 | 39 | 206.0 | 187.5 | 样本不足 |
+| 19 | [adamosmanski/Vision](https://github.com/adamosmanski/Vision) | Turn any camera into a powerful virtual webcam with background removal and real time… | 2026-12-07 | 363 | 363 | 161 | 16 | 40.3 | 173.5 | 新爆发 |
+| 20 | [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) | Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup… | 2026-12-14 | 437 | 437 | 170 | 7 | 218.5 | 170.0 | 样本不足 |
 
 ## 统计口径
 
