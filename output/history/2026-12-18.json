@@ -1,0 +1,593 @@
+{
+  "meta": {
+    "generated_at": "2026-12-18 14:52 UTC",
+    "generated_at_iso": "2026-12-18T14:52:10.287397+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-08",
+    "window_end": "2026-12-18",
+    "candidates": 150,
+    "valid": 111,
+    "flagged": 20,
+    "flagged_detail": [
+      {
+        "full_name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+        "flag": "shape_cluster(3)",
+        "stars": 352
+      },
+      {
+        "full_name": "anissasandi17/NSFW-AI-Image-Generator",
+        "flag": "shape_cluster(3)",
+        "stars": 350
+      },
+      {
+        "full_name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+        "flag": "shape_cluster(3)",
+        "stars": 350
+      },
+      {
+        "full_name": "tangerineturtle1/Faceship",
+        "flag": "shape_cluster(3)",
+        "stars": 372
+      },
+      {
+        "full_name": "PlayLoader/PlayLoader",
+        "flag": "shape_cluster(3)",
+        "stars": 338
+      },
+      {
+        "full_name": "lonely-dance-lab/viral-topic-distill",
+        "flag": "shape_cluster(3)",
+        "stars": 367
+      },
+      {
+        "full_name": "dimzfrantic/Tele2Drive",
+        "flag": "shape_cluster(7)",
+        "stars": 473
+      },
+      {
+        "full_name": "HyunSeob/droidpod",
+        "flag": "shape_cluster(7)",
+        "stars": 554
+      },
+      {
+        "full_name": "zhenbai123/GPT-code-video-skills",
+        "flag": "shape_cluster(3)",
+        "stars": 1110
+      },
+      {
+        "full_name": "VGLALALA/vodka-rdna",
+        "flag": "shape_cluster(7)",
+        "stars": 570
+      },
+      {
+        "full_name": "cth9191/cpp-motion-guide",
+        "flag": "shape_cluster(4)",
+        "stars": 338
+      },
+      {
+        "full_name": "earthtojake/swingverse",
+        "flag": "shape_cluster(4)",
+        "stars": 328
+      },
+      {
+        "full_name": "nyosegawa/irodori-cpu",
+        "flag": "shape_cluster(4)",
+        "stars": 342
+      },
+      {
+        "full_name": "chasmlol/reflex2-framewarp-reshade",
+        "flag": "shape_cluster(7)",
+        "stars": 446
+      },
+      {
+        "full_name": "ShintoKosei/Opusetta",
+        "flag": "shape_cluster(3)",
+        "stars": 1064
+      },
+      {
+        "full_name": "yrlmz14/MacOS-on-Raspberry-Pi",
+        "flag": "shape_cluster(4)",
+        "stars": 342
+      },
+      {
+        "full_name": "51bodila/awesome-chatgpt-trading",
+        "flag": "shape_cluster(3)",
+        "stars": 1173
+      },
+      {
+        "full_name": "Jaciezyt/bot-avatar",
+        "flag": "shape_cluster(7)",
+        "stars": 495
+      },
+      {
+        "full_name": "xikhar/playbanana3",
+        "flag": "shape_cluster(7)",
+        "stars": 458
+      },
+      {
+        "full_name": "made-in-common/sketch-svg-match",
+        "flag": "shape_cluster(7)",
+        "stars": 399
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "created_at": "2026-12-15T00:03:35Z",
+      "age_days": 3,
+      "stars_now": 29137,
+      "cumulative": 28635,
+      "daily_latest": 6097,
+      "daily_today_partial": 1613,
+      "daily_avg": 9545.0,
+      "slope_recent": 8285.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "created_at": "2026-12-14T22:23:08Z",
+      "age_days": 3,
+      "stars_now": 5428,
+      "cumulative": 5428,
+      "daily_latest": 1457,
+      "daily_today_partial": 302,
+      "daily_avg": 1809.3333333333333,
+      "slope_recent": 1881.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "created_at": "2026-12-15T09:45:49Z",
+      "age_days": 3,
+      "stars_now": 2870,
+      "cumulative": 2871,
+      "daily_latest": 941,
+      "daily_today_partial": 365,
+      "daily_avg": 957.0,
+      "slope_recent": 1176.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "created_at": "2026-12-16T14:01:50Z",
+      "age_days": 2,
+      "stars_now": 1956,
+      "cumulative": 1956,
+      "daily_latest": 1020,
+      "daily_today_partial": 149,
+      "daily_avg": 978.0,
+      "slope_recent": 1020.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "created_at": "2026-12-15T16:09:30Z",
+      "age_days": 2,
+      "stars_now": 1981,
+      "cumulative": 1981,
+      "daily_latest": 752,
+      "daily_today_partial": 182,
+      "daily_avg": 990.5,
+      "slope_recent": 897.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "created_at": "2026-12-09T12:52:57Z",
+      "age_days": 9,
+      "stars_now": 16035,
+      "cumulative": 16035,
+      "daily_latest": 876,
+      "daily_today_partial": 235,
+      "daily_avg": 1781.6666666666667,
+      "slope_recent": 785.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.5584784927124067
+    },
+    {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "created_at": "2026-12-11T04:21:45Z",
+      "age_days": 7,
+      "stars_now": 4593,
+      "cumulative": 4593,
+      "daily_latest": 764,
+      "daily_today_partial": 316,
+      "daily_avg": 656.1428571428571,
+      "slope_recent": 747.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.4556962025316456
+    },
+    {
+      "full_name": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "description": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
+      "created_at": "2026-12-16T07:40:07Z",
+      "age_days": 2,
+      "stars_now": 831,
+      "cumulative": 831,
+      "daily_latest": 743,
+      "daily_today_partial": 88,
+      "daily_avg": 415.5,
+      "slope_recent": 743.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "created_at": "2026-12-14T16:35:31Z",
+      "age_days": 3,
+      "stars_now": 1372,
+      "cumulative": 1372,
+      "daily_latest": 534,
+      "daily_today_partial": 137,
+      "daily_avg": 457.3333333333333,
+      "slope_recent": 614.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "xzx34/PaperDraw",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "created_at": "2026-12-16T21:50:17Z",
+      "age_days": 1,
+      "stars_now": 831,
+      "cumulative": 831,
+      "daily_latest": 453,
+      "daily_today_partial": 103,
+      "daily_avg": 831.0,
+      "slope_recent": 453.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "description": "",
+      "created_at": "2026-12-11T20:58:48Z",
+      "age_days": 6,
+      "stars_now": 2339,
+      "cumulative": 2339,
+      "daily_latest": 147,
+      "daily_today_partial": 14,
+      "daily_avg": 389.8333333333333,
+      "slope_recent": 442.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 2.8516129032258064
+    },
+    {
+      "full_name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "created_at": "2026-12-10T07:24:56Z",
+      "age_days": 8,
+      "stars_now": 1970,
+      "cumulative": 1958,
+      "daily_latest": 319,
+      "daily_today_partial": 69,
+      "daily_avg": 244.75,
+      "slope_recent": 441.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 2.296875
+    },
+    {
+      "full_name": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "created_at": "2026-12-16T12:56:18Z",
+      "age_days": 2,
+      "stars_now": 791,
+      "cumulative": 792,
+      "daily_latest": 343,
+      "daily_today_partial": 90,
+      "daily_avg": 396.0,
+      "slope_recent": 343.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "created_at": "2026-12-10T16:25:28Z",
+      "age_days": 7,
+      "stars_now": 7828,
+      "cumulative": 7828,
+      "daily_latest": 464,
+      "daily_today_partial": 166,
+      "daily_avg": 1118.2857142857142,
+      "slope_recent": 308.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.7570552147239263
+    },
+    {
+      "full_name": "huizhi-ai/AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "created_at": "2026-12-16T08:59:17Z",
+      "age_days": 2,
+      "stars_now": 564,
+      "cumulative": 564,
+      "daily_latest": 269,
+      "daily_today_partial": 59,
+      "daily_avg": 282.0,
+      "slope_recent": 269.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "11charts/11charts-app",
+      "url": "https://github.com/11charts/11charts-app",
+      "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "created_at": "2026-12-12T16:47:27Z",
+      "age_days": 5,
+      "stars_now": 994,
+      "cumulative": 994,
+      "daily_latest": 1,
+      "daily_today_partial": 166,
+      "daily_avg": 198.8,
+      "slope_recent": 262.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "larp-more-better/larp-more-better",
+      "url": "https://github.com/larp-more-better/larp-more-better",
+      "description": "",
+      "created_at": "2026-12-10T22:43:24Z",
+      "age_days": 7,
+      "stars_now": 739,
+      "cumulative": 739,
+      "daily_latest": 277,
+      "daily_today_partial": 107,
+      "daily_avg": 105.57142857142857,
+      "slope_recent": 248.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 7.294117647058823
+    },
+    {
+      "full_name": "facebookincubator/origami-oss",
+      "url": "https://github.com/facebookincubator/origami-oss",
+      "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+      "created_at": "2026-12-16T21:15:39Z",
+      "age_days": 1,
+      "stars_now": 370,
+      "cumulative": 370,
+      "daily_latest": 243,
+      "daily_today_partial": 127,
+      "daily_avg": 370.0,
+      "slope_recent": 243.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "voyager-so/physika",
+      "url": "https://github.com/voyager-so/physika",
+      "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+      "created_at": "2026-12-16T06:51:36Z",
+      "age_days": 2,
+      "stars_now": 418,
+      "cumulative": 418,
+      "daily_latest": 229,
+      "daily_today_partial": 42,
+      "daily_avg": 209.0,
+      "slope_recent": 229.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "PostHog/tastelab",
+      "url": "https://github.com/PostHog/tastelab",
+      "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+      "created_at": "2026-12-09T00:20:38Z",
+      "age_days": 9,
+      "stars_now": 484,
+      "cumulative": 484,
+      "daily_latest": 61,
+      "daily_today_partial": 8,
+      "daily_avg": 53.77777777777778,
+      "slope_recent": 227.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "walidboulanouar/freefall": {
+      "2026-12-15": 10452,
+      "2026-12-16": 10473,
+      "2026-12-17": 6097,
+      "2026-12-18": 1613
+    },
+    "saadkamal/opensky": {
+      "2026-12-14": 204,
+      "2026-12-15": 1159,
+      "2026-12-16": 2306,
+      "2026-12-17": 1457,
+      "2026-12-18": 302
+    },
+    "lymvista/DeskDive": {
+      "2026-12-15": 154,
+      "2026-12-16": 1411,
+      "2026-12-17": 941,
+      "2026-12-18": 365
+    },
+    "SirilLM/siri-llm": {
+      "2026-12-16": 787,
+      "2026-12-17": 1020,
+      "2026-12-18": 149
+    },
+    "azakhary/humanoit": {
+      "2026-12-15": 5,
+      "2026-12-16": 1042,
+      "2026-12-17": 752,
+      "2026-12-18": 182
+    },
+    "tiann/iDroid": {
+      "2026-12-13": 1483,
+      "2026-12-14": 1330,
+      "2026-12-15": 876,
+      "2026-12-16": 695,
+      "2026-12-17": 876,
+      "2026-12-18": 235,
+      "2026-12-09": 2598,
+      "2026-12-10": 3270,
+      "2026-12-11": 2840,
+      "2026-12-12": 1832
+    },
+    "ACE-Music/ACE-Music-V1-Flash": {
+      "2026-12-13": 659,
+      "2026-12-14": 368,
+      "2026-12-15": 273,
+      "2026-12-16": 731,
+      "2026-12-17": 764,
+      "2026-12-18": 316,
+      "2026-12-11": 562,
+      "2026-12-12": 920
+    },
+    "yushu-ing/MacOverseas": {
+      "2026-12-16": 0,
+      "2026-12-17": 743,
+      "2026-12-18": 88
+    },
+    "nexu-io/opentv": {
+      "2026-12-14": 4,
+      "2026-12-15": 3,
+      "2026-12-16": 694,
+      "2026-12-17": 534,
+      "2026-12-18": 137
+    },
+    "xzx34/PaperDraw": {
+      "2026-12-16": 275,
+      "2026-12-17": 453,
+      "2026-12-18": 103
+    },
+    "lostfnm/hotd0g": {
+      "2026-12-13": 171,
+      "2026-12-14": 139,
+      "2026-12-15": 723,
+      "2026-12-16": 737,
+      "2026-12-17": 147,
+      "2026-12-18": 14,
+      "2026-12-11": 137,
+      "2026-12-12": 271
+    },
+    "future-agi/omega": {
+      "2026-12-13": 88,
+      "2026-12-14": 296,
+      "2026-12-15": 567,
+      "2026-12-16": 563,
+      "2026-12-17": 319,
+      "2026-12-18": 69,
+      "2026-12-10": 20,
+      "2026-12-11": 14,
+      "2026-12-12": 22
+    },
+    "TiElixir/blender-anything": {
+      "2026-12-16": 359,
+      "2026-12-17": 343,
+      "2026-12-18": 90
+    },
+    "51bodila/all-uncensored-ai": {
+      "2026-12-13": 445,
+      "2026-12-14": 370,
+      "2026-12-15": 286,
+      "2026-12-16": 153,
+      "2026-12-17": 464,
+      "2026-12-18": 166,
+      "2026-12-10": 2535,
+      "2026-12-11": 2757,
+      "2026-12-12": 652
+    },
+    "huizhi-ai/AI-IAM": {
+      "2026-12-16": 236,
+      "2026-12-17": 269,
+      "2026-12-18": 59
+    },
+    "11charts/11charts-app": {
+      "2026-12-13": 8,
+      "2026-12-14": 0,
+      "2026-12-15": 215,
+      "2026-12-16": 523,
+      "2026-12-17": 1,
+      "2026-12-18": 166,
+      "2026-12-12": 81
+    },
+    "larp-more-better/larp-more-better": {
+      "2026-12-13": 12,
+      "2026-12-14": 56,
+      "2026-12-15": 68,
+      "2026-12-16": 219,
+      "2026-12-17": 277,
+      "2026-12-18": 107,
+      "2026-12-10": 0,
+      "2026-12-11": 0,
+      "2026-12-12": 0
+    },
+    "facebookincubator/origami-oss": {
+      "2026-12-16": 0,
+      "2026-12-17": 243,
+      "2026-12-18": 127
+    },
+    "voyager-so/physika": {
+      "2026-12-16": 147,
+      "2026-12-17": 229,
+      "2026-12-18": 42
+    },
+    "PostHog/tastelab": {
+      "2026-12-13": 0,
+      "2026-12-14": 0,
+      "2026-12-15": 22,
+      "2026-12-16": 393,
+      "2026-12-17": 61,
+      "2026-12-18": 8,
+      "2026-12-09": 0,
+      "2026-12-10": 0,
+      "2026-12-11": 0,
+      "2026-12-12": 0
+    }
+  }
+}
