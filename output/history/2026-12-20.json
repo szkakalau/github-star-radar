@@ -1,0 +1,762 @@
+{
+  "meta": {
+    "generated_at": "2026-12-20 14:18 UTC",
+    "generated_at_iso": "2026-12-20T14:18:52.818615+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-10",
+    "window_end": "2026-12-20",
+    "candidates": 150,
+    "valid": 85,
+    "flagged": 52,
+    "flagged_detail": [
+      {
+        "full_name": "RadhaHu/magix-samplitude-pro-x8-suite",
+        "flag": "shape_cluster(29)",
+        "stars": 397
+      },
+      {
+        "full_name": "High-old-link/clip-studio-tabmate",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "tc3lik/tracktion-biotek-3",
+        "flag": "shape_cluster(29)",
+        "stars": 399
+      },
+      {
+        "full_name": "New-tree07/arturia-efx-refract",
+        "flag": "shape_cluster(29)",
+        "stars": 397
+      },
+      {
+        "full_name": "fadiegorov1/tracktion-f-em",
+        "flag": "shape_cluster(29)",
+        "stars": 397
+      },
+      {
+        "full_name": "Deepcorehawk/bitwig-studio-5-3",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "Leafbranchcore1991/native-instruments-supercharger-gt",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "best-deep-sand-402/topaz-gigapixel-ai-7",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "borisbailey2004/bitwig-producer",
+        "flag": "shape_cluster(29)",
+        "stars": 397
+      },
+      {
+        "full_name": "Web-lake/clo-enterprise-2026",
+        "flag": "shape_cluster(29)",
+        "stars": 401
+      },
+      {
+        "full_name": "ksenia1993/beatsource-dj",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "sameerpowell/ecamm-live-windows",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "kenneth-bhatt/audio-imperia-chorus",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "PramodChavez6/soundiron-emotional-piano",
+        "flag": "shape_cluster(29)",
+        "stars": 397
+      },
+      {
+        "full_name": "bobbybell93/cyberlink-director-suite-365",
+        "flag": "shape_cluster(29)",
+        "stars": 399
+      },
+      {
+        "full_name": "zhbozkurt/toon-boom-harmony-24-advanced",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "Peoliveira5720/arturia-v-collection-11",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "mishrarashid2000/sgo-mistika-boutique",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "arkadyteam/tracktion-hyperion",
+        "flag": "shape_cluster(29)",
+        "stars": 399
+      },
+      {
+        "full_name": "Limaramon/reason-studios-reason",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "tusharhub7/cyberlink-photodirector-365",
+        "flag": "shape_cluster(29)",
+        "stars": 397
+      },
+      {
+        "full_name": "sarika-app/audio-imperia-nucleus-lite",
+        "flag": "shape_cluster(29)",
+        "stars": 400
+      },
+      {
+        "full_name": "Corisl32/avid-pro-tools-sibelius-ultimate",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "Laur403/ujam-virtual-bassist-rowdy-2",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "Okihu71/tracktion-waveform-13-free",
+        "flag": "shape_cluster(29)",
+        "stars": 397
+      },
+      {
+        "full_name": "blackdesign58/presonus-studio-one-7-artist",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "sdkbranchteam/algoriddim-djay-pro-ai-windows",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
+        "flag": "shape_cluster(29)",
+        "stars": 397
+      },
+      {
+        "full_name": "songjerry1994/orchestral-tools-metropolis-ark-2",
+        "flag": "shape_cluster(29)",
+        "stars": 398
+      },
+      {
+        "full_name": "voyager-so/physika",
+        "flag": "shape_cluster(5)",
+        "stars": 551
+      },
+      {
+        "full_name": "ycnaFancy/dshlauncher",
+        "flag": "shape_cluster(8)",
+        "stars": 599
+      },
+      {
+        "full_name": "crispens/fanqiecli",
+        "flag": "shape_cluster(8)",
+        "stars": 580
+      },
+      {
+        "full_name": "amazon-far/Ora",
+        "flag": "shape_cluster(8)",
+        "stars": 537
+      },
+      {
+        "full_name": "tangerineturtle1/Faceship",
+        "flag": "shape_cluster(8)",
+        "stars": 514
+      },
+      {
+        "full_name": "Valen-Team/open-skydive",
+        "flag": "shape_cluster(5)",
+        "stars": 457
+      },
+      {
+        "full_name": "IdentityCop/car-negotiation-skill",
+        "flag": "shape_cluster(4)",
+        "stars": 805
+      },
+      {
+        "full_name": "felixpy/tailfin",
+        "flag": "shape_cluster(5)",
+        "stars": 501
+      },
+      {
+        "full_name": "VGLALALA/vodka-rdna",
+        "flag": "shape_cluster(8)",
+        "stars": 653
+      },
+      {
+        "full_name": "ampm801031-ux/ninebot-tft-miui-firmware",
+        "flag": "shape_cluster(5)",
+        "stars": 458
+      },
+      {
+        "full_name": "ds-kimi/keytremor",
+        "flag": "shape_cluster(4)",
+        "stars": 767
+      },
+      {
+        "full_name": "cr545l/offidia",
+        "flag": "shape_cluster(5)",
+        "stars": 425
+      },
+      {
+        "full_name": "Exploit-Garbage/Plumb",
+        "flag": "shape_cluster(4)",
+        "stars": 875
+      },
+      {
+        "full_name": "lonely-dance-lab/viral-topic-distill",
+        "flag": "shape_cluster(8)",
+        "stars": 426
+      },
+      {
+        "full_name": "Carm1ne6/quant-strategies",
+        "flag": "shape_cluster(3)",
+        "stars": 399
+      },
+      {
+        "full_name": "ZSeven-W/craft-flow",
+        "flag": "shape_cluster(3)",
+        "stars": 427
+      },
+      {
+        "full_name": "Send-from-my-Claude/AI-book",
+        "flag": "shape_cluster(3)",
+        "stars": 414
+      },
+      {
+        "full_name": "Dgkncn/antigravity-breakarmor",
+        "flag": "shape_cluster(8)",
+        "stars": 590
+      },
+      {
+        "full_name": "xsser/agx",
+        "flag": "shape_cluster(4)",
+        "stars": 774
+      },
+      {
+        "full_name": "chasmlol/reflex2-framewarp-reshade",
+        "flag": "shape_cluster(8)",
+        "stars": 464
+      },
+      {
+        "full_name": "arkanapatrick/AI-Waifu-Generator",
+        "flag": "shape_cluster(3)",
+        "stars": 503
+      },
+      {
+        "full_name": "anbianpatrick/AI-Manga-Girl-Generator",
+        "flag": "shape_cluster(3)",
+        "stars": 495
+      },
+      {
+        "full_name": "erlansandi76/AI-Futa-Manhwa-Generator",
+        "flag": "shape_cluster(3)",
+        "stars": 501
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "created_at": "2026-12-17T15:10:54Z",
+      "age_days": 2,
+      "stars_now": 23928,
+      "cumulative": 23930,
+      "daily_latest": 9252,
+      "daily_today_partial": 1611,
+      "daily_avg": 11965.0,
+      "slope_recent": 11159.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "created_at": "2026-12-15T00:03:35Z",
+      "age_days": 5,
+      "stars_now": 35312,
+      "cumulative": 34812,
+      "daily_latest": 2979,
+      "daily_today_partial": 744,
+      "daily_avg": 6962.4,
+      "slope_recent": 3551.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "created_at": "2026-12-17T08:51:46Z",
+      "age_days": 3,
+      "stars_now": 6842,
+      "cumulative": 6842,
+      "daily_latest": 3115,
+      "daily_today_partial": 604,
+      "daily_avg": 2280.6666666666665,
+      "slope_recent": 3028.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "created_at": "2026-12-18T20:56:48Z",
+      "age_days": 1,
+      "stars_now": 2056,
+      "cumulative": 2056,
+      "daily_latest": 1672,
+      "daily_today_partial": 380,
+      "daily_avg": 2056.0,
+      "slope_recent": 1672.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "created_at": "2026-12-15T16:09:30Z",
+      "age_days": 4,
+      "stars_now": 5012,
+      "cumulative": 5012,
+      "daily_latest": 1725,
+      "daily_today_partial": 461,
+      "daily_avg": 1253.0,
+      "slope_recent": 1380.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "created_at": "2026-12-11T04:21:45Z",
+      "age_days": 9,
+      "stars_now": 6196,
+      "cumulative": 6196,
+      "daily_latest": 853,
+      "daily_today_partial": 260,
+      "daily_avg": 688.4444444444445,
+      "slope_recent": 853.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.7561728395061729
+    },
+    {
+      "full_name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "created_at": "2026-12-15T09:45:49Z",
+      "age_days": 5,
+      "stars_now": 4310,
+      "cumulative": 4310,
+      "daily_latest": 565,
+      "daily_today_partial": 163,
+      "daily_avg": 862.0,
+      "slope_recent": 825.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "created_at": "2026-12-16T21:24:57Z",
+      "age_days": 3,
+      "stars_now": 1769,
+      "cumulative": 1769,
+      "daily_latest": 1314,
+      "daily_today_partial": 279,
+      "daily_avg": 589.6666666666666,
+      "slope_recent": 740.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "created_at": "2026-12-14T22:23:08Z",
+      "age_days": 5,
+      "stars_now": 6439,
+      "cumulative": 6439,
+      "daily_latest": 472,
+      "daily_today_partial": 116,
+      "daily_avg": 1287.8,
+      "slope_recent": 604.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.3493348756506651
+    },
+    {
+      "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "description": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 ·",
+      "created_at": "2026-12-18T09:07:51Z",
+      "age_days": 2,
+      "stars_now": 776,
+      "cumulative": 776,
+      "daily_latest": 559,
+      "daily_today_partial": 205,
+      "daily_avg": 388.0,
+      "slope_recent": 559.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "catmariusantor2/awesome-nsfw-ai-generators",
+      "url": "https://github.com/catmariusantor2/awesome-nsfw-ai-generators",
+      "description": "AI porn generator & NSFW AI generator list 2026, ranked by category at https://aicompanionexplorer.com : uncensored image, video, hentai and chat tools, local open-source stack (ComfyUI, Wan, SillyTavern) and hosted platforms (Candy AI, OurDream AI, Joi AI). Adults 18+.",
+      "created_at": "2026-12-10T16:02:16Z",
+      "age_days": 9,
+      "stars_now": 1359,
+      "cumulative": 1359,
+      "daily_latest": 1064,
+      "daily_today_partial": 293,
+      "daily_avg": 151.0,
+      "slope_recent": 532.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "DeepCybo-PhysAI/360-JEPA",
+      "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+      "description": "360°-JEPA: Latent Prediction Is All You Need / Panoramic representation learning and 360RepBench",
+      "created_at": "2026-12-11T08:45:47Z",
+      "age_days": 9,
+      "stars_now": 1122,
+      "cumulative": 1122,
+      "daily_latest": 136,
+      "daily_today_partial": 39,
+      "daily_avg": 124.66666666666667,
+      "slope_recent": 523.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "created_at": "2026-12-18T16:12:00Z",
+      "age_days": 1,
+      "stars_now": 1444,
+      "cumulative": 1444,
+      "daily_latest": 483,
+      "daily_today_partial": 1,
+      "daily_avg": 1444.0,
+      "slope_recent": 483.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "MURAD135/AgeBloom",
+      "url": "https://github.com/MURAD135/AgeBloom",
+      "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+      "created_at": "2026-12-15T13:46:53Z",
+      "age_days": 5,
+      "stars_now": 957,
+      "cumulative": 957,
+      "daily_latest": 0,
+      "daily_today_partial": 1,
+      "daily_avg": 191.4,
+      "slope_recent": 478.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "created_at": "2026-12-17T17:43:09Z",
+      "age_days": 2,
+      "stars_now": 1397,
+      "cumulative": 1397,
+      "daily_latest": 237,
+      "daily_today_partial": 52,
+      "daily_avg": 698.5,
+      "slope_recent": 449.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "created_at": "2026-12-17T04:27:51Z",
+      "age_days": 3,
+      "stars_now": 1141,
+      "cumulative": 1141,
+      "daily_latest": 241,
+      "daily_today_partial": 44,
+      "daily_avg": 380.3333333333333,
+      "slope_recent": 418.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "IA-pour-adultes/ai-best-video-tool",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "created_at": "2026-12-14T07:54:36Z",
+      "age_days": 6,
+      "stars_now": 1240,
+      "cumulative": 1239,
+      "daily_latest": 1,
+      "daily_today_partial": 243,
+      "daily_avg": 206.5,
+      "slope_recent": 287.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 3.06951871657754
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "created_at": "2026-12-10T16:25:28Z",
+      "age_days": 9,
+      "stars_now": 8216,
+      "cumulative": 8216,
+      "daily_latest": 167,
+      "daily_today_partial": 43,
+      "daily_avg": 912.8888888888889,
+      "slope_recent": 258.5,
+      "slope_window": 3,
+      "trend": "平稳",
+      "trend_ratio": 1.1776765375854215
+    },
+    {
+      "full_name": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "created_at": "2026-12-16T14:01:50Z",
+      "age_days": 4,
+      "stars_now": 2354,
+      "cumulative": 2354,
+      "daily_latest": 194,
+      "daily_today_partial": 42,
+      "daily_avg": 588.5,
+      "slope_recent": 255.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "created_at": "2026-12-14T13:17:13Z",
+      "age_days": 6,
+      "stars_now": 800,
+      "cumulative": 802,
+      "daily_latest": 273,
+      "daily_today_partial": 71,
+      "daily_avg": 133.66666666666666,
+      "slope_recent": 250.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "anthropics/rattle": {
+      "2026-12-20": 1611,
+      "2026-12-17": 0,
+      "2026-12-18": 13067,
+      "2026-12-19": 9252
+    },
+    "walidboulanouar/freefall": {
+      "2026-12-20": 744,
+      "2026-12-15": 10426,
+      "2026-12-16": 10458,
+      "2026-12-17": 6082,
+      "2026-12-18": 4123,
+      "2026-12-19": 2979
+    },
+    "jonathanmuller/NoModem": {
+      "2026-12-20": 604,
+      "2026-12-17": 181,
+      "2026-12-18": 2942,
+      "2026-12-19": 3115
+    },
+    "Bndrwe/bob": {
+      "2026-12-20": 380,
+      "2026-12-18": 4,
+      "2026-12-19": 1672
+    },
+    "azakhary/humanoit": {
+      "2026-12-20": 461,
+      "2026-12-15": 5,
+      "2026-12-16": 1035,
+      "2026-12-17": 750,
+      "2026-12-18": 1036,
+      "2026-12-19": 1725
+    },
+    "ACE-Music/ACE-Music-V1-Flash": {
+      "2026-12-20": 260,
+      "2026-12-13": 659,
+      "2026-12-14": 368,
+      "2026-12-15": 273,
+      "2026-12-16": 699,
+      "2026-12-17": 750,
+      "2026-12-18": 854,
+      "2026-12-19": 853,
+      "2026-12-11": 561,
+      "2026-12-12": 919
+    },
+    "lymvista/DeskDive": {
+      "2026-12-20": 163,
+      "2026-12-15": 154,
+      "2026-12-16": 1404,
+      "2026-12-17": 939,
+      "2026-12-18": 1085,
+      "2026-12-19": 565
+    },
+    "emberian/swarmholler": {
+      "2026-12-20": 279,
+      "2026-12-16": 4,
+      "2026-12-17": 5,
+      "2026-12-18": 167,
+      "2026-12-19": 1314
+    },
+    "saadkamal/opensky": {
+      "2026-12-20": 116,
+      "2026-12-14": 204,
+      "2026-12-15": 1157,
+      "2026-12-16": 2301,
+      "2026-12-17": 1453,
+      "2026-12-18": 736,
+      "2026-12-19": 472
+    },
+    "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
+      "2026-12-20": 205,
+      "2026-12-18": 12,
+      "2026-12-19": 559
+    },
+    "catmariusantor2/awesome-nsfw-ai-generators": {
+      "2026-12-20": 293,
+      "2026-12-13": 0,
+      "2026-12-14": 0,
+      "2026-12-15": 0,
+      "2026-12-16": 1,
+      "2026-12-17": 1,
+      "2026-12-18": 0,
+      "2026-12-19": 1064,
+      "2026-12-10": 0,
+      "2026-12-11": 0,
+      "2026-12-12": 0
+    },
+    "DeepCybo-PhysAI/360-JEPA": {
+      "2026-12-20": 39,
+      "2026-12-13": 0,
+      "2026-12-14": 7,
+      "2026-12-15": 6,
+      "2026-12-16": 1,
+      "2026-12-17": 23,
+      "2026-12-18": 910,
+      "2026-12-19": 136,
+      "2026-12-11": 0,
+      "2026-12-12": 0
+    },
+    "stefaniaeth2/uncensored-ai-photo-video-generator": {
+      "2026-12-20": 1,
+      "2026-12-18": 960,
+      "2026-12-19": 483
+    },
+    "MURAD135/AgeBloom": {
+      "2026-12-20": 1,
+      "2026-12-15": 0,
+      "2026-12-16": 0,
+      "2026-12-17": 0,
+      "2026-12-18": 956,
+      "2026-12-19": 0
+    },
+    "51bodila/101-percent-of-astra-6.3": {
+      "2026-12-20": 52,
+      "2026-12-17": 446,
+      "2026-12-18": 662,
+      "2026-12-19": 237
+    },
+    "web-casa/divemakeup": {
+      "2026-12-20": 44,
+      "2026-12-17": 261,
+      "2026-12-18": 595,
+      "2026-12-19": 241
+    },
+    "IA-pour-adultes/ai-best-video-tool": {
+      "2026-12-20": 243,
+      "2026-12-14": 40,
+      "2026-12-15": 0,
+      "2026-12-16": 187,
+      "2026-12-17": 195,
+      "2026-12-18": 573,
+      "2026-12-19": 1
+    },
+    "51bodila/all-uncensored-ai": {
+      "2026-12-20": 43,
+      "2026-12-13": 446,
+      "2026-12-14": 369,
+      "2026-12-15": 286,
+      "2026-12-16": 153,
+      "2026-12-17": 464,
+      "2026-12-18": 350,
+      "2026-12-19": 167,
+      "2026-12-10": 2534,
+      "2026-12-11": 2752,
+      "2026-12-12": 652
+    },
+    "SirilLM/siri-llm": {
+      "2026-12-20": 42,
+      "2026-12-16": 783,
+      "2026-12-17": 1018,
+      "2026-12-18": 317,
+      "2026-12-19": 194
+    },
+    "rustyardorg/rustyard": {
+      "2026-12-20": 71,
+      "2026-12-14": 0,
+      "2026-12-15": 1,
+      "2026-12-16": 0,
+      "2026-12-17": 230,
+      "2026-12-18": 227,
+      "2026-12-19": 273
+    }
+  }
+}
