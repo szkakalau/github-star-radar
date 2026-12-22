@@ -1,0 +1,767 @@
+{
+  "meta": {
+    "generated_at": "2026-12-22 15:44 UTC",
+    "generated_at_iso": "2026-12-22T15:44:28.185776+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-12",
+    "window_end": "2026-12-22",
+    "candidates": 150,
+    "valid": 85,
+    "flagged": 52,
+    "flagged_detail": [
+      {
+        "full_name": "apple-aiml-research/ml-flito",
+        "flag": "shape_cluster(3)",
+        "stars": 490
+      },
+      {
+        "full_name": "Prithvi-Web/cinematic-city-blender",
+        "flag": "shape_cluster(3)",
+        "stars": 520
+      },
+      {
+        "full_name": "CharlieDreemur/Anyone3D",
+        "flag": "shape_cluster(3)",
+        "stars": 399
+      },
+      {
+        "full_name": "os6/nocamera",
+        "flag": "shape_cluster(3)",
+        "stars": 547
+      },
+      {
+        "full_name": "wesbos/freshbos",
+        "flag": "shape_cluster(3)",
+        "stars": 424
+      },
+      {
+        "full_name": "Send-from-my-Claude/AI-book",
+        "flag": "shape_cluster(3)",
+        "stars": 427
+      },
+      {
+        "full_name": "Web-lake/clo-enterprise-2026",
+        "flag": "shape_cluster(46)",
+        "stars": 418
+      },
+      {
+        "full_name": "mergesun2005/arturia-efx-fragments",
+        "flag": "shape_cluster(46)",
+        "stars": 399
+      },
+      {
+        "full_name": "albertof05/xln-audio-life",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "sarika-app/audio-imperia-nucleus-lite",
+        "flag": "shape_cluster(46)",
+        "stars": 401
+      },
+      {
+        "full_name": "Corisl32/avid-pro-tools-sibelius-ultimate",
+        "flag": "shape_cluster(46)",
+        "stars": 399
+      },
+      {
+        "full_name": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "Wijaya-stanislav/tunecore-desktop",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "tc3lik/tracktion-biotek-3",
+        "flag": "shape_cluster(46)",
+        "stars": 399
+      },
+      {
+        "full_name": "bobbybell93/cyberlink-director-suite-365",
+        "flag": "shape_cluster(46)",
+        "stars": 399
+      },
+      {
+        "full_name": "arkadyteam/tracktion-hyperion",
+        "flag": "shape_cluster(46)",
+        "stars": 399
+      },
+      {
+        "full_name": "Deepcorehawk/bitwig-studio-5-3",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "ksenia1993/beatsource-dj",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "sameerpowell/ecamm-live-windows",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "sdkbranchteam/algoriddim-djay-pro-ai-windows",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "zhbozkurt/toon-boom-harmony-24-advanced",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "High-old-link/clip-studio-tabmate",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "Leafbranchcore1991/native-instruments-supercharger-gt",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "Laur403/ujam-virtual-bassist-rowdy-2",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "mishrarashid2000/sgo-mistika-boutique",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "kenneth-bhatt/audio-imperia-chorus",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "Peoliveira5720/arturia-v-collection-11",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "blackdesign58/presonus-studio-one-7-artist",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "best-deep-sand-402/topaz-gigapixel-ai-7",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "Limaramon/reason-studios-reason",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "songjerry1994/orchestral-tools-metropolis-ark-2",
+        "flag": "shape_cluster(46)",
+        "stars": 398
+      },
+      {
+        "full_name": "New-tree07/arturia-efx-refract",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "fadiegorov1/tracktion-f-em",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "Okihu71/tracktion-waveform-13-free",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "PramodChavez6/soundiron-emotional-piano",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "tusharhub7/cyberlink-photodirector-365",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "borisbailey2004/bitwig-producer",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "RadhaHu/magix-samplitude-pro-x8-suite",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "Joshi-polina/arturia-efx-motions",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "Bayusite284/8dio-lacrimosa-choirs",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "Daniel-dutta/topaz-jpeg-to-raw-ai",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "SyncDeploySea/toontrack-rock-foundry-sdx",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "qford1991/reason-studios-friktion",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "WindLabs66/vienna-symphonic-library-vienna-instruments-pro",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "Codjua59/vmix-hd",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "cloudleafscript04/output-rev-x-loops",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "Christinegunes/magix-spectralayers-pro-11",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "CarlRoberts19/soundiron-venus-symphonic-women-s-choir",
+        "flag": "shape_cluster(46)",
+        "stars": 397
+      },
+      {
+        "full_name": "Dutta-yogesh/movavi-video-converter-2025-premium",
+        "flag": "shape_cluster(46)",
+        "stars": 396
+      },
+      {
+        "full_name": "Danielapatel57/phase-one-capture-one-pro-25",
+        "flag": "shape_cluster(46)",
+        "stars": 396
+      },
+      {
+        "full_name": "vargasbhavesh838/eastwest-fab-four",
+        "flag": "shape_cluster(46)",
+        "stars": 396
+      },
+      {
+        "full_name": "Saurabhdesign6/ardour-8",
+        "flag": "shape_cluster(46)",
+        "stars": 396
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "created_at": "2026-12-19T13:24:49Z",
+      "age_days": 3,
+      "stars_now": 21466,
+      "cumulative": 21466,
+      "daily_latest": 4568,
+      "daily_today_partial": 957,
+      "daily_avg": 7155.333333333333,
+      "slope_recent": 7915.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "created_at": "2026-12-17T15:10:54Z",
+      "age_days": 5,
+      "stars_now": 31105,
+      "cumulative": 31105,
+      "daily_latest": 3362,
+      "daily_today_partial": 651,
+      "daily_avg": 6221.0,
+      "slope_recent": 4128.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "created_at": "2026-12-15T00:03:35Z",
+      "age_days": 7,
+      "stars_now": 39722,
+      "cumulative": 39223,
+      "daily_latest": 2088,
+      "daily_today_partial": 647,
+      "daily_avg": 5603.285714285715,
+      "slope_recent": 2283.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.4483164817905173
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "created_at": "2026-12-17T08:51:46Z",
+      "age_days": 5,
+      "stars_now": 10348,
+      "cumulative": 10348,
+      "daily_latest": 1722,
+      "daily_today_partial": 377,
+      "daily_avg": 2069.6,
+      "slope_recent": 1871.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "created_at": "2026-12-16T14:12:21Z",
+      "age_days": 6,
+      "stars_now": 3228,
+      "cumulative": 3228,
+      "daily_latest": 1488,
+      "daily_today_partial": 175,
+      "daily_avg": 538.0,
+      "slope_recent": 1500.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "created_at": "2026-12-17T18:51:24Z",
+      "age_days": 4,
+      "stars_now": 2232,
+      "cumulative": 2232,
+      "daily_latest": 1728,
+      "daily_today_partial": 6,
+      "daily_avg": 558.0,
+      "slope_recent": 951.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "created_at": "2026-12-15T16:09:30Z",
+      "age_days": 6,
+      "stars_now": 6626,
+      "cumulative": 6626,
+      "daily_latest": 732,
+      "daily_today_partial": 193,
+      "daily_avg": 1104.3333333333333,
+      "slope_recent": 949.0,
+      "slope_window": 3,
+      "trend": "平稳",
+      "trend_ratio": 1.0650953984287317
+    },
+    {
+      "full_name": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "created_at": "2026-12-19T21:14:14Z",
+      "age_days": 2,
+      "stars_now": 1718,
+      "cumulative": 1718,
+      "daily_latest": 398,
+      "daily_today_partial": 23,
+      "daily_avg": 859.0,
+      "slope_recent": 830.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+      "created_at": "2026-12-15T16:19:47Z",
+      "age_days": 6,
+      "stars_now": 1741,
+      "cumulative": 1741,
+      "daily_latest": 1017,
+      "daily_today_partial": 0,
+      "daily_avg": 290.1666666666667,
+      "slope_recent": 706.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 4.321100917431193
+    },
+    {
+      "full_name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "created_at": "2026-12-15T16:38:48Z",
+      "age_days": 6,
+      "stars_now": 1781,
+      "cumulative": 1781,
+      "daily_latest": 1274,
+      "daily_today_partial": 0,
+      "daily_avg": 296.8333333333333,
+      "slope_recent": 704.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 3.8054054054054056
+    },
+    {
+      "full_name": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "created_at": "2026-12-19T10:07:18Z",
+      "age_days": 3,
+      "stars_now": 2031,
+      "cumulative": 2031,
+      "daily_latest": 223,
+      "daily_today_partial": 19,
+      "daily_avg": 677.0,
+      "slope_recent": 622.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "created_at": "2026-12-18T20:56:48Z",
+      "age_days": 3,
+      "stars_now": 2967,
+      "cumulative": 2967,
+      "daily_latest": 344,
+      "daily_today_partial": 60,
+      "daily_avg": 989.0,
+      "slope_recent": 616.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "aliumutidiz/frame-rust",
+      "url": "https://github.com/aliumutidiz/frame-rust",
+      "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+      "created_at": "2026-12-13T16:05:35Z",
+      "age_days": 8,
+      "stars_now": 1375,
+      "cumulative": 1375,
+      "daily_latest": 323,
+      "daily_today_partial": 93,
+      "daily_avg": 171.875,
+      "slope_recent": 616.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "created_at": "2026-12-20T16:38:28Z",
+      "age_days": 1,
+      "stars_now": 732,
+      "cumulative": 732,
+      "daily_latest": 555,
+      "daily_today_partial": 176,
+      "daily_avg": 732.0,
+      "slope_recent": 555.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "created_at": "2026-12-17T18:20:29Z",
+      "age_days": 4,
+      "stars_now": 1300,
+      "cumulative": 1300,
+      "daily_latest": 790,
+      "daily_today_partial": 0,
+      "daily_avg": 325.0,
+      "slope_recent": 468.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "arkanapatrick/AI-Waifu-Generator",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "created_at": "2026-12-17T18:14:39Z",
+      "age_days": 4,
+      "stars_now": 1295,
+      "cumulative": 1295,
+      "daily_latest": 795,
+      "daily_today_partial": 0,
+      "daily_avg": 323.75,
+      "slope_recent": 466.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "created_at": "2026-12-15T09:45:49Z",
+      "age_days": 7,
+      "stars_now": 5219,
+      "cumulative": 5218,
+      "daily_latest": 404,
+      "daily_today_partial": 161,
+      "daily_avg": 745.4285714285714,
+      "slope_recent": 459.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.45495049504950497
+    },
+    {
+      "full_name": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "created_at": "2026-12-19T18:23:00Z",
+      "age_days": 2,
+      "stars_now": 1325,
+      "cumulative": 1325,
+      "daily_latest": 194,
+      "daily_today_partial": 36,
+      "daily_avg": 662.5,
+      "slope_recent": 458.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "created_at": "2026-12-14T22:23:08Z",
+      "age_days": 7,
+      "stars_now": 7297,
+      "cumulative": 7297,
+      "daily_latest": 426,
+      "daily_today_partial": 108,
+      "daily_avg": 1042.4285714285713,
+      "slope_recent": 438.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.40137299771167045
+    },
+    {
+      "full_name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "created_at": "2026-12-16T21:24:57Z",
+      "age_days": 5,
+      "stars_now": 2375,
+      "cumulative": 2375,
+      "daily_latest": 212,
+      "daily_today_partial": 39,
+      "daily_avg": 475.0,
+      "slope_recent": 424.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 4.930232558139535
+    }
+  ],
+  "series": {
+    "the-shop/mitnc": {
+      "2026-12-20": 11262,
+      "2026-12-21": 4568,
+      "2026-12-22": 957,
+      "2026-12-19": 4679
+    },
+    "anthropics/rattle": {
+      "2026-12-20": 4894,
+      "2026-12-21": 3362,
+      "2026-12-22": 651,
+      "2026-12-17": 0,
+      "2026-12-18": 12990,
+      "2026-12-19": 9208
+    },
+    "walidboulanouar/freefall": {
+      "2026-12-20": 2479,
+      "2026-12-21": 2088,
+      "2026-12-22": 647,
+      "2026-12-15": 10412,
+      "2026-12-16": 10441,
+      "2026-12-17": 6070,
+      "2026-12-18": 4117,
+      "2026-12-19": 2969
+    },
+    "jonathanmuller/NoModem": {
+      "2026-12-20": 2020,
+      "2026-12-21": 1722,
+      "2026-12-22": 377,
+      "2026-12-17": 181,
+      "2026-12-18": 2938,
+      "2026-12-19": 3110
+    },
+    "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+      "2026-12-20": 1513,
+      "2026-12-21": 1488,
+      "2026-12-22": 175,
+      "2026-12-16": 14,
+      "2026-12-17": 20,
+      "2026-12-18": 10,
+      "2026-12-19": 8
+    },
+    "julianpatrick73/Anime-AI-Image-Video-Generator": {
+      "2026-12-20": 174,
+      "2026-12-21": 1728,
+      "2026-12-22": 6,
+      "2026-12-17": 33,
+      "2026-12-18": 291,
+      "2026-12-19": 0
+    },
+    "azakhary/humanoit": {
+      "2026-12-20": 1166,
+      "2026-12-21": 732,
+      "2026-12-22": 193,
+      "2026-12-15": 5,
+      "2026-12-16": 1030,
+      "2026-12-17": 749,
+      "2026-12-18": 1033,
+      "2026-12-19": 1718
+    },
+    "Sudhendra/pretrain-index": {
+      "2026-12-20": 1262,
+      "2026-12-21": 398,
+      "2026-12-22": 23,
+      "2026-12-19": 35
+    },
+    "jasersandi/AI-Girlfriend-Photo-Video-Generator": {
+      "2026-12-20": 396,
+      "2026-12-21": 1017,
+      "2026-12-22": 0,
+      "2026-12-15": 1,
+      "2026-12-16": 0,
+      "2026-12-17": 251,
+      "2026-12-18": 76,
+      "2026-12-19": 0
+    },
+    "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+      "2026-12-20": 134,
+      "2026-12-21": 1274,
+      "2026-12-22": 0,
+      "2026-12-15": 1,
+      "2026-12-16": 1,
+      "2026-12-17": 253,
+      "2026-12-18": 117,
+      "2026-12-19": 1
+    },
+    "khanhduytran0/3uFPSync": {
+      "2026-12-20": 1022,
+      "2026-12-21": 223,
+      "2026-12-22": 19,
+      "2026-12-19": 767
+    },
+    "Bndrwe/bob": {
+      "2026-12-20": 888,
+      "2026-12-21": 344,
+      "2026-12-22": 60,
+      "2026-12-18": 4,
+      "2026-12-19": 1671
+    },
+    "aliumutidiz/frame-rust": {
+      "2026-12-20": 909,
+      "2026-12-21": 323,
+      "2026-12-22": 93,
+      "2026-12-13": 4,
+      "2026-12-14": 1,
+      "2026-12-15": 9,
+      "2026-12-16": 3,
+      "2026-12-17": 4,
+      "2026-12-18": 7,
+      "2026-12-19": 22
+    },
+    "qybaihe/skyphone": {
+      "2026-12-20": 1,
+      "2026-12-21": 555,
+      "2026-12-22": 176
+    },
+    "erlansandi76/AI-Futa-Manhwa-Generator": {
+      "2026-12-20": 147,
+      "2026-12-21": 790,
+      "2026-12-22": 0,
+      "2026-12-17": 363,
+      "2026-12-18": 0,
+      "2026-12-19": 0
+    },
+    "arkanapatrick/AI-Waifu-Generator": {
+      "2026-12-20": 138,
+      "2026-12-21": 795,
+      "2026-12-22": 0,
+      "2026-12-17": 361,
+      "2026-12-18": 0,
+      "2026-12-19": 1
+    },
+    "lymvista/DeskDive": {
+      "2026-12-20": 515,
+      "2026-12-21": 404,
+      "2026-12-22": 161,
+      "2026-12-15": 154,
+      "2026-12-16": 1401,
+      "2026-12-17": 937,
+      "2026-12-18": 1083,
+      "2026-12-19": 563
+    },
+    "RitOnchain/opentick": {
+      "2026-12-20": 723,
+      "2026-12-21": 194,
+      "2026-12-22": 36,
+      "2026-12-19": 372
+    },
+    "saadkamal/opensky": {
+      "2026-12-20": 451,
+      "2026-12-21": 426,
+      "2026-12-22": 108,
+      "2026-12-14": 204,
+      "2026-12-15": 1155,
+      "2026-12-16": 2297,
+      "2026-12-17": 1450,
+      "2026-12-18": 735,
+      "2026-12-19": 471
+    },
+    "emberian/swarmholler": {
+      "2026-12-20": 636,
+      "2026-12-21": 212,
+      "2026-12-22": 39,
+      "2026-12-16": 4,
+      "2026-12-17": 5,
+      "2026-12-18": 167,
+      "2026-12-19": 1312
+    }
+  }
+}
