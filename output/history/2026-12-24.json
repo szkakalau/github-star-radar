@@ -1,0 +1,646 @@
+{
+  "meta": {
+    "generated_at": "2026-12-24 15:36 UTC",
+    "generated_at_iso": "2026-12-24T15:36:46.025229+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-14",
+    "window_end": "2026-12-24",
+    "candidates": 150,
+    "valid": 107,
+    "flagged": 27,
+    "flagged_detail": [
+      {
+        "full_name": "cicinauramaya/NemesIIS-Mitigation",
+        "flag": "shape_cluster(3)",
+        "stars": 574
+      },
+      {
+        "full_name": "khang99kl/orca",
+        "flag": "shape_cluster(7)",
+        "stars": 513
+      },
+      {
+        "full_name": "bharinosha/stock-research",
+        "flag": "shape_cluster(7)",
+        "stars": 521
+      },
+      {
+        "full_name": "vunokfertoas/artex",
+        "flag": "shape_cluster(7)",
+        "stars": 512
+      },
+      {
+        "full_name": "binkljinokef/rea",
+        "flag": "shape_cluster(7)",
+        "stars": 503
+      },
+      {
+        "full_name": "Piwqust/BoltTorrent",
+        "flag": "shape_cluster(9)",
+        "stars": 561
+      },
+      {
+        "full_name": "zeeekh35k/skills",
+        "flag": "shape_cluster(7)",
+        "stars": 492
+      },
+      {
+        "full_name": "yyexee/dsh-go",
+        "flag": "shape_cluster(7)",
+        "stars": 486
+      },
+      {
+        "full_name": "stuible/disbar",
+        "flag": "shape_cluster(3)",
+        "stars": 553
+      },
+      {
+        "full_name": "soci-art/3uFPSync-iOS",
+        "flag": "shape_cluster(3)",
+        "stars": 984
+      },
+      {
+        "full_name": "bharinosha/t3code",
+        "flag": "shape_cluster(7)",
+        "stars": 461
+      },
+      {
+        "full_name": "AlibabaResearch/SparkDiffusion",
+        "flag": "shape_cluster(9)",
+        "stars": 486
+      },
+      {
+        "full_name": "AryaBandhu/jiwa",
+        "flag": "shape_cluster(9)",
+        "stars": 474
+      },
+      {
+        "full_name": "LEXUGE/robotic",
+        "flag": "shape_cluster(3)",
+        "stars": 878
+      },
+      {
+        "full_name": "challmy/Sharkode",
+        "flag": "shape_cluster(9)",
+        "stars": 535
+      },
+      {
+        "full_name": "KhairallahA/awesome-free-ai",
+        "flag": "shape_cluster(9)",
+        "stars": 559
+      },
+      {
+        "full_name": "Prithvi-Web/cinematic-city-blender",
+        "flag": "shape_cluster(3)",
+        "stars": 541
+      },
+      {
+        "full_name": "izulin/thinmatmul",
+        "flag": "shape_cluster(9)",
+        "stars": 619
+      },
+      {
+        "full_name": "facebookincubator/origami-oss",
+        "flag": "shape_cluster(9)",
+        "stars": 678
+      },
+      {
+        "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+        "flag": "shape_cluster(9)",
+        "stars": 639
+      },
+      {
+        "full_name": "alesha-pro/weird-silicon",
+        "flag": "shape_cluster(9)",
+        "stars": 574
+      },
+      {
+        "full_name": "MURAD135/AgeBloom",
+        "flag": "shape_cluster(3)",
+        "stars": 950
+      },
+      {
+        "full_name": "sarika-app/audio-imperia-nucleus-lite",
+        "flag": "shape_cluster(5)",
+        "stars": 401
+      },
+      {
+        "full_name": "Corisl32/avid-pro-tools-sibelius-ultimate",
+        "flag": "shape_cluster(5)",
+        "stars": 399
+      },
+      {
+        "full_name": "mergesun2005/arturia-efx-fragments",
+        "flag": "shape_cluster(5)",
+        "stars": 399
+      },
+      {
+        "full_name": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
+        "flag": "shape_cluster(5)",
+        "stars": 398
+      },
+      {
+        "full_name": "Wijaya-stanislav/tunecore-desktop",
+        "flag": "shape_cluster(5)",
+        "stars": 398
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "created_at": "2026-12-19T13:24:49Z",
+      "age_days": 5,
+      "stars_now": 23958,
+      "cumulative": 23958,
+      "daily_latest": 1142,
+      "daily_today_partial": 244,
+      "daily_avg": 4791.6,
+      "slope_recent": 1619.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "created_at": "2026-12-21T06:15:06Z",
+      "age_days": 3,
+      "stars_now": 4055,
+      "cumulative": 4055,
+      "daily_latest": 856,
+      "daily_today_partial": 223,
+      "daily_avg": 1351.6666666666667,
+      "slope_recent": 1581.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "created_at": "2026-12-15T00:03:35Z",
+      "age_days": 9,
+      "stars_now": 42424,
+      "cumulative": 41924,
+      "daily_latest": 1290,
+      "daily_today_partial": 431,
+      "daily_avg": 4658.222222222223,
+      "slope_recent": 1485.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.54654157468727
+    },
+    {
+      "full_name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "created_at": "2026-12-17T15:10:54Z",
+      "age_days": 7,
+      "stars_now": 32806,
+      "cumulative": 32806,
+      "daily_latest": 796,
+      "daily_today_partial": 212,
+      "daily_avg": 4686.571428571428,
+      "slope_recent": 1099.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.15625666169260286
+    },
+    {
+      "full_name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "created_at": "2026-12-19T22:45:06Z",
+      "age_days": 4,
+      "stars_now": 2490,
+      "cumulative": 2490,
+      "daily_latest": 1804,
+      "daily_today_partial": 234,
+      "daily_avg": 622.5,
+      "slope_recent": 1060.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "created_at": "2026-12-18T15:11:56Z",
+      "age_days": 6,
+      "stars_now": 2521,
+      "cumulative": 2521,
+      "daily_latest": 1186,
+      "daily_today_partial": 831,
+      "daily_avg": 420.1666666666667,
+      "slope_recent": 790.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "created_at": "2026-12-17T08:51:46Z",
+      "age_days": 7,
+      "stars_now": 11199,
+      "cumulative": 11199,
+      "daily_latest": 367,
+      "daily_today_partial": 97,
+      "daily_avg": 1599.857142857143,
+      "slope_recent": 569.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.2222439024390244
+    },
+    {
+      "full_name": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "created_at": "2026-12-22T00:14:01Z",
+      "age_days": 2,
+      "stars_now": 1170,
+      "cumulative": 1155,
+      "daily_latest": 504,
+      "daily_today_partial": 467,
+      "daily_avg": 577.5,
+      "slope_recent": 504.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "erfanzar/inferrax",
+      "url": "https://github.com/erfanzar/inferrax",
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "created_at": "2026-12-22T23:17:36Z",
+      "age_days": 1,
+      "stars_now": 606,
+      "cumulative": 607,
+      "daily_latest": 483,
+      "daily_today_partial": 123,
+      "daily_avg": 607.0,
+      "slope_recent": 483.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+      "created_at": "2026-12-15T09:45:49Z",
+      "age_days": 9,
+      "stars_now": 6052,
+      "cumulative": 6052,
+      "daily_latest": 394,
+      "daily_today_partial": 92,
+      "daily_avg": 672.4444444444445,
+      "slope_recent": 460.0,
+      "slope_window": 3,
+      "trend": "平稳",
+      "trend_ratio": 0.8566108007448789
+    },
+    {
+      "full_name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "created_at": "2026-12-15T16:09:30Z",
+      "age_days": 8,
+      "stars_now": 7473,
+      "cumulative": 7473,
+      "daily_latest": 389,
+      "daily_today_partial": 132,
+      "daily_avg": 934.125,
+      "slope_recent": 458.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.3181660298714832
+    },
+    {
+      "full_name": "context-dot-dev/slopsans",
+      "url": "https://github.com/context-dot-dev/slopsans",
+      "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+      "created_at": "2026-12-22T22:20:32Z",
+      "age_days": 1,
+      "stars_now": 553,
+      "cumulative": 553,
+      "daily_latest": 421,
+      "daily_today_partial": 50,
+      "daily_avg": 553.0,
+      "slope_recent": 421.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "created_at": "2026-12-14T22:23:08Z",
+      "age_days": 9,
+      "stars_now": 8062,
+      "cumulative": 8062,
+      "daily_latest": 370,
+      "daily_today_partial": 111,
+      "daily_avg": 895.7777777777778,
+      "slope_recent": 388.5,
+      "slope_window": 3,
+      "trend": "平稳",
+      "trend_ratio": 0.8445652173913043
+    },
+    {
+      "full_name": "Cosmo/pectin",
+      "url": "https://github.com/Cosmo/pectin",
+      "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+      "created_at": "2026-12-16T03:30:17Z",
+      "age_days": 8,
+      "stars_now": 1343,
+      "cumulative": 1342,
+      "daily_latest": 757,
+      "daily_today_partial": 532,
+      "daily_avg": 167.75,
+      "slope_recent": 379.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "created_at": "2026-12-18T20:56:48Z",
+      "age_days": 5,
+      "stars_now": 3757,
+      "cumulative": 3757,
+      "daily_latest": 378,
+      "daily_today_partial": 148,
+      "daily_avg": 751.4,
+      "slope_recent": 354.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.27721221613155833
+    },
+    {
+      "full_name": "Reukix/Reloc2",
+      "url": "https://github.com/Reukix/Reloc2",
+      "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+      "created_at": "2026-12-22T21:23:53Z",
+      "age_days": 1,
+      "stars_now": 552,
+      "cumulative": 552,
+      "daily_latest": 343,
+      "daily_today_partial": 141,
+      "daily_avg": 552.0,
+      "slope_recent": 343.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "binkljinokef/dsh-purge",
+      "url": "https://github.com/binkljinokef/dsh-purge",
+      "description": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+      "created_at": "2026-12-21T22:17:21Z",
+      "age_days": 2,
+      "stars_now": 724,
+      "cumulative": 724,
+      "daily_latest": 504,
+      "daily_today_partial": 48,
+      "daily_avg": 362.0,
+      "slope_recent": 332.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "vunokfertoas/codex-jailbreak",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "created_at": "2026-12-21T22:18:06Z",
+      "age_days": 2,
+      "stars_now": 1540,
+      "cumulative": 1540,
+      "daily_latest": 539,
+      "daily_today_partial": 876,
+      "daily_avg": 770.0,
+      "slope_recent": 324.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+      "created_at": "2026-12-20T12:23:43Z",
+      "age_days": 4,
+      "stars_now": 719,
+      "cumulative": 720,
+      "daily_latest": 331,
+      "daily_today_partial": 116,
+      "daily_avg": 180.0,
+      "slope_recent": 302.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "loperdev/wingsuit",
+      "url": "https://github.com/loperdev/wingsuit",
+      "description": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
+      "created_at": "2026-12-15T18:26:29Z",
+      "age_days": 8,
+      "stars_now": 576,
+      "cumulative": 576,
+      "daily_latest": 8,
+      "daily_today_partial": 1,
+      "daily_avg": 72.0,
+      "slope_recent": 287.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "the-shop/mitnc": {
+      "2026-12-20": 11249,
+      "2026-12-21": 4557,
+      "2026-12-22": 2097,
+      "2026-12-23": 1142,
+      "2026-12-24": 244,
+      "2026-12-19": 4669
+    },
+    "21ar/open-ui": {
+      "2026-12-21": 670,
+      "2026-12-22": 2306,
+      "2026-12-23": 856,
+      "2026-12-24": 223
+    },
+    "walidboulanouar/freefall": {
+      "2026-12-20": 2470,
+      "2026-12-21": 2082,
+      "2026-12-22": 1681,
+      "2026-12-23": 1290,
+      "2026-12-24": 431,
+      "2026-12-15": 10402,
+      "2026-12-16": 10428,
+      "2026-12-17": 6065,
+      "2026-12-18": 4109,
+      "2026-12-19": 2966
+    },
+    "anthropics/rattle": {
+      "2026-12-20": 4877,
+      "2026-12-21": 3358,
+      "2026-12-22": 1403,
+      "2026-12-23": 796,
+      "2026-12-24": 212,
+      "2026-12-17": 0,
+      "2026-12-18": 12964,
+      "2026-12-19": 9196
+    },
+    "PycKamil/skyfall": {
+      "2026-12-20": 0,
+      "2026-12-21": 134,
+      "2026-12-22": 317,
+      "2026-12-23": 1804,
+      "2026-12-24": 234,
+      "2026-12-19": 1
+    },
+    "Taichu-AI/ZDTaichu5.1-4B": {
+      "2026-12-20": 6,
+      "2026-12-21": 103,
+      "2026-12-22": 395,
+      "2026-12-23": 1186,
+      "2026-12-24": 831,
+      "2026-12-18": 0,
+      "2026-12-19": 0
+    },
+    "jonathanmuller/NoModem": {
+      "2026-12-20": 2018,
+      "2026-12-21": 1722,
+      "2026-12-22": 772,
+      "2026-12-23": 367,
+      "2026-12-24": 97,
+      "2026-12-17": 181,
+      "2026-12-18": 2935,
+      "2026-12-19": 3107
+    },
+    "khang99kl/ai-pentest": {
+      "2026-12-22": 184,
+      "2026-12-23": 504,
+      "2026-12-24": 467
+    },
+    "erfanzar/inferrax": {
+      "2026-12-22": 1,
+      "2026-12-23": 483,
+      "2026-12-24": 123
+    },
+    "lymvista/DeskDive": {
+      "2026-12-20": 513,
+      "2026-12-21": 403,
+      "2026-12-22": 526,
+      "2026-12-23": 394,
+      "2026-12-24": 92,
+      "2026-12-15": 153,
+      "2026-12-16": 1396,
+      "2026-12-17": 935,
+      "2026-12-18": 1079,
+      "2026-12-19": 561
+    },
+    "azakhary/humanoit": {
+      "2026-12-20": 1166,
+      "2026-12-21": 731,
+      "2026-12-22": 527,
+      "2026-12-23": 389,
+      "2026-12-24": 132,
+      "2026-12-15": 5,
+      "2026-12-16": 1028,
+      "2026-12-17": 749,
+      "2026-12-18": 1033,
+      "2026-12-19": 1713
+    },
+    "context-dot-dev/slopsans": {
+      "2026-12-22": 82,
+      "2026-12-23": 421,
+      "2026-12-24": 50
+    },
+    "saadkamal/opensky": {
+      "2026-12-20": 450,
+      "2026-12-21": 425,
+      "2026-12-22": 407,
+      "2026-12-23": 370,
+      "2026-12-24": 111,
+      "2026-12-14": 202,
+      "2026-12-15": 1155,
+      "2026-12-16": 2290,
+      "2026-12-17": 1448,
+      "2026-12-18": 734,
+      "2026-12-19": 470
+    },
+    "Cosmo/pectin": {
+      "2026-12-20": 3,
+      "2026-12-21": 4,
+      "2026-12-22": 1,
+      "2026-12-23": 757,
+      "2026-12-24": 532,
+      "2026-12-16": 2,
+      "2026-12-17": 7,
+      "2026-12-18": 21,
+      "2026-12-19": 15
+    },
+    "Bndrwe/bob": {
+      "2026-12-20": 886,
+      "2026-12-21": 343,
+      "2026-12-22": 330,
+      "2026-12-23": 378,
+      "2026-12-24": 148,
+      "2026-12-18": 4,
+      "2026-12-19": 1668
+    },
+    "Reukix/Reloc2": {
+      "2026-12-22": 68,
+      "2026-12-23": 343,
+      "2026-12-24": 141
+    },
+    "binkljinokef/dsh-purge": {
+      "2026-12-21": 11,
+      "2026-12-22": 161,
+      "2026-12-23": 504,
+      "2026-12-24": 48
+    },
+    "vunokfertoas/codex-jailbreak": {
+      "2026-12-21": 15,
+      "2026-12-22": 110,
+      "2026-12-23": 539,
+      "2026-12-24": 876
+    },
+    "thom-heinrich/piratecontextprotocol": {
+      "2026-12-20": 0,
+      "2026-12-21": 0,
+      "2026-12-22": 273,
+      "2026-12-23": 331,
+      "2026-12-24": 116
+    },
+    "loperdev/wingsuit": {
+      "2026-12-20": 0,
+      "2026-12-21": 0,
+      "2026-12-22": 567,
+      "2026-12-23": 8,
+      "2026-12-24": 1,
+      "2026-12-15": 0,
+      "2026-12-16": 0,
+      "2026-12-17": 0,
+      "2026-12-18": 0,
+      "2026-12-19": 0
+    }
+  }
+}
