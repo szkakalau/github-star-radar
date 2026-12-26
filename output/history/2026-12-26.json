@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "generated_at": "2026-12-26 14:49 UTC",
+    "generated_at_iso": "2026-12-26T14:49:20.265670+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-16",
+    "window_end": "2026-12-26",
+    "candidates": 150,
+    "valid": 102,
+    "flagged": 21,
+    "flagged_detail": [
+      {
+        "full_name": "malhotradarya/chatdev",
+        "flag": "shape_cluster(3)",
+        "stars": 364
+      },
+      {
+        "full_name": "ignacioworks70/waves-renaissance-compressor",
+        "flag": "shape_cluster(3)",
+        "stars": 362
+      },
+      {
+        "full_name": "laual1994/singlestore-ai",
+        "flag": "shape_cluster(3)",
+        "stars": 362
+      },
+      {
+        "full_name": "zaserbinomk/argus",
+        "flag": "shape_cluster(3)",
+        "stars": 392
+      },
+      {
+        "full_name": "khang99kl/arke",
+        "flag": "shape_cluster(3)",
+        "stars": 380
+      },
+      {
+        "full_name": "casoukmilert/strata",
+        "flag": "shape_cluster(3)",
+        "stars": 373
+      },
+      {
+        "full_name": "khang99kl/orca",
+        "flag": "shape_cluster(4)",
+        "stars": 585
+      },
+      {
+        "full_name": "vunokfertoas/artex",
+        "flag": "shape_cluster(4)",
+        "stars": 580
+      },
+      {
+        "full_name": "binkljinokef/strix",
+        "flag": "shape_cluster(4)",
+        "stars": 558
+      },
+      {
+        "full_name": "dodoflump/K2XPC",
+        "flag": "shape_cluster(5)",
+        "stars": 429
+      },
+      {
+        "full_name": "zeeekh35k/firecrawl",
+        "flag": "shape_cluster(4)",
+        "stars": 541
+      },
+      {
+        "full_name": "JoasASantos/artex-arsenal-kit",
+        "flag": "shape_cluster(3)",
+        "stars": 767
+      },
+      {
+        "full_name": "openai/jillclimb",
+        "flag": "shape_cluster(3)",
+        "stars": 916
+      },
+      {
+        "full_name": "nishant-Tiwari24/notype",
+        "flag": "shape_cluster(5)",
+        "stars": 387
+      },
+      {
+        "full_name": "taylorotwell/tables",
+        "flag": "shape_cluster(3)",
+        "stars": 389
+      },
+      {
+        "full_name": "sudo-kw/wasmshake",
+        "flag": "shape_cluster(3)",
+        "stars": 428
+      },
+      {
+        "full_name": "Mdx2025/prisma-render",
+        "flag": "shape_cluster(3)",
+        "stars": 448
+      },
+      {
+        "full_name": "shellus/phonelink",
+        "flag": "shape_cluster(3)",
+        "stars": 814
+      },
+      {
+        "full_name": "ycwdjb599-hub/ThreadFit",
+        "flag": "shape_cluster(5)",
+        "stars": 378
+      },
+      {
+        "full_name": "ubaada/kimodo-qwen-adapter",
+        "flag": "shape_cluster(5)",
+        "stars": 403
+      },
+      {
+        "full_name": "codejunkie99/zerochrome",
+        "flag": "shape_cluster(5)",
+        "stars": 394
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "created_at": "2026-12-24T22:29:12Z",
+      "age_days": 1,
+      "stars_now": 5111,
+      "cumulative": 5111,
+      "daily_latest": 3635,
+      "daily_today_partial": 1331,
+      "daily_avg": 5111.0,
+      "slope_recent": 3635.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "created_at": "2026-12-24T12:09:19Z",
+      "age_days": 2,
+      "stars_now": 5931,
+      "cumulative": 5931,
+      "daily_latest": 2599,
+      "daily_today_partial": 441,
+      "daily_avg": 2965.5,
+      "slope_recent": 2599.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "created_at": "2026-12-19T13:24:49Z",
+      "age_days": 7,
+      "stars_now": 25020,
+      "cumulative": 25020,
+      "daily_latest": 514,
+      "daily_today_partial": 157,
+      "daily_avg": 3574.285714285714,
+      "slope_recent": 588.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.1771523178807947
+    },
+    {
+      "full_name": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "created_at": "2026-12-21T09:14:37Z",
+      "age_days": 5,
+      "stars_now": 1156,
+      "cumulative": 1157,
+      "daily_latest": 937,
+      "daily_today_partial": 220,
+      "daily_avg": 231.4,
+      "slope_recent": 468.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "created_at": "2026-12-21T06:15:06Z",
+      "age_days": 5,
+      "stars_now": 4853,
+      "cumulative": 4853,
+      "daily_latest": 402,
+      "daily_today_partial": 93,
+      "daily_avg": 970.6,
+      "slope_recent": 466.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "vunokfertoas/codex-jailbreak",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "created_at": "2026-12-21T22:18:06Z",
+      "age_days": 4,
+      "stars_now": 1587,
+      "cumulative": 1587,
+      "daily_latest": 27,
+      "daily_today_partial": 3,
+      "daily_avg": 396.75,
+      "slope_recent": 462.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "created_at": "2026-12-18T15:11:56Z",
+      "age_days": 7,
+      "stars_now": 2536,
+      "cumulative": 2536,
+      "daily_latest": 6,
+      "daily_today_partial": 2,
+      "daily_avg": 362.2857142857143,
+      "slope_recent": 425.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.710261569416499
+    },
+    {
+      "full_name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "created_at": "2026-12-17T15:10:54Z",
+      "age_days": 8,
+      "stars_now": 33436,
+      "cumulative": 33436,
+      "daily_latest": 278,
+      "daily_today_partial": 110,
+      "daily_avg": 4179.5,
+      "slope_recent": 389.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.16358284272497897
+    },
+    {
+      "full_name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "created_at": "2026-12-19T22:45:06Z",
+      "age_days": 6,
+      "stars_now": 3025,
+      "cumulative": 3025,
+      "daily_latest": 201,
+      "daily_today_partial": 49,
+      "daily_avg": 504.1666666666667,
+      "slope_recent": 360.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.598669623059867
+    },
+    {
+      "full_name": "Abomination81/magic-scraper",
+      "url": "https://github.com/Abomination81/magic-scraper",
+      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "created_at": "2026-12-24T22:23:31Z",
+      "age_days": 1,
+      "stars_now": 582,
+      "cumulative": 582,
+      "daily_latest": 353,
+      "daily_today_partial": 21,
+      "daily_avg": 582.0,
+      "slope_recent": 353.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "BreadJS/elnino",
+      "url": "https://github.com/BreadJS/elnino",
+      "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
+      "created_at": "2026-12-19T22:02:52Z",
+      "age_days": 6,
+      "stars_now": 1221,
+      "cumulative": 1221,
+      "daily_latest": 305,
+      "daily_today_partial": 61,
+      "daily_avg": 203.5,
+      "slope_recent": 333.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.944606413994169
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "created_at": "2026-12-17T08:51:46Z",
+      "age_days": 9,
+      "stars_now": 11798,
+      "cumulative": 11797,
+      "daily_latest": 325,
+      "daily_today_partial": 57,
+      "daily_avg": 1310.7777777777778,
+      "slope_recent": 325.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.2611490558457212
+    },
+    {
+      "full_name": "cihataykas/talktofit-3d-exercises",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "created_at": "2026-12-23T12:08:43Z",
+      "age_days": 3,
+      "stars_now": 903,
+      "cumulative": 903,
+      "daily_latest": 462,
+      "daily_today_partial": 97,
+      "daily_avg": 301.0,
+      "slope_recent": 289.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "zidhuship/silvex",
+      "url": "https://github.com/zidhuship/silvex",
+      "description": "A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and steady sound",
+      "created_at": "2026-12-23T07:20:41Z",
+      "age_days": 3,
+      "stars_now": 611,
+      "cumulative": 609,
+      "daily_latest": 127,
+      "daily_today_partial": 18,
+      "daily_avg": 203.0,
+      "slope_recent": 286.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+      "created_at": "2026-12-18T20:56:48Z",
+      "age_days": 7,
+      "stars_now": 4236,
+      "cumulative": 4236,
+      "daily_latest": 234,
+      "daily_today_partial": 66,
+      "daily_avg": 605.1428571428571,
+      "slope_recent": 282.0,
+      "slope_window": 3,
+      "trend": "平稳",
+      "trend_ratio": 0.8392857142857143
+    },
+    {
+      "full_name": "ConnorAILaurent/PawMuse",
+      "url": "https://github.com/ConnorAILaurent/PawMuse",
+      "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）/ Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "created_at": "2026-12-22T08:07:57Z",
+      "age_days": 4,
+      "stars_now": 801,
+      "cumulative": 801,
+      "daily_latest": 321,
+      "daily_today_partial": 4,
+      "daily_avg": 200.25,
+      "slope_recent": 268.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "created_at": "2026-12-22T00:14:01Z",
+      "age_days": 4,
+      "stars_now": 1193,
+      "cumulative": 1178,
+      "daily_latest": 22,
+      "daily_today_partial": 0,
+      "daily_avg": 294.5,
+      "slope_recent": 247.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "sthamann/awesome-open-commerce",
+      "url": "https://github.com/sthamann/awesome-open-commerce",
+      "description": "Open-source e-commerce platforms compared in Markdown. Agentic commerce, B2B, maintenance, scalability, partner networks and more.",
+      "created_at": "2026-12-18T14:05:05Z",
+      "age_days": 8,
+      "stars_now": 492,
+      "cumulative": 492,
+      "daily_latest": 490,
+      "daily_today_partial": 2,
+      "daily_avg": 61.5,
+      "slope_recent": 245.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "gwevans/skills",
+      "url": "https://github.com/gwevans/skills",
+      "description": "Skills for coding agents",
+      "created_at": "2026-12-22T23:08:52Z",
+      "age_days": 3,
+      "stars_now": 640,
+      "cumulative": 640,
+      "daily_latest": 383,
+      "daily_today_partial": 81,
+      "daily_avg": 213.33333333333334,
+      "slope_recent": 221.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "imetn/homelab-os",
+      "url": "https://github.com/imetn/homelab-os",
+      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "created_at": "2026-12-23T07:48:23Z",
+      "age_days": 3,
+      "stars_now": 771,
+      "cumulative": 771,
+      "daily_latest": 114,
+      "daily_today_partial": 52,
+      "daily_avg": 257.0,
+      "slope_recent": 221.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "fursonek/smooth": {
+      "2026-12-24": 145,
+      "2026-12-25": 3635,
+      "2026-12-26": 1331
+    },
+    "yetone/alma": {
+      "2026-12-24": 2891,
+      "2026-12-25": 2599,
+      "2026-12-26": 441
+    },
+    "the-shop/mitnc": {
+      "2026-12-20": 11239,
+      "2026-12-21": 4551,
+      "2026-12-22": 2093,
+      "2026-12-23": 1139,
+      "2026-12-24": 663,
+      "2026-12-25": 514,
+      "2026-12-26": 157,
+      "2026-12-19": 4664
+    },
+    "pingdotgg/t3os": {
+      "2026-12-21": 0,
+      "2026-12-22": 0,
+      "2026-12-23": 0,
+      "2026-12-24": 0,
+      "2026-12-25": 937,
+      "2026-12-26": 220
+    },
+    "21ar/open-ui": {
+      "2026-12-21": 670,
+      "2026-12-22": 2304,
+      "2026-12-23": 853,
+      "2026-12-24": 531,
+      "2026-12-25": 402,
+      "2026-12-26": 93
+    },
+    "vunokfertoas/codex-jailbreak": {
+      "2026-12-21": 14,
+      "2026-12-22": 110,
+      "2026-12-23": 536,
+      "2026-12-24": 897,
+      "2026-12-25": 27,
+      "2026-12-26": 3
+    },
+    "Taichu-AI/ZDTaichu5.1-4B": {
+      "2026-12-20": 6,
+      "2026-12-21": 103,
+      "2026-12-22": 394,
+      "2026-12-23": 1181,
+      "2026-12-24": 844,
+      "2026-12-25": 6,
+      "2026-12-26": 2,
+      "2026-12-18": 0,
+      "2026-12-19": 0
+    },
+    "anthropics/rattle": {
+      "2026-12-20": 4872,
+      "2026-12-21": 3353,
+      "2026-12-22": 1403,
+      "2026-12-23": 794,
+      "2026-12-24": 500,
+      "2026-12-25": 278,
+      "2026-12-26": 110,
+      "2026-12-17": 0,
+      "2026-12-18": 12951,
+      "2026-12-19": 9175
+    },
+    "PycKamil/skyfall": {
+      "2026-12-20": 0,
+      "2026-12-21": 134,
+      "2026-12-22": 317,
+      "2026-12-23": 1803,
+      "2026-12-24": 520,
+      "2026-12-25": 201,
+      "2026-12-26": 49,
+      "2026-12-19": 1
+    },
+    "Abomination81/magic-scraper": {
+      "2026-12-24": 208,
+      "2026-12-25": 353,
+      "2026-12-26": 21
+    },
+    "BreadJS/elnino": {
+      "2026-12-20": 4,
+      "2026-12-21": 3,
+      "2026-12-22": 340,
+      "2026-12-23": 146,
+      "2026-12-24": 362,
+      "2026-12-25": 305,
+      "2026-12-26": 61,
+      "2026-12-19": 0
+    },
+    "jonathanmuller/NoModem": {
+      "2026-12-20": 2017,
+      "2026-12-21": 1718,
+      "2026-12-22": 771,
+      "2026-12-23": 367,
+      "2026-12-24": 325,
+      "2026-12-25": 325,
+      "2026-12-26": 57,
+      "2026-12-17": 181,
+      "2026-12-18": 2934,
+      "2026-12-19": 3102
+    },
+    "cihataykas/talktofit-3d-exercises": {
+      "2026-12-23": 227,
+      "2026-12-24": 117,
+      "2026-12-25": 462,
+      "2026-12-26": 97
+    },
+    "zidhuship/silvex": {
+      "2026-12-23": 19,
+      "2026-12-24": 445,
+      "2026-12-25": 127,
+      "2026-12-26": 18
+    },
+    "Bndrwe/bob": {
+      "2026-12-20": 884,
+      "2026-12-21": 343,
+      "2026-12-22": 329,
+      "2026-12-23": 378,
+      "2026-12-24": 330,
+      "2026-12-25": 234,
+      "2026-12-26": 66,
+      "2026-12-18": 4,
+      "2026-12-19": 1668
+    },
+    "ConnorAILaurent/PawMuse": {
+      "2026-12-22": 1,
+      "2026-12-23": 260,
+      "2026-12-24": 215,
+      "2026-12-25": 321,
+      "2026-12-26": 4
+    },
+    "khang99kl/ai-pentest": {
+      "2026-12-22": 183,
+      "2026-12-23": 501,
+      "2026-12-24": 472,
+      "2026-12-25": 22,
+      "2026-12-26": 0
+    },
+    "sthamann/awesome-open-commerce": {
+      "2026-12-20": 0,
+      "2026-12-21": 0,
+      "2026-12-22": 0,
+      "2026-12-23": 0,
+      "2026-12-24": 0,
+      "2026-12-25": 490,
+      "2026-12-26": 2,
+      "2026-12-18": 0,
+      "2026-12-19": 0
+    },
+    "gwevans/skills": {
+      "2026-12-22": 42,
+      "2026-12-23": 74,
+      "2026-12-24": 60,
+      "2026-12-25": 383,
+      "2026-12-26": 81
+    },
+    "imetn/homelab-os": {
+      "2026-12-23": 277,
+      "2026-12-24": 328,
+      "2026-12-25": 114,
+      "2026-12-26": 52
+    }
+  }
+}
