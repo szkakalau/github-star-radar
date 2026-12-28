@@ -1,0 +1,810 @@
+{
+  "meta": {
+    "generated_at": "2026-12-28 18:51 UTC",
+    "generated_at_iso": "2026-12-28T18:51:44.927235+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-18",
+    "window_end": "2026-12-28",
+    "candidates": 150,
+    "valid": 76,
+    "flagged": 64,
+    "flagged_detail": [
+      {
+        "full_name": "imetn/homelab-os",
+        "flag": "shape_cluster(3)",
+        "stars": 1123
+      },
+      {
+        "full_name": "perfree/deskglaze",
+        "flag": "shape_cluster(3)",
+        "stars": 781
+      },
+      {
+        "full_name": "erfanzar/inferrax",
+        "flag": "shape_cluster(3)",
+        "stars": 1032
+      },
+      {
+        "full_name": "Sujalx77/Rustyrar",
+        "flag": "shape_cluster(3)",
+        "stars": 1151
+      },
+      {
+        "full_name": "codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
+        "flag": "shape_cluster(48)",
+        "stars": 476
+      },
+      {
+        "full_name": "mun0zsean/u-he-presswerk",
+        "flag": "shape_cluster(48)",
+        "stars": 476
+      },
+      {
+        "full_name": "pixelgood8656/devika",
+        "flag": "shape_cluster(48)",
+        "stars": 472
+      },
+      {
+        "full_name": "Kernelnetwind/kv331-synthmaster-one",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "Geralsen01/universal-audio-pultec-meq-5",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "Pxie67/waves-puigchild-670",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "jerryansari1992/bolt-diy",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "edwardevans59/audio-ease-speakerphone-2",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "gracegomes252/arturia-stage-73-v",
+        "flag": "shape_cluster(48)",
+        "stars": 472
+      },
+      {
+        "full_name": "eastcore90/void-editor",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "guptasusan/u-he-colour-copy",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "ZackO2o/WenFeng",
+        "flag": "shape_cluster(48)",
+        "stars": 507
+      },
+      {
+        "full_name": "jian-site/reveal-sound-spire",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "logancode1994/arturia-rev-plate-shimmer",
+        "flag": "shape_cluster(48)",
+        "stars": 472
+      },
+      {
+        "full_name": "queryproxy37/tokyo-dawn-labs-tdr-prismatic-eq",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "ramonw18/llama-stack",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "jia-jeffrey-1997/relab-vsr-s24",
+        "flag": "shape_cluster(48)",
+        "stars": 476
+      },
+      {
+        "full_name": "labpixelstar/fabfilter-pro-l-2",
+        "flag": "shape_cluster(48)",
+        "stars": 474
+      },
+      {
+        "full_name": "fatou-mitchell/refx-nexus-3",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "commitsoft435/pieces-os",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "linda-io-03/u-he-more-feedback-machine-2065",
+        "flag": "shape_cluster(48)",
+        "stars": 472
+      },
+      {
+        "full_name": "hawkscripthub/waves-abbey-road-reverb-plates",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "eko-reddy/vectara",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "Harish-harrison06/huggingface-tgi",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "Arthuryadav/eventide-h3000-mkii",
+        "flag": "shape_cluster(48)",
+        "stars": 477
+      },
+      {
+        "full_name": "Mamorgan1997/tone2-nemesis-2",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "deployrepolink1/arturia-rev-spring-636",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "GHOSHALEXIS/soundtoys-6",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "mehmet-morales/waves-sibilance",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "Ramonbrooks/xfer-cthulhu",
+        "flag": "shape_cluster(48)",
+        "stars": 474
+      },
+      {
+        "full_name": "okizheng68/eventide-crystals",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "ananyacastillo/image-line-direct-wave",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "rachel-design3130/universal-audio-manley-variable-mu-compressor",
+        "flag": "shape_cluster(48)",
+        "stars": 472
+      },
+      {
+        "full_name": "kylesantos2311/eventide-anthology-xii",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "hannahkumar3667/cherry-audio-dreamsynth",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "Mehmet-team16/llm-cli-simonw",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "banerjeeadel5/softube-passive-eq-mk-ii",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "gusmend571/waves-morphoder",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "Naledi-lima/waves-bass-rider",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "kekowalski/fireworks-ai-sdk",
+        "flag": "shape_cluster(48)",
+        "stars": 474
+      },
+      {
+        "full_name": "old-leaf-black-2003/u-he-hive-2",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "Abdullah-cooper/izotope-ozone-11-elements",
+        "flag": "shape_cluster(48)",
+        "stars": 475
+      },
+      {
+        "full_name": "Qing-gunes/u-he-zebra-hz",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "Hongrastogi39/u-he-uhbik-a",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "hilloldstudio1995/honeyhive",
+        "flag": "shape_cluster(48)",
+        "stars": 471
+      },
+      {
+        "full_name": "ikenna-yuan930/fabfilter-pro-l-3",
+        "flag": "shape_cluster(48)",
+        "stars": 473
+      },
+      {
+        "full_name": "deploymergetree/universal-audio-ampex-atr-102",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "busrajiang/gforce-minimonsta-2",
+        "flag": "shape_cluster(48)",
+        "stars": 470
+      },
+      {
+        "full_name": "context-dot-dev/slopsans",
+        "flag": "shape_cluster(3)",
+        "stars": 756
+      },
+      {
+        "full_name": "Meenic/firing-order",
+        "flag": "shape_cluster(3)",
+        "stars": 521
+      },
+      {
+        "full_name": "ehmo/imsg",
+        "flag": "shape_cluster(3)",
+        "stars": 550
+      },
+      {
+        "full_name": "shellus/phonelink",
+        "flag": "shape_cluster(3)",
+        "stars": 832
+      },
+      {
+        "full_name": "ktiays/UiUi",
+        "flag": "shape_cluster(3)",
+        "stars": 528
+      },
+      {
+        "full_name": "hawerjamon/vodka",
+        "flag": "shape_cluster(7)",
+        "stars": 564
+      },
+      {
+        "full_name": "khang99kl/orca",
+        "flag": "shape_cluster(7)",
+        "stars": 585
+      },
+      {
+        "full_name": "vunokfertoas/artex",
+        "flag": "shape_cluster(7)",
+        "stars": 578
+      },
+      {
+        "full_name": "binkljinokef/strix",
+        "flag": "shape_cluster(7)",
+        "stars": 557
+      },
+      {
+        "full_name": "yyexee/dsh-go",
+        "flag": "shape_cluster(7)",
+        "stars": 552
+      },
+      {
+        "full_name": "zeeekh35k/firecrawl",
+        "flag": "shape_cluster(7)",
+        "stars": 540
+      },
+      {
+        "full_name": "bharinosha/t3code",
+        "flag": "shape_cluster(7)",
+        "stars": 535
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "created_at": "2026-12-24T22:29:12Z",
+      "age_days": 3,
+      "stars_now": 10418,
+      "cumulative": 10419,
+      "daily_latest": 2569,
+      "daily_today_partial": 908,
+      "daily_avg": 3473.0,
+      "slope_recent": 2877.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "created_at": "2026-12-25T22:13:37Z",
+      "age_days": 2,
+      "stars_now": 5606,
+      "cumulative": 5606,
+      "daily_latest": 1486,
+      "daily_today_partial": 697,
+      "daily_avg": 2803.0,
+      "slope_recent": 1971.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "created_at": "2026-12-25T22:36:33Z",
+      "age_days": 2,
+      "stars_now": 4114,
+      "cumulative": 4114,
+      "daily_latest": 1155,
+      "daily_today_partial": 513,
+      "daily_avg": 2057.0,
+      "slope_recent": 1408.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "superdesk-one/superdesk",
+      "url": "https://github.com/superdesk-one/superdesk",
+      "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+      "created_at": "2026-12-20T10:29:22Z",
+      "age_days": 8,
+      "stars_now": 2049,
+      "cumulative": 2049,
+      "daily_latest": 2033,
+      "daily_today_partial": 0,
+      "daily_avg": 256.125,
+      "slope_recent": 1017.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "created_at": "2026-12-24T12:09:19Z",
+      "age_days": 4,
+      "stars_now": 7639,
+      "cumulative": 7639,
+      "daily_latest": 1001,
+      "daily_today_partial": 301,
+      "daily_avg": 1909.75,
+      "slope_recent": 931.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "created_at": "2026-12-26T18:25:56Z",
+      "age_days": 2,
+      "stars_now": 2613,
+      "cumulative": 2613,
+      "daily_latest": 832,
+      "daily_today_partial": 0,
+      "daily_avg": 1306.5,
+      "slope_recent": 832.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "created_at": "2026-12-23T04:35:10Z",
+      "age_days": 5,
+      "stars_now": 2353,
+      "cumulative": 2353,
+      "daily_latest": 1258,
+      "daily_today_partial": 693,
+      "daily_avg": 470.6,
+      "slope_recent": 829.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "created_at": "2026-12-25T16:00:50Z",
+      "age_days": 3,
+      "stars_now": 1887,
+      "cumulative": 1887,
+      "daily_latest": 602,
+      "daily_today_partial": 144,
+      "daily_avg": 629.0,
+      "slope_recent": 768.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "created_at": "2026-12-24T10:10:00Z",
+      "age_days": 4,
+      "stars_now": 1959,
+      "cumulative": 1959,
+      "daily_latest": 1502,
+      "daily_today_partial": 457,
+      "daily_avg": 489.75,
+      "slope_recent": 751.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "created_at": "2026-12-26T01:02:34Z",
+      "age_days": 2,
+      "stars_now": 1669,
+      "cumulative": 1534,
+      "daily_latest": 663,
+      "daily_today_partial": 220,
+      "daily_avg": 767.0,
+      "slope_recent": 663.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "created_at": "2026-12-21T06:15:06Z",
+      "age_days": 7,
+      "stars_now": 5970,
+      "cumulative": 5970,
+      "daily_latest": 598,
+      "daily_today_partial": 306,
+      "daily_avg": 852.8571428571429,
+      "slope_recent": 456.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.6620739666424945
+    },
+    {
+      "full_name": "xirtus/Mapsynth",
+      "url": "https://github.com/xirtus/Mapsynth",
+      "description": "mathematically better textures",
+      "created_at": "2026-12-18T20:26:34Z",
+      "age_days": 9,
+      "stars_now": 1280,
+      "cumulative": 1280,
+      "daily_latest": 252,
+      "daily_today_partial": 77,
+      "daily_avg": 142.22222222222223,
+      "slope_recent": 456.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "created_at": "2026-12-25T02:53:11Z",
+      "age_days": 3,
+      "stars_now": 1462,
+      "cumulative": 1378,
+      "daily_latest": 370,
+      "daily_today_partial": 165,
+      "daily_avg": 459.3333333333333,
+      "slope_recent": 428.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "saieno/FF6-HD2D",
+      "url": "https://github.com/saieno/FF6-HD2D",
+      "description": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM.",
+      "created_at": "2026-12-26T19:43:08Z",
+      "age_days": 1,
+      "stars_now": 584,
+      "cumulative": 584,
+      "daily_latest": 425,
+      "daily_today_partial": 72,
+      "daily_avg": 584.0,
+      "slope_recent": 425.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+      "created_at": "2026-12-19T13:24:49Z",
+      "age_days": 9,
+      "stars_now": 25800,
+      "cumulative": 25800,
+      "daily_latest": 365,
+      "daily_today_partial": 163,
+      "daily_avg": 2866.6666666666665,
+      "slope_recent": 403.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.4477777777777778
+    },
+    {
+      "full_name": "Ping-2o/lara-f2",
+      "url": "https://github.com/Ping-2o/lara-f2",
+      "description": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+      "created_at": "2026-12-26T03:44:53Z",
+      "age_days": 2,
+      "stars_now": 675,
+      "cumulative": 673,
+      "daily_latest": 393,
+      "daily_today_partial": 103,
+      "daily_avg": 336.5,
+      "slope_recent": 393.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "created_at": "2026-12-21T09:14:37Z",
+      "age_days": 7,
+      "stars_now": 1742,
+      "cumulative": 1742,
+      "daily_latest": 215,
+      "daily_today_partial": 70,
+      "daily_avg": 248.85714285714286,
+      "slope_recent": 368.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "geliatikah/robrun",
+      "url": "https://github.com/geliatikah/robrun",
+      "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+      "created_at": "2026-12-23T18:23:32Z",
+      "age_days": 5,
+      "stars_now": 1047,
+      "cumulative": 1047,
+      "daily_latest": 493,
+      "daily_today_partial": 343,
+      "daily_avg": 209.4,
+      "slope_recent": 350.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "description": "An anime character built from code in Clay Engine",
+      "created_at": "2026-12-26T03:51:49Z",
+      "age_days": 2,
+      "stars_now": 854,
+      "cumulative": 827,
+      "daily_latest": 350,
+      "daily_today_partial": 137,
+      "daily_avg": 413.5,
+      "slope_recent": 350.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "devzeroo/PacketTriage",
+      "url": "https://github.com/devzeroo/PacketTriage",
+      "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
+      "created_at": "2026-12-23T17:13:21Z",
+      "age_days": 5,
+      "stars_now": 865,
+      "cumulative": 865,
+      "daily_latest": 452,
+      "daily_today_partial": 164,
+      "daily_avg": 173.0,
+      "slope_recent": 349.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    }
+  ],
+  "series": {
+    "fursonek/smooth": {
+      "2026-12-27": 2569,
+      "2026-12-28": 908,
+      "2026-12-24": 144,
+      "2026-12-25": 3612,
+      "2026-12-26": 3186
+    },
+    "anomalyco/bloodshot": {
+      "2026-12-27": 1486,
+      "2026-12-28": 697,
+      "2026-12-25": 966,
+      "2026-12-26": 2457
+    },
+    "context-dot-dev/blood-browser": {
+      "2026-12-27": 1155,
+      "2026-12-28": 513,
+      "2026-12-25": 785,
+      "2026-12-26": 1661
+    },
+    "superdesk-one/superdesk": {
+      "2026-12-27": 2033,
+      "2026-12-28": 0,
+      "2026-12-20": 1,
+      "2026-12-21": 0,
+      "2026-12-22": 0,
+      "2026-12-23": 0,
+      "2026-12-24": 0,
+      "2026-12-25": 14,
+      "2026-12-26": 1
+    },
+    "yetone/alma": {
+      "2026-12-27": 1001,
+      "2026-12-28": 301,
+      "2026-12-24": 2887,
+      "2026-12-25": 2589,
+      "2026-12-26": 861
+    },
+    "User-fpj/-NSFW-AI-Image-Video-Generator": {
+      "2026-12-27": 832,
+      "2026-12-28": 0,
+      "2026-12-26": 1781
+    },
+    "LiteLoaderCC/LiteloaderCC": {
+      "2026-12-27": 1258,
+      "2026-12-28": 693,
+      "2026-12-23": 0,
+      "2026-12-24": 1,
+      "2026-12-25": 0,
+      "2026-12-26": 401
+    },
+    "rysana-os/ftlc": {
+      "2026-12-27": 602,
+      "2026-12-28": 144,
+      "2026-12-25": 207,
+      "2026-12-26": 934
+    },
+    "canaone-ca/canada-one": {
+      "2026-12-27": 1502,
+      "2026-12-28": 457,
+      "2026-12-24": 0,
+      "2026-12-25": 0,
+      "2026-12-26": 0
+    },
+    "everettjf/PocketNT": {
+      "2026-12-27": 663,
+      "2026-12-28": 220,
+      "2026-12-26": 651
+    },
+    "21ar/open-ui": {
+      "2026-12-27": 598,
+      "2026-12-28": 306,
+      "2026-12-21": 670,
+      "2026-12-22": 2300,
+      "2026-12-23": 851,
+      "2026-12-24": 528,
+      "2026-12-25": 402,
+      "2026-12-26": 315
+    },
+    "xirtus/Mapsynth": {
+      "2026-12-27": 252,
+      "2026-12-28": 77,
+      "2026-12-20": 0,
+      "2026-12-21": 1,
+      "2026-12-22": 0,
+      "2026-12-23": 0,
+      "2026-12-24": 0,
+      "2026-12-25": 286,
+      "2026-12-26": 660,
+      "2026-12-18": 1,
+      "2026-12-19": 3
+    },
+    "brocketdesign/cat-cursor": {
+      "2026-12-27": 370,
+      "2026-12-28": 165,
+      "2026-12-25": 357,
+      "2026-12-26": 486
+    },
+    "saieno/FF6-HD2D": {
+      "2026-12-27": 425,
+      "2026-12-28": 72,
+      "2026-12-26": 87
+    },
+    "the-shop/mitnc": {
+      "2026-12-27": 365,
+      "2026-12-28": 163,
+      "2026-12-20": 11225,
+      "2026-12-21": 4546,
+      "2026-12-22": 2091,
+      "2026-12-23": 1137,
+      "2026-12-24": 663,
+      "2026-12-25": 512,
+      "2026-12-26": 441,
+      "2026-12-19": 4657
+    },
+    "Ping-2o/lara-f2": {
+      "2026-12-27": 393,
+      "2026-12-28": 103,
+      "2026-12-26": 177
+    },
+    "pingdotgg/t3os": {
+      "2026-12-27": 215,
+      "2026-12-28": 70,
+      "2026-12-21": 0,
+      "2026-12-22": 0,
+      "2026-12-23": 0,
+      "2026-12-24": 0,
+      "2026-12-25": 935,
+      "2026-12-26": 522
+    },
+    "geliatikah/robrun": {
+      "2026-12-27": 493,
+      "2026-12-28": 343,
+      "2026-12-23": 3,
+      "2026-12-24": 1,
+      "2026-12-25": 0,
+      "2026-12-26": 207
+    },
+    "andrewtdiz/anime-pilot": {
+      "2026-12-27": 350,
+      "2026-12-28": 137,
+      "2026-12-26": 340
+    },
+    "devzeroo/PacketTriage": {
+      "2026-12-27": 452,
+      "2026-12-28": 164,
+      "2026-12-23": 1,
+      "2026-12-24": 0,
+      "2026-12-25": 1,
+      "2026-12-26": 247
+    }
+  }
+}
