@@ -1,35 +1,35 @@
 # GitHub 新项目涨星榜
 
-**统计时间**：2026-12-31 16:14 UTC　|　**更新频率**：每日一次　|　**窗口**：创建 ≤ 10 天
+**统计时间**：2027-01-01 16:32 UTC　|　**更新频率**：每日一次　|　**窗口**：创建 ≤ 10 天
 
-> 共扫描 150 个候选项目，有效 62 个，另过滤 77 个疑似推广矩阵／刷量仓库，下列为前 20 名。
+> 共扫描 150 个候选项目，有效 62 个，另过滤 80 个疑似推广矩阵／刷量仓库，下列为前 20 名。
 
 | # | 项目 | 一句话介绍 | 创建时间 | 当前 Star | 累计增长 | 最新完整日新增 | 今日(未完) | 日均新增 | 近3日斜率 | 趋势 |
 |---:|---|---|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… | 2026-12-28 | 4,227 | 4,226 | 1,144 | 260 | 1408.7 | 1478.0 | 样本不足 |
-| 2 | [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 2026-12-24 | 14,035 | 14,036 | 1,128 | 437 | 2339.3 | 1241.5 | 减速 (0.43x) |
-| 3 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root | 2026-12-28 | 3,164 | 3,164 | 941 | 246 | 1054.7 | 1126.0 | 样本不足 |
-| 4 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… | 2026-12-26 | 4,060 | 3,926 | 935 | 407 | 785.2 | 891.5 | 样本不足 |
-| 5 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | A code-first film studio written in Blood | 2026-12-25 | 8,241 | 8,242 | 809 | 293 | 1648.4 | 850.0 | 减速 (0.43x) |
-| 6 | [constantterm/gln](https://github.com/constantterm/gln) | — | 2026-12-29 | 2,833 | 2,833 | 834 | 174 | 1416.5 | 834.0 | 样本不足 |
-| 7 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | A headless browser written from scratch in Blood: HTML, Markdown, screenshots… | 2026-12-25 | 5,797 | 5,797 | 542 | 136 | 1159.4 | 595.0 | 减速 (0.42x) |
-| 8 | [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No… | 2026-12-28 | 1,238 | 1,242 | 413 | 94 | 414.0 | 524.5 | 样本不足 |
-| 9 | [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside) | 岸舰导弹-向海军论文开炮！ / Paper Broadside · Open research evidence registry | 2026-12-29 | 936 | 936 | 502 | 104 | 468.0 | 502.0 | 样本不足 |
-| 10 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | Endless honeypot maze for AI attack agents | 2026-12-28 | 1,184 | 1,184 | 893 | 188 | 592.0 | 498.0 | 样本不足 |
-| 11 | [kklemon/gpucc](https://github.com/kklemon/gpucc) | An experimental fully GPU-based C compiler | 2026-12-25 | 1,104 | 1,107 | 279 | 50 | 221.4 | 459.5 | 新爆发 |
-| 12 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python | 2026-12-29 | 965 | 966 | 438 | 223 | 483.0 | 438.0 | 样本不足 |
-| 13 | [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | A native keyboard launcher for macOS, Windows, and Linux, written in Blood. | 2026-12-28 | 1,061 | 1,062 | 319 | 90 | 531.0 | 426.0 | 样本不足 |
-| 14 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ | 2026-12-23 | 3,512 | 3,512 | 234 | 57 | 439.0 | 358.5 | 减速 (0.43x) |
-| 15 | [facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission) | Stem Fission is a state of the art audio source separation model. It takes a song as… | 2026-12-23 | 991 | 991 | 296 | 95 | 141.6 | 339.0 | 新爆发 |
-| 16 | [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) | Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid… | 2026-12-25 | 1,404 | 1,404 | 248 | 59 | 234.0 | 312.5 | 加速 (1.86x) |
-| 17 | [kevinzhow/mili-tts](https://github.com/kevinzhow/mili-tts) | A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF | 2026-12-28 | 684 | 684 | 212 | 61 | 228.0 | 311.5 | 样本不足 |
-| 18 | [yetone/alma](https://github.com/yetone/alma) | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android | 2026-12-24 | 8,444 | 8,444 | 218 | 80 | 1206.3 | 253.0 | 减速 (0.27x) |
-| 19 | [s-kris/transfuse](https://github.com/s-kris/transfuse) | A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No… | 2026-12-29 | 683 | 683 | 239 | 70 | 341.5 | 239.0 | 样本不足 |
-| 20 | [EddizEge/nobody](https://github.com/EddizEge/nobody) | A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it… | 2026-12-27 | 1,228 | 1,228 | 159 | 42 | 409.3 | 236.5 | 样本不足 |
+| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any… | 2026-12-30 | 4,970 | 4,973 | 1,573 | 647 | 4973.0 | 1573.0 | 样本不足 |
+| 2 | [fursonek/smooth](https://github.com/fursonek/smooth) | A bar, home panel, Start and window switcher for Windows 11, written in Rust | 2026-12-24 | 14,999 | 15,003 | 833 | 586 | 2143.3 | 978.5 | 减速 (0.47x) |
+| 3 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… | 2026-12-26 | 5,012 | 4,880 | 996 | 371 | 813.3 | 965.5 | 加速 (1.78x) |
+| 4 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… | 2026-12-28 | 5,110 | 5,114 | 698 | 454 | 1278.5 | 921.0 | 样本不足 |
+| 5 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python | 2026-12-29 | 2,316 | 2,316 | 1,097 | 476 | 772.0 | 767.5 | 样本不足 |
+| 6 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | A code-first film studio written in Blood | 2026-12-25 | 8,874 | 8,874 | 661 | 267 | 1479.0 | 735.0 | 减速 (0.52x) |
+| 7 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | Endless honeypot maze for AI attack agents | 2026-12-28 | 1,938 | 1,939 | 561 | 382 | 646.3 | 727.0 | 样本不足 |
+| 8 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root | 2026-12-28 | 3,575 | 3,576 | 505 | 153 | 894.0 | 723.0 | 样本不足 |
+| 9 | [constantterm/gln](https://github.com/constantterm/gln) | — | 2026-12-29 | 3,102 | 3,102 | 385 | 58 | 1034.0 | 609.5 | 样本不足 |
+| 10 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | A design tool in your browser. Layout, photo editing, live shaders, and code on one… | 2026-12-29 | 1,798 | 1,803 | 813 | 519 | 601.0 | 494.0 | 样本不足 |
+| 11 | [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) | — | 2026-12-30 | 877 | 867 | 494 | 66 | 433.5 | 494.0 | 样本不足 |
+| 12 | [34306/jinsb](https://github.com/34306/jinsb) | a random injection tool for sb and apps | 2026-12-30 | 1,196 | 1,196 | 463 | 158 | 598.0 | 463.0 | 样本不足 |
+| 13 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | A headless browser written from scratch in Blood: HTML, Markdown, screenshots… | 2026-12-25 | 6,187 | 6,187 | 354 | 177 | 1031.2 | 448.0 | 减速 (0.44x) |
+| 14 | [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) | LOG IN, TURN ON, FREAK OUT | 2026-12-30 | 1,135 | 1,140 | 382 | 31 | 570.0 | 382.0 | 样本不足 |
+| 15 | [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside) | 岸舰导弹-向海军论文开炮！ / Paper Broadside · Open research evidence registry | 2026-12-29 | 1,041 | 1,041 | 172 | 37 | 347.0 | 337.0 | 样本不足 |
+| 16 | [Accio-org/SkyCUA](https://github.com/Accio-org/SkyCUA) | ⚡ SkyCUA / Real-time computer use — act fast, think when needed. | 2026-12-30 | 710 | 712 | 331 | 362 | 356.0 | 331.0 | 样本不足 |
+| 17 | [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No… | 2026-12-28 | 1,438 | 1,441 | 208 | 87 | 360.2 | 309.5 | 样本不足 |
+| 18 | [toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide) | A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents. | 2026-12-30 | 721 | 722 | 293 | 74 | 361.0 | 293.0 | 样本不足 |
+| 19 | [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) | Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4… | 2026-12-26 | 1,014 | 1,014 | 259 | 136 | 202.8 | 273.5 | 加速 (3.40x) |
+| 20 | [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | Anti-slop and humanizer skill for every medium: English and Indonesian, with beta… | 2026-12-28 | 1,201 | 1,203 | 518 | 21 | 300.8 | 264.5 | 样本不足 |
 
 ## 统计口径
 
-- **对象**：创建时间在 2026-12-21 至 2026-12-31（滚动 10 天）的公开仓库；排除 fork、归档库；星数门槛 ≥ 50。搜索使用 `created:A..B` 区间语法（分开写 `>A <B` 会被 GitHub 静默忽略）。
+- **对象**：创建时间在 2026-12-22 至 2027-01-01（滚动 10 天）的公开仓库；排除 fork、归档库；星数门槛 ≥ 50。搜索使用 `created:A..B` 区间语法（分开写 `>A <B` 会被 GitHub 静默忽略）。
 - **数据源**：GitHub 官方 Search API 发现候选，`GET /repos/{owner}/{repo}/stargazers/history` 取历史。该端点按日历周返回，每周含 7 个日增量（`days[0]` 为周日，UTC）；旧的 `stargazers` 列表端点已于 2026-07 起限制访问。
 - **累计增长**：`history` 全量日增量之和，即从 0 Star 起累计；等于当前 Star 的近似值（取消星会被回溯剔除，可能与当前总数有小幅偏差）。
 - **每日新增**：`days[]` 展开到具体日期；今日数据尚未结束，单独标注为「今日(未完)」，不参与斜率计算。
