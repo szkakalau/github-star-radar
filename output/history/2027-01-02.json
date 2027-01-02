@@ -1,0 +1,652 @@
+{
+  "meta": {
+    "generated_at": "2027-01-02 15:14 UTC",
+    "generated_at_iso": "2027-01-02T15:14:56.820925+00:00",
+    "lookback_days": 10,
+    "min_stars": 50,
+    "window_days": 3,
+    "window_start": "2026-12-23",
+    "window_end": "2027-01-02",
+    "candidates": 150,
+    "valid": 99,
+    "flagged": 31,
+    "flagged_detail": [
+      {
+        "full_name": "stlin256/paper-broadside",
+        "flag": "shape_cluster(3)",
+        "stars": 1108
+      },
+      {
+        "full_name": "s-kris/transfuse",
+        "flag": "shape_cluster(10)",
+        "stars": 864
+      },
+      {
+        "full_name": "kklemon/gpucc",
+        "flag": "shape_cluster(3)",
+        "stars": 1243
+      },
+      {
+        "full_name": "kevinzhow/mili-tts",
+        "flag": "shape_cluster(10)",
+        "stars": 802
+      },
+      {
+        "full_name": "kolbicz/Cyanide-terminus",
+        "flag": "shape_cluster(10)",
+        "stars": 756
+      },
+      {
+        "full_name": "EddizEge/nobody",
+        "flag": "shape_cluster(3)",
+        "stars": 1326
+      },
+      {
+        "full_name": "Trinkle23897/beating-neural-nets",
+        "flag": "shape_cluster(9)",
+        "stars": 526
+      },
+      {
+        "full_name": "px86-dev/Encore-Lite",
+        "flag": "shape_cluster(10)",
+        "stars": 821
+      },
+      {
+        "full_name": "kantiai/kanti-tts",
+        "flag": "shape_cluster(9)",
+        "stars": 497
+      },
+      {
+        "full_name": "every-app/openhawk",
+        "flag": "shape_cluster(10)",
+        "stars": 745
+      },
+      {
+        "full_name": "deaconblue5/GunRun",
+        "flag": "shape_cluster(9)",
+        "stars": 475
+      },
+      {
+        "full_name": "Ping-2o/lara-f2",
+        "flag": "shape_cluster(10)",
+        "stars": 981
+      },
+      {
+        "full_name": "jeff-strutb/chronotrigger",
+        "flag": "shape_cluster(9)",
+        "stars": 535
+      },
+      {
+        "full_name": "Lenfaa/SayHand",
+        "flag": "shape_cluster(9)",
+        "stars": 520
+      },
+      {
+        "full_name": "xskysharma/1-wave",
+        "flag": "shape_cluster(9)",
+        "stars": 462
+      },
+      {
+        "full_name": "jotage0410/genealogia-brasil",
+        "flag": "shape_cluster(6)",
+        "stars": 618
+      },
+      {
+        "full_name": "ashhart/HKV",
+        "flag": "shape_cluster(10)",
+        "stars": 901
+      },
+      {
+        "full_name": "Revealer-team/Terminus",
+        "flag": "shape_cluster(3)",
+        "stars": 1244
+      },
+      {
+        "full_name": "simeronAI/marlin",
+        "flag": "shape_cluster(9)",
+        "stars": 470
+      },
+      {
+        "full_name": "LayoutXML/Umber-Finch-check",
+        "flag": "shape_cluster(6)",
+        "stars": 593
+      },
+      {
+        "full_name": "awesamarth/bloodify",
+        "flag": "shape_cluster(9)",
+        "stars": 469
+      },
+      {
+        "full_name": "wellmade-play/deepseek-jailbreak-proxy",
+        "flag": "shape_cluster(6)",
+        "stars": 541
+      },
+      {
+        "full_name": "Het-Bhavsar/loop0",
+        "flag": "shape_cluster(10)",
+        "stars": 827
+      },
+      {
+        "full_name": "elsyegvirre/Clipboard-crypto-guard",
+        "flag": "shape_cluster(6)",
+        "stars": 574
+      },
+      {
+        "full_name": "saieno/FF6-HD2D",
+        "flag": "shape_cluster(10)",
+        "stars": 767
+      },
+      {
+        "full_name": "elsyegvirre/Priv-esc-auditor",
+        "flag": "shape_cluster(6)",
+        "stars": 560
+      },
+      {
+        "full_name": "canraenn9/solis",
+        "flag": "shape_cluster(9)",
+        "stars": 459
+      },
+      {
+        "full_name": "samyin999/busy-clawd",
+        "flag": "shape_cluster(10)",
+        "stars": 741
+      },
+      {
+        "full_name": "devzeroo/PacketTriage",
+        "flag": "shape_cluster(3)",
+        "stars": 1107
+      },
+      {
+        "full_name": "Meenic/firing-order",
+        "flag": "shape_cluster(6)",
+        "stars": 664
+      },
+      {
+        "full_name": "adaptyteam/paywall-expert",
+        "flag": "shape_cluster(3)",
+        "stars": 1292
+      }
+    ]
+  },
+  "ranking": [
+    {
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "created_at": "2026-12-30T17:21:59Z",
+      "age_days": 2,
+      "stars_now": 5935,
+      "cumulative": 5937,
+      "daily_latest": 1273,
+      "daily_today_partial": 436,
+      "daily_avg": 2968.5,
+      "slope_recent": 1399.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "created_at": "2026-12-24T22:29:12Z",
+      "age_days": 8,
+      "stars_now": 16348,
+      "cumulative": 16355,
+      "daily_latest": 1428,
+      "daily_today_partial": 525,
+      "daily_avg": 2044.375,
+      "slope_recent": 1130.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.7548430193720775
+    },
+    {
+      "full_name": "yasirnoori/unslop-dashboard",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "created_at": "2026-12-31T07:01:02Z",
+      "age_days": 2,
+      "stars_now": 1737,
+      "cumulative": 1737,
+      "daily_latest": 1096,
+      "daily_today_partial": 268,
+      "daily_avg": 868.5,
+      "slope_recent": 1096.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "created_at": "2026-12-29T07:20:14Z",
+      "age_days": 4,
+      "stars_now": 2933,
+      "cumulative": 2934,
+      "daily_latest": 917,
+      "daily_today_partial": 180,
+      "daily_avg": 733.5,
+      "slope_recent": 1006.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "created_at": "2026-12-26T01:02:34Z",
+      "age_days": 7,
+      "stars_now": 5883,
+      "cumulative": 5754,
+      "daily_latest": 887,
+      "daily_today_partial": 365,
+      "daily_avg": 822.0,
+      "slope_recent": 940.0,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 1.4779874213836477
+    },
+    {
+      "full_name": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "created_at": "2026-12-29T14:47:44Z",
+      "age_days": 4,
+      "stars_now": 2558,
+      "cumulative": 2564,
+      "daily_latest": 1002,
+      "daily_today_partial": 278,
+      "daily_avg": 641.0,
+      "slope_recent": 907.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "created_at": "2026-12-28T04:20:34Z",
+      "age_days": 5,
+      "stars_now": 6027,
+      "cumulative": 6037,
+      "daily_latest": 1054,
+      "daily_today_partial": 325,
+      "daily_avg": 1207.4,
+      "slope_recent": 876.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "created_at": "2026-12-28T20:59:58Z",
+      "age_days": 4,
+      "stars_now": 3109,
+      "cumulative": 3113,
+      "daily_latest": 1157,
+      "daily_today_partial": 401,
+      "daily_avg": 778.25,
+      "slope_recent": 858.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "chayanforyou/OpenScanner",
+      "url": "https://github.com/chayanforyou/OpenScanner",
+      "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "created_at": "2026-12-31T10:15:46Z",
+      "age_days": 2,
+      "stars_now": 1705,
+      "cumulative": 1708,
+      "daily_latest": 721,
+      "daily_today_partial": 987,
+      "daily_avg": 854.0,
+      "slope_recent": 721.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "harshabuddala/bloodytube",
+      "url": "https://github.com/harshabuddala/bloodytube",
+      "description": "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood.",
+      "created_at": "2026-12-31T06:25:34Z",
+      "age_days": 2,
+      "stars_now": 986,
+      "cumulative": 988,
+      "daily_latest": 701,
+      "daily_today_partial": 287,
+      "daily_avg": 494.0,
+      "slope_recent": 701.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "created_at": "2026-12-25T22:13:37Z",
+      "age_days": 7,
+      "stars_now": 9540,
+      "cumulative": 9543,
+      "daily_latest": 705,
+      "daily_today_partial": 238,
+      "daily_avg": 1363.2857142857142,
+      "slope_recent": 682.0,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.6105640107430618
+    },
+    {
+      "full_name": "iagoesteevezz/toysRust",
+      "url": "https://github.com/iagoesteevezz/toysRust",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "created_at": "2026-12-27T13:01:40Z",
+      "age_days": 6,
+      "stars_now": 1726,
+      "cumulative": 1730,
+      "daily_latest": 1086,
+      "daily_today_partial": 388,
+      "daily_avg": 288.3333333333333,
+      "slope_recent": 663.0,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Accio-org/SkyCUA",
+      "url": "https://github.com/Accio-org/SkyCUA",
+      "description": "⚡ SkyCUA / Real-time computer use — act fast, think when needed.",
+      "created_at": "2026-12-30T15:14:54Z",
+      "age_days": 3,
+      "stars_now": 1545,
+      "cumulative": 1549,
+      "daily_latest": 970,
+      "daily_today_partial": 229,
+      "daily_avg": 516.3333333333334,
+      "slope_recent": 650.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "34306/jinsb",
+      "url": "https://github.com/34306/jinsb",
+      "description": "a random injection tool for sb and apps",
+      "created_at": "2026-12-30T14:23:02Z",
+      "age_days": 3,
+      "stars_now": 1548,
+      "cumulative": 1549,
+      "daily_latest": 386,
+      "daily_today_partial": 127,
+      "daily_avg": 516.3333333333334,
+      "slope_recent": 424.5,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "created_at": "2026-12-25T22:36:33Z",
+      "age_days": 7,
+      "stars_now": 6585,
+      "cumulative": 6586,
+      "daily_latest": 457,
+      "daily_today_partial": 121,
+      "daily_avg": 940.8571428571429,
+      "slope_recent": 405.5,
+      "slope_window": 3,
+      "trend": "减速",
+      "trend_ratio": 0.5304120340091563
+    },
+    {
+      "full_name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "created_at": "2026-12-28T08:05:24Z",
+      "age_days": 5,
+      "stars_now": 3842,
+      "cumulative": 3843,
+      "daily_latest": 298,
+      "daily_today_partial": 129,
+      "daily_avg": 768.6,
+      "slope_recent": 400.0,
+      "slope_window": 3,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "anton-shuravin/anticancer-molecules-72",
+      "url": "https://github.com/anton-shuravin/anticancer-molecules-72",
+      "description": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM & preprint.",
+      "created_at": "2026-12-31T12:01:00Z",
+      "age_days": 2,
+      "stars_now": 565,
+      "cumulative": 566,
+      "daily_latest": 398,
+      "daily_today_partial": 50,
+      "daily_avg": 283.0,
+      "slope_recent": 398.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "di404/lvdou-tts",
+      "url": "https://github.com/di404/lvdou-tts",
+      "description": "绿豆 TTS — 89 KB 的中文神经网络语音合成，在浏览器里离线运行",
+      "created_at": "2026-12-31T07:13:12Z",
+      "age_days": 2,
+      "stars_now": 674,
+      "cumulative": 674,
+      "daily_latest": 368,
+      "daily_today_partial": 91,
+      "daily_avg": 337.0,
+      "slope_recent": 368.0,
+      "slope_window": 2,
+      "trend": "样本不足",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "Ajian-Motion/ajian-motion",
+      "url": "https://github.com/Ajian-Motion/ajian-motion",
+      "description": "Procedural human animation with editable gestures, pose reconstruction, an offline viewer and a Codex Skill.",
+      "created_at": "2026-12-24T12:24:24Z",
+      "age_days": 9,
+      "stars_now": 1410,
+      "cumulative": 1410,
+      "daily_latest": 686,
+      "daily_today_partial": 245,
+      "daily_avg": 156.66666666666666,
+      "slope_recent": 366.5,
+      "slope_window": 3,
+      "trend": "新爆发",
+      "trend_ratio": null
+    },
+    {
+      "full_name": "SenmuuuuW/dsh-Grind",
+      "url": "https://github.com/SenmuuuuW/dsh-Grind",
+      "description": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+      "created_at": "2026-12-25T02:58:40Z",
+      "age_days": 8,
+      "stars_now": 1570,
+      "cumulative": 1570,
+      "daily_latest": 521,
+      "daily_today_partial": 121,
+      "daily_avg": 196.25,
+      "slope_recent": 359.5,
+      "slope_window": 3,
+      "trend": "加速",
+      "trend_ratio": 2.019662921348315
+    }
+  ],
+  "series": {
+    "DeadInternetStudios/wet-pixels": {
+      "2026-12-30": 2702,
+      "2026-12-31": 1526,
+      "2027-01-01": 1273,
+      "2027-01-02": 436
+    },
+    "fursonek/smooth": {
+      "2026-12-27": 2548,
+      "2026-12-28": 1643,
+      "2026-12-29": 1351,
+      "2026-12-30": 1123,
+      "2026-12-31": 832,
+      "2027-01-01": 1428,
+      "2027-01-02": 525,
+      "2026-12-24": 143,
+      "2026-12-25": 3593,
+      "2026-12-26": 3169
+    },
+    "yasirnoori/unslop-dashboard": {
+      "2026-12-31": 373,
+      "2027-01-01": 1096,
+      "2027-01-02": 268
+    },
+    "mino-minomushi/NatuPy": {
+      "2026-12-29": 305,
+      "2026-12-30": 437,
+      "2026-12-31": 1095,
+      "2027-01-01": 917,
+      "2027-01-02": 180
+    },
+    "everettjf/PocketNT": {
+      "2026-12-27": 656,
+      "2026-12-28": 428,
+      "2026-12-29": 844,
+      "2026-12-30": 933,
+      "2026-12-31": 993,
+      "2027-01-01": 887,
+      "2027-01-02": 365,
+      "2026-12-26": 648
+    },
+    "anomalyco/bleed": {
+      "2026-12-29": 296,
+      "2026-12-30": 175,
+      "2026-12-31": 813,
+      "2027-01-01": 1002,
+      "2027-01-02": 278
+    },
+    "zhinea/tinydroid": {
+      "2026-12-28": 1007,
+      "2026-12-29": 1809,
+      "2026-12-30": 1144,
+      "2026-12-31": 698,
+      "2027-01-01": 1054,
+      "2027-01-02": 325
+    },
+    "colombo-77/Trapman": {
+      "2026-12-28": 0,
+      "2026-12-29": 103,
+      "2026-12-30": 892,
+      "2026-12-31": 560,
+      "2027-01-01": 1157,
+      "2027-01-02": 401
+    },
+    "chayanforyou/OpenScanner": {
+      "2026-12-31": 0,
+      "2027-01-01": 721,
+      "2027-01-02": 987
+    },
+    "harshabuddala/bloodytube": {
+      "2026-12-31": 0,
+      "2027-01-01": 701,
+      "2027-01-02": 287
+    },
+    "anomalyco/bloodshot": {
+      "2026-12-27": 1482,
+      "2026-12-28": 1344,
+      "2026-12-29": 890,
+      "2026-12-30": 809,
+      "2026-12-31": 659,
+      "2027-01-01": 705,
+      "2027-01-02": 238,
+      "2026-12-25": 965,
+      "2026-12-26": 2451
+    },
+    "iagoesteevezz/toysRust": {
+      "2026-12-27": 0,
+      "2026-12-28": 3,
+      "2026-12-29": 5,
+      "2026-12-30": 8,
+      "2026-12-31": 240,
+      "2027-01-01": 1086,
+      "2027-01-02": 388
+    },
+    "Accio-org/SkyCUA": {
+      "2026-12-30": 19,
+      "2026-12-31": 331,
+      "2027-01-01": 970,
+      "2027-01-02": 229
+    },
+    "34306/jinsb": {
+      "2026-12-30": 573,
+      "2026-12-31": 463,
+      "2027-01-01": 386,
+      "2027-01-02": 127
+    },
+    "context-dot-dev/blood-browser": {
+      "2026-12-27": 1146,
+      "2026-12-28": 882,
+      "2026-12-29": 647,
+      "2026-12-30": 542,
+      "2026-12-31": 354,
+      "2027-01-01": 457,
+      "2027-01-02": 121,
+      "2026-12-25": 783,
+      "2026-12-26": 1654
+    },
+    "NarYuki/Droidmony": {
+      "2026-12-28": 666,
+      "2026-12-29": 1310,
+      "2026-12-30": 938,
+      "2026-12-31": 502,
+      "2027-01-01": 298,
+      "2027-01-02": 129
+    },
+    "anton-shuravin/anticancer-molecules-72": {
+      "2026-12-31": 118,
+      "2027-01-01": 398,
+      "2027-01-02": 50
+    },
+    "di404/lvdou-tts": {
+      "2026-12-31": 215,
+      "2027-01-01": 368,
+      "2027-01-02": 91
+    },
+    "Ajian-Motion/ajian-motion": {
+      "2026-12-27": 16,
+      "2026-12-28": 19,
+      "2026-12-29": 15,
+      "2026-12-30": 41,
+      "2026-12-31": 47,
+      "2027-01-01": 686,
+      "2027-01-02": 245,
+      "2026-12-24": 182,
+      "2026-12-25": 134,
+      "2026-12-26": 25
+    },
+    "SenmuuuuW/dsh-Grind": {
+      "2026-12-27": 113,
+      "2026-12-28": 216,
+      "2026-12-29": 140,
+      "2026-12-30": 250,
+      "2026-12-31": 198,
+      "2027-01-01": 521,
+      "2027-01-02": 121,
+      "2026-12-25": 4,
+      "2026-12-26": 7
+    }
+  }
+}
